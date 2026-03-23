@@ -1,0 +1,18 @@
+[Unit]
+Description=FLDigi NAVTEX decoder (518/490 kHz SITOR-B)
+After=network.target sound.target
+Conflicts=fldigi-rtty450.service fldigi-rtty85.service
+
+[Service]
+ExecStart=/usr/bin/fldigi --config-dir /home/pi/.fldigi-navtex --xmlrpc-server-port 7362
+Restart=always
+RestartSec=12
+TimeoutStopSec=5
+User=pi
+Group=pi
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/pi/.Xauthority
+Nice=5
+
+[Install]
+WantedBy=graphical.target

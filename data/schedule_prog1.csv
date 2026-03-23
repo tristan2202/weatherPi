@@ -1,0 +1,106 @@
+﻿1.   Prog.,C o n t e n t s,Heading / Time (UTC),
+00:00,"Strong wind, gale and storm warnings for German Bight, Western and Southern Baltic Sea, German North Sea and Baltic Sea coast (in German / English)",WODL45 EDZW 0000,
+00:05,"Weather report North Sea and Baltic Sea (in English), Weather situation, forecast valid for 12 hours and outlook valid for another 12 hours",FQEN70 EDZW 0000,
+00:20,"Weather report German North Sea and Baltic Sea coast (in English), Weather situation and forecast valid for 12 hours",FQEN71 EDZW 0000,
+00:30,Advice on the use of weather data (in English),NOXX70 EDZW 0000,
+00:35,"SYNOP (FM 12-XI Ext.), Coded station reports from Europe, North America and
+North Africa","SM / / / /
+CCCC 0000",
+02:00,"SHIP (FM 13-XI Ext.), Coded ship reports from North Sea, North Polar Sea,
+Atlantic and Mediterranean Sea","SMVX41-48
+EDZW 0000",
+03:00,"Warnings for the sea areas (in German / English), see 00:00 UTC","WODL45
+EDZW 0300",
+03:05,"Weather report North Sea and Baltic Sea (in English), see 00:05 UTC","FQEN70
+EDZW 0300",
+03:20,"Weather report German North Sea and Baltic Sea coast (in English),
+see 00:20 UTC","FQEN71
+EDZW 0300",
+03:30,"Medium range weather report Baltic Sea (in English), Weather situation and time
+series forecast for 5 days","FEBQ72
+EDZW 0000",
+03:55,"Medium range weather report North Sea (in English), Weather situation and time
+series forecast for 5 days","FEEN73
+EDZW 0000",
+04:15,"Medium range weather report Mediterranean Sea (in English), Weather situation
+and time series forecast for 5 days","FEMM74
+EDZW 0000",
+04:40,"SHIP (FM 13-XI Ext.), see 02:00 UTC",SIVX41-48 EDZW 0300,
+05:15,"Navigational warnings for North Sea, Baltic Sea and German coast (in German / English)",WWXX60 EDZW 0500,
+05:35,"Weather report North Sea and Baltic Sea (in English), see 00:05 UTC",FQEN70 EDZW 0500,
+05:50,"Weather report German North Sea and Baltic Sea coast (in English), see 00:20 UTC",FQEN71 EDZW 0500,
+06:00,"Warnings for the sea areas (in German / English), see 00:00 UTC",WODL45 EDZW 0600,
+06:03,Advice on the use of weather data (in English),NOXX70 EDZW 0600,
+06:04,"Medium range weather report eastern Atlantic (in English), time series forecast for 5 days",FEAE75 EDZW 0600,
+06:30,"SYNOP (FM 12-XI Ext.), see 00:35 UTC",SM / / / / CCCC 0600,
+07:35,"SHIP (FM 13-XI Ext.), see 02:00 UTC",SMVX41-48,
+,,EDZW 0600,
+08:15,"BUOY (FM 13-XI Ext.), Coded buoy reports from North Polar Sea and Atlantic",SSVX40-42 EDZW 0600,
+08:35,"Weather report North Sea and Baltic Sea (in English), see 00:05 UTC",FQEN70 EDZW 0800,
+08:50,"Weather report German North Sea and Baltic Sea coast (in English), see 00:20 UTC",FQEN71 EDZW 0800,
+09:00,"Warnings for the sea areas (in German / English), see 00:00 UTC",WODL45 EDZW 0900,
+09:05,"Weather report Norwegian Sea and Baltic Sea (in English),",FQEN75 EDZW 0600,
+09:30,Weather report North Atlantic (in English),FQNT76 EDZW 0600,
+09:55,Weather report Western European Sea (in English),FQEW77 EDZW 0600,
+10:15,Weather report Western Mediterranean Sea (in English),FQMM78 EDZW 0600,
+10:35,"SHIP (FM 13-XI Ext.), see 02:00 UTC",SIVX41-48 EDZW 0900,
+11:10,Notices (in English),"NODL61
+EDZW 0800",
+11:15,Weather report Eastern Mediterranean Sea (in English),"FQMM79
+EDZW 0600",
+11:35,"Weather report North Sea and Baltic Sea (in English), see 00:05 UTC","FQEN70
+EDZW 1100",
+11:50,"Weather report German North Sea and Baltic Sea coast (in English),
+see 00:20 UTC","FQEN71
+EDZW 1100",
+12:00,"Warnings for the sea areas (in German / English), see 00:00 UTC","WODL45
+EDZW 1200",
+12:05,Advice on the use of weather data (in English),"NOXX70
+EDZW 1200",
+12:10,"SYNOP (FM 12-XI Ext.), see 00:35 UTC","SM / / / /
+CCCC 1200",
+13:35,"SHIP (FM 13-XI Ext.), see 02:00 UTC","SMVX41-48
+EDZW 1200",
+14:13,Medium range weather report Mediterranean Sea (in English),FEMM74 EDZW 0600,
+14:35,"Weather report North Sea and Baltic Sea (in English), see 00:05 UTC",FQEN70 EDZW 1400,
+14:50,"Weather report German North Sea and Baltic Sea coast (in English), see 00:20 UTC",FQEN71 EDZW 1400,
+15:00,"Warnings for the sea areas (in German / English), see 00:00 UTC",WODL45 EDZW 1500,
+15:05,Medium range weather report Baltic Sea (in English),FEBQ72 EDZW 0600,
+15:30,Medium range weather report North Sea (in English),FEEN73 EDZW 0600,
+15:50,"Weather report Mediterranean Sea (in English), Weather situation and forecast valid for 24 hours",FQMM80 EDZW 1500,
+15:57,"Weather report Eastern Mediterranean Sea (in English), repetition",FQMM79 EDZW 0600,
+16:10,Medium range weather report Mediterranean Sea (in English) (repetition),FEMM74 EDZW 0600,
+16:35,"SHIP (FM 13-XI Ext.), see 02:00 UTC",SIVX41-48 EDZW 1500,
+17:15,"Navigational warnings for North Sea, Baltic Sea and German coast (in German / English)",WWXX60 EDZW 1700,
+,,,
+17:35,"Weather report North Sea and Baltic Sea (in English), see 00:05 UTC","FQEN70
+EDZW 1700",
+17:50,"Weather report German North Sea and Baltic Sea coast (in English),
+see 00:20 UTC","FQEN71
+EDZW 1700",
+18:00,"Warnings for the sea areas (in German / English), see 00:00 UTC","WODL45
+EDZW 1800",
+18:03,Advice on the use of weather data (in English),"NOXX70
+EDZW 1800",
+18:04,"Medium range weather report eastern Atlantic (in English),
+time series forecast for 5 days","FEAE75
+EDZW 1800",
+18:30,"SYNOP (FM 12-XI Ext.), see 00:35 UTC",SM / / / / CCCC 1800,
+19:35,"SHIP (FM 13-XI Ext.), see 02:00 UTC","SMVX41-48
+EDZW 1800",
+20:15,"BUOY (FM 13-XI Ext.), see 08:15 UTC",SSVX40-42 EDZW 1500,
+20:35,"Weather report North Sea and Baltic Sea (in English), see 00:05 UTC",FQEN70 EDZW 2000,
+20:50,"Weather report German North Sea and Baltic Sea coast (in English), see 00:20 UTC",FQEN71 EDZW 2000,
+21:00,"Warnings for the sea areas (in German / English), see 00:00 UTC",WODL45 EDZW 2100,
+21:05,"Weather report Norwegian Sea and Baltic Sea (in English), see 09:05 UTC",FQEN75 EDZW 1800,
+21:30,"Weather report North Atlantic (in English), see 09:30 UTC",FQNT76 EDZW 1800,
+21:55,"Weather report Western European Sea (in English), see 09:55 UTC",FQEW77 EDZW 1800,
+22:15,"Weather report Western Mediterranean Sea (in English), see 10:15 UTC",FQMM78 EDZW 1800,
+22:35,"SHIP (FM 13-XI Ext.), see 02:00 UTC",SIVX41-48 EDZW 2100,
+23:15,"Weather report Eastern Mediterranean Sea (in English), see 11:15 UTC",FQMM79 EDZW 1800,
+"as
+available",Warnings for Baltic Sea (in English),"WOBQ61
+EDZW GGgg",
+"as
+available",Warnings for North Sea and Baltic Sea (in English),"WOEN69
+EDZW GGgg",

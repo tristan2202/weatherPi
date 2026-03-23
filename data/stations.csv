@@ -1,0 +1,2396 @@
+# WMO surface station lookup — generated from station_list_website_01012024.csv
+# id,name,country,lat,lon
+01001,Jan Mayen,NO,70.9333,-8.6667
+01002,Verlegenhuken,NO,80.0667,16.25
+01003,Hornsund,NO,77.0,15.5333
+01006,Edgeoya,NO,78.25,22.8167
+01007,Ny-alesund,NO,78.9167,11.9333
+01008,Svalbard Ap,NO,78.25,15.5
+01009,Karl Xii Oya,NO,80.65,25.0
+01010,Andoya,NO,69.3167,16.1333
+01011,Kvitoya,NO,80.1,31.4667
+01013,Isfjord Radio,NO,78.0667,13.6167
+01015,Hekkingen Lh,NO,69.6,17.8333
+01016,Kongsoya,NO,78.9167,28.9
+01017,Akseloya,NO,77.6833,14.7667
+01018,Andoya-trolltinden,NO,69.2333,16.0
+01020,Sorkappoya,NO,76.4833,16.55
+01023,Bardufoss,NO,69.05,18.55
+01025,Tromso/Langnes,NO,69.6833,18.9167
+01026,Tromso,NO,69.65,18.9333
+01027,Tromso-holt,NO,69.65,18.9167
+01028,Bjornoya,NO,74.5167,19.0167
+01030,Kistefjell,NO,69.2833,18.1333
+01033,Torsvag Lh,NO,70.25,19.5
+01035,Lyngen Gjerdvassbu,NO,69.5667,20.1
+01036,Nordnesfjellet,NO,69.5667,20.4333
+01037,Skibotn 2,NO,69.3833,20.2833
+01042,Hasvik-sluskfjellet,NO,70.6,22.45
+01043,Rognsundet,NO,70.4167,22.8167
+01044,Hasvik Ap,NO,70.4833,22.15
+01045,Nordstraum I Kvaenangen,NO,69.8333,21.9
+01046,Sorkjosen,NO,69.7833,20.95
+01047,Kautokeino,NO,69.0,23.0333
+01049,Alta Lufthavn,NO,69.9833,23.35
+01052,Hammerfest Ap,NO,70.6833,23.6833
+01055,Fruholmen Lh,NO,71.1,23.9833
+01057,Cuovddatmohkki,NO,69.3667,24.4333
+01058,Suolovuopmi Lulit,NO,69.5833,23.5333
+01059,Banak,NO,70.0667,24.9833
+01062,Hopen,NO,76.5167,25.0167
+01064,Iskoras Ii,NO,69.3,25.35
+01065,Karasjok,NO,69.4667,25.5
+01068,Honningsvag Ap,NO,71.0167,25.9833
+01074,Mehamn Ap,NO,71.0333,27.8333
+01078,Slettnes Lh,NO,71.0833,28.2167
+01083,Berlevag Ap,NO,70.8667,29.0333
+01084,Pasvik,NO,69.45,30.0333
+01086,Batsfjord Ap,NO,70.6,29.7
+01088,Vadso Ap,NO,70.0667,29.8333
+01089,Kirkenes,NO,69.7333,29.9
+01091,Losistua,NO,68.1833,17.7833
+01092,Makkaur Lh,NO,70.7,30.0667
+01098,Vardo,NO,70.3667,31.1
+01099,Vardo Ap,NO,70.35,31.05
+01102,Sklinna Lh,NO,65.2,11.0
+01105,Rotvaer,NO,68.3667,15.95
+01107,Rost Ap,NO,67.5333,12.1
+01108,Vega-vallsjo,NO,65.7,11.85
+01112,Bronnoysund Ap,NO,65.45,12.2167
+01114,Reipa,NO,66.9,13.65
+01115,Myken,NO,66.7667,12.4833
+01116,Sandnessjoen Ap,NO,65.9667,12.4667
+01117,Tjotta,NO,65.8333,12.4333
+01121,Solvaer Iii,NO,66.3667,12.6167
+01122,Mosjoen Ap,NO,65.7833,13.2167
+01132,Majavatn V,NO,65.1667,13.3667
+01133,Laksfors,NO,65.6167,13.2833
+01135,Seljelia,NO,66.1333,13.5833
+01136,Soemna/Kvaloyfjellet,NO,65.2167,12.0
+01139,Vaeroy Heliport,NO,67.65,12.7167
+01143,Drag-ajluokta,NO,68.05,16.0833
+01144,Helligvaer Ii,NO,67.4,13.9
+01146,Skamdal,NO,66.2333,13.9
+01147,Varntresk,NO,65.8333,14.2
+01148,Storforshei,NO,66.4,14.5333
+01150,Hjartasen,NO,66.5,14.95
+01151,Mo I Rana Ap,NO,66.3667,14.3
+01152,Bodo Vi,NO,67.2667,14.3667
+01156,Bo I Vesteralen,NO,68.6,14.4333
+01158,Setsa,NO,67.1667,15.4833
+01160,Skrova Lh,NO,68.15,14.65
+01161,Svolvaer Ap,NO,68.25,14.6667
+01162,Stokmarknes Ap,NO,68.5833,15.0333
+01169,Saltdal-nordnes,NO,66.9333,15.3167
+01180,Harstad,NO,68.8,16.5333
+01183,Evenes Ap,NO,68.4833,16.6833
+01192,Straumsnes,NO,68.4333,17.6667
+01198,Dividalen Ii,NO,68.7833,19.7
+01199,Sihccajavri,NO,68.75,23.5333
+01203,Krakenes,NO,62.0333,4.9833
+01205,Svinoy Lh,NO,62.3333,5.2667
+01209,Orsta-volda Ap,NO,62.1833,6.0833
+01210,Alesund/Vigra,NO,62.5667,6.1167
+01212,Ona Ii,NO,62.8667,6.5333
+01214,Rekdal,NO,62.65,6.75
+01217,Molde Ap,NO,62.75,7.2667
+01218,Tafjord,NO,62.2333,7.4167
+01220,Mannen,NO,62.45,7.7667
+01221,Tagdalen,NO,63.05,9.0833
+01223,Kristiansund Ap,NO,63.1167,7.8167
+01224,Aalesund,NO,62.4667,6.2167
+01225,Veiholmen,NO,63.5167,7.95
+01227,Innerdalen,NO,62.7167,8.7833
+01228,Sula,NO,63.85,8.4667
+01229,Lebergsfjellet,NO,62.5167,6.8667
+01230,Bjorli,NO,62.25,8.2
+01232,Marstein,NO,62.45,7.8333
+01233,Dombaas,NO,62.0667,9.1167
+01234,Orkdal-thamshamn,NO,63.3167,9.85
+01237,Hitra,NO,63.5167,9.1167
+01238,Fokstugu,NO,62.1167,9.2833
+01239,Hjerkinn Ii,NO,62.2167,9.55
+01240,Halten Lh,NO,64.1667,9.4
+01241,Orland Iii,NO,63.7,9.6167
+01242,Afjord Ii,NO,63.9667,10.2167
+01245,Oppdal-seter,NO,62.6,9.6667
+01250,Folldal-fredheim,NO,62.1333,10.0
+01253,Soknedal,NO,62.95,10.1833
+01254,Kotsoy,NO,62.9833,10.5667
+01257,Trondheim/Voll,NO,63.4167,10.45
+01259,Buholmrasa Lh,NO,64.4,10.45
+01262,Nordoyan Lh,NO,64.8,10.55
+01265,Tynset-hansmoen,NO,62.2667,10.7333
+01270,Kvithamar,NO,63.4833,10.8833
+01271,Trondheim/Vernes,NO,63.4667,10.9333
+01272,Frosta,NO,63.5667,10.7
+01273,Selbu,NO,63.2167,11.0
+01277,Steinkjer,NO,64.0167,11.45
+01281,Namsskogan,NO,64.75,12.85
+01282,Rorvik Ap,NO,64.8333,11.1333
+01287,Solendet,NO,62.6833,11.8167
+01288,Roros Ap,NO,62.5833,11.35
+01290,Namsos Ap,NO,64.4667,11.5667
+01291,Gartland,NO,64.5333,12.3833
+01293,Meraker-egge,NO,63.4167,11.7333
+01300,Gullfaks C,NO,61.2,2.2667
+01304,Ytteroyane Lh,NO,61.5667,4.6833
+01307,Fedje,NO,60.7833,4.7167
+01308,Furuneset,NO,61.3,5.05
+01310,Floro Ap,NO,61.5833,5.0333
+01311,Bergen/Flesland,NO,60.2833,5.2333
+01314,Fossmark,NO,60.5167,5.7167
+01315,Evanger,NO,60.65,6.1167
+01317,Bergen/Florida,NO,60.3833,5.3333
+01319,Takle,NO,61.0333,5.3833
+01320,Sandane Ap,NO,61.8333,6.1
+01321,Stryn,NO,61.9167,6.5667
+01323,Forde Ap,NO,61.3833,5.7667
+01326,Modalen Iii,NO,60.85,5.9667
+01327,Kvamskogen-jonshogdi,NO,60.3833,5.9667
+01329,Kvamsoy,NO,60.3667,6.2833
+01332,Fjaerland-bremuseet,NO,61.4167,6.7667
+01336,Bulken,NO,60.65,6.2167
+01337,Vossevangen,NO,60.6333,6.4333
+01338,Vangsnes,NO,61.1667,6.65
+01340,Fet I Eidfjord,NO,60.4167,7.2833
+01342,Ullensvang,NO,60.3167,6.65
+01344,Mjolfjell,NO,60.7,6.9333
+01345,Klevavatnet,NO,60.7167,7.2167
+01346,Midtstova,NO,60.65,7.2833
+01347,Sogndal Ap,NO,61.15,7.1333
+01350,Finsevatn,NO,60.6,7.5333
+01352,Sandhaug,NO,60.1833,7.4833
+01355,Laerdal Iv,NO,61.1,7.5
+01357,Hollekolten,NO,60.8667,8.5167
+01358,Hemsedal Ii,NO,60.85,8.6
+01359,Geilo-oldebraten,NO,60.5333,8.2
+01360,Brata-slettom,NO,61.9,7.9
+01361,Grotli Iii,NO,62.0167,7.6667
+01362,Juvvasshoe,NO,61.6833,8.3667
+01363,Dagali Ap,NO,60.4167,8.5333
+01364,Filefjell,NO,61.1833,8.1167
+01365,Beitostolen Ii,NO,61.25,8.9167
+01366,Sognefjell,NO,61.5667,8.0
+01367,Fagernes,NO,60.9833,9.2167
+01368,Fagernes Ap,NO,61.0167,9.3
+01370,Skabu,NO,61.5333,9.4
+01371,Loken I Volbu,NO,61.1167,9.0667
+01373,Nesbyen-todokk,NO,60.5667,9.1333
+01374,Vest-torpa Ii,NO,60.9333,10.0333
+01375,Kvitfjell,NO,61.4667,10.1333
+01376,Gulsvik Ii,NO,60.3833,9.6
+01378,Lillehammer-saetherengen,NO,61.1,10.4833
+01380,Venabu,NO,61.65,10.1
+01381,Apelsvoll,NO,60.7,10.8667
+01382,Kise,NO,60.7667,10.8
+01383,Evenstad-dih,NO,61.4333,11.0833
+01384,Oslo/Gardermoen,NO,60.2,11.0833
+01385,Hamar,NO,60.8167,11.0667
+01386,Hamar Ii,NO,60.8,11.1
+01387,Favang,NO,61.45,10.1833
+01389,Rena Ap,NO,61.1833,11.3667
+01392,Flisa Ii,NO,60.6167,12.0167
+01393,Drevsjo,NO,61.8833,12.05
+01397,Trysil Vegstasjon,NO,61.3,12.2667
+01400,Ekofisk,NO,56.55,3.2167
+01403,Utsira Lh,NO,59.3,4.8667
+01406,Slatteroy Lh,NO,59.9,5.0667
+01408,Haugesund Ap,NO,59.35,5.2167
+01411,Kvitsoy - Nordbo,NO,59.0667,5.4167
+01412,Obrestad,NO,58.6667,5.55
+01413,Saerheim,NO,58.7667,5.65
+01414,Rover,NO,59.4333,5.0833
+01415,Stavanger/Sola,NO,58.8833,5.6333
+01416,Stavanger Vaaland,NO,58.95,5.7333
+01417,Nedre Vats,NO,59.5,5.7167
+01418,Austevoll,NO,60.0167,5.2
+01419,Liarvatn,NO,59.05,6.1167
+01422,Fister_sigmundstad,NO,59.1667,6.0333
+01424,Sauda,NO,59.65,6.35
+01425,Eik Hove,NO,58.5,6.5
+01426,Eigeroya,NO,58.4333,5.8667
+01427,Lista Lh,NO,58.1167,6.5667
+01429,Roldalsfjellet,NO,59.8333,6.7333
+01430,Mandal Iii,NO,58.0167,7.45
+01431,Sirdal-sinnes,NO,58.9167,6.9167
+01434,Vaagsli,NO,59.7667,7.3667
+01435,Haukeliseter Testfelt,NO,59.8167,7.2167
+01436,Lindesnes Lh,NO,57.9833,7.05
+01439,Konsmo,NO,58.2833,7.4333
+01440,Blasjo,NO,59.3333,6.8833
+01441,Hovden-lundane,NO,59.5833,7.3833
+01442,Byglandsfjord,NO,58.6833,7.8
+01444,Valle,NO,59.2,7.5333
+01447,Hoydalsmo Ii,NO,59.5,8.2
+01448,Oksoy Lh,NO,58.0667,8.05
+01449,Gjerstad,NO,58.8667,9.0333
+01450,Mosstrand Ii,NO,59.8333,8.1833
+01452,Kristiansand/Kjevik,NO,58.2,8.0833
+01453,Hynnekleiv,NO,58.6,8.4167
+01455,Tveitsund,NO,59.0333,8.5167
+01459,Nelaug,NO,58.65,8.6333
+01461,Gaustatoppen,NO,59.85,8.65
+01462,Porsgrunn,NO,59.0833,9.6667
+01463,As,NO,59.6667,10.7833
+01464,Landvik,NO,58.3333,8.5167
+01465,Torungen Lh,NO,58.4,8.7833
+01466,Kjeller Ap,NO,59.9667,11.0333
+01467,Lyngor Lh,NO,58.6333,9.15
+01468,Kongsvinger,NO,60.1833,12.0
+01469,Honefoss-hoyby,NO,60.1667,10.25
+01470,Gvarv,NO,59.3833,9.2167
+01471,Veggli Ii,NO,60.05,9.15
+01473,Kongsberg Brannstasjon,NO,59.6167,9.6333
+01476,Jomfruland Lh,NO,58.85,9.5667
+01477,Konnerud,NO,59.7167,10.15
+01478,Svenner Lh,NO,58.9667,10.15
+01480,Drammen Berskog,NO,59.75,10.1167
+01481,Melsom,NO,59.2333,10.35
+01482,Ferder Lh,NO,59.0333,10.5167
+01483,Torp,NO,59.1833,10.25
+01484,Aurskog,NO,59.9167,11.5833
+01485,Sande-galleberg,NO,59.6167,10.2167
+01486,Asker,NO,59.85,10.4333
+01488,Hakadal,NO,60.1167,10.8333
+01489,Bjornholt,NO,60.05,10.6833
+01490,Tryvannshogda,NO,59.9833,10.6667
+01492,Oslo-blindern,NO,59.95,10.7167
+01493,Sarpsborg,NO,59.2833,11.1167
+01494,Rygge,NO,59.3667,10.8
+01495,Stromtangen Lh,NO,59.15,10.8333
+02013,Ritsem,SE,67.7333,17.4667
+02019,Katterjkk A,SE,68.4167,18.1667
+02024,Vietas,SE,67.5,18.3
+02028,Tarfala Sol,SE,67.9167,18.6
+02029,Tarfala,SE,67.9167,18.6
+02031,Rensjn,SE,68.0667,19.8333
+02036,Nikkaluokta,SE,67.85,19.0333
+02038,Latnivaara,SE,67.25,20.2667
+02044,Kiruna,SE,67.8167,20.3333
+02045,Kiruna Sol,SE,67.8333,20.4167
+02049,Gllivarre,SE,67.15,20.65
+02055,Naimakka,SE,68.6833,21.5333
+02064,Saittarova,SE,67.3333,22.2333
+02071,Norrkping Sol,SE,58.5833,16.15
+02072,Parkalompolo,SE,67.7333,22.8333
+02081,Karesuando A,SE,68.4333,22.5
+02091,Visby Sol,SE,57.6667,18.35
+02095,Pajala,SE,67.2,23.3833
+02101,Hemavan,SE,65.8,15.0833
+02102,Stekenjokk,SE,65.1,14.5167
+02103,Gierevarto,SE,67.7833,15.0667
+02110,Gielas,SE,65.3333,15.0667
+02119,Kvikkjokk,SE,66.8833,18.0167
+02121,Mierkenis,SE,66.6833,16.1167
+02124,Arjeplog,SE,66.05,17.8667
+02126,Gunnarn A,SE,65.0,17.7167
+02135,Buresjn,SE,65.5667,17.8667
+02141,Tjkaape,SE,66.3167,19.2167
+02147,Mal-brnnan,SE,65.15,18.6
+02149,Arvidsjaur,SE,65.6,19.2667
+02151,Jokkmokk Flygplats,SE,66.4833,20.1667
+02154,Vidsel,SE,65.8833,20.15
+02161,Nattavaara,SE,66.75,20.9333
+02171,Boden,SE,65.8,21.6333
+02173,Lvsbyn,SE,64.6667,21.0667
+02174,Lakatrsk,SE,66.2833,21.1333
+02176,Pite-rnnskr,SE,65.0333,21.5667
+02181,Svartbyn,SE,66.2667,22.85
+02183,Lule Sol,SE,65.55,22.1167
+02184,Paharova,SE,66.8167,22.3333
+02186,Lule,SE,65.55,22.1333
+02188,Rdkallen,SE,65.3167,22.3833
+02191,Storn,SE,65.7,23.1
+02197,Haparanda A,SE,65.8333,24.15
+02199,Ylinenjrvi,SE,66.6167,23.4667
+02205,Storlien-visjvalen,SE,63.3,12.1167
+02207,Storlien-storvallen,SE,63.2833,12.1167
+02209,Sylarna,SE,63.05,12.2833
+02210,Blhammaren,SE,63.1833,12.1667
+02219,Gddede,SE,64.5,14.2167
+02221,Korsvattnet,SE,63.8333,13.5
+02226,Stersund-frsn,SE,63.2,14.5
+02229,Stersund Sol,SE,63.2,14.4833
+02230,Gubbhgen,SE,64.2167,15.55
+02231,Fllinge,SE,63.6833,14.6
+02236,Hallhxsen,SE,63.7667,15.3333
+02242,Hoting,SE,64.0833,16.2333
+02243,Junsele,SE,63.6833,16.95
+02245,Vilhelmina,SE,64.5833,16.85
+02247,Krngede,SE,63.15,16.1667
+02254,Sele,SE,64.1667,17.3167
+02260,Vstmarkum,SE,63.1333,18.25
+02261,Lycksele,SE,64.55,18.7167
+02263,Fredrika,SE,64.0833,18.3667
+02265,Hemling,SE,63.65,18.55
+02267,Rnskldsviks Flyplats,SE,63.4167,18.9833
+02269,Skagsudde,SE,63.1833,19.0167
+02271,Norsj,SE,64.9333,19.3833
+02282,Petistrsk,SE,64.5667,19.7
+02283,Ume Sol,SE,63.8167,20.2333
+02284,Jrnsklubb,SE,63.4333,19.6833
+02286,Ume Flygplats,SE,63.8,20.2833
+02287,Holmn,SE,63.8167,20.8667
+02293,Skellefte Flygplats,SE,64.6167,21.0833
+02297,Bjurklubb,SE,64.4833,21.5833
+02307,Idre Fjll,SE,61.8833,12.85
+02308,Tnns,SE,62.45,12.6667
+02316,Srna,SE,61.6833,13.1833
+02317,Dravagen,SE,62.1,13.6167
+02319,Brtnan,SE,62.75,13.85
+02321,Lvdalen,SE,61.25,14.0333
+02325,Klvsjhjden,SE,62.5,14.15
+02327,Sveg A,SE,62.05,14.4
+02329,Hamra,SE,61.6667,15.0
+02331,Hunge,SE,62.75,15.0833
+02338,Edsbyn,SE,61.3667,15.7167
+02343,Torpshammar,SE,62.5,16.2833
+02347,Delsbo,SE,61.8333,16.55
+02355,Kuggren,SE,61.7,17.5333
+02366,Sundsvall,SE,62.5167,17.45
+02368,Brmn,SE,62.2167,17.75
+02382,Lung,SE,62.65,18.1
+02403,Naven,SE,58.7,13.1167
+02407,Malung A,SE,60.6833,13.7
+02408,Blomskog,SE,59.2167,12.0833
+02411,Arvika,SE,59.6667,12.6333
+02417,Plgrunden,SE,58.75,19.15
+02418,Karlstad Flygplats,SE,59.4333,13.3333
+02419,Karlstad Sol,SE,59.3667,13.4667
+02423,Sunne,SE,59.7,13.1167
+02426,Gustavsfors,SE,60.15,13.8
+02429,Daglsen,SE,59.6667,14.1833
+02431,Kloten,SE,59.8667,15.25
+02432,Rebro,SE,59.2333,15.05
+02435,Borlnge,SE,60.4333,15.5167
+02437,Borlnge Sol,SE,60.4833,15.4333
+02440,Mot,SE,60.9667,16.4333
+02441,Mora,SE,60.9667,14.5
+02443,Enkping,SE,59.65,17.1167
+02449,Eskilstuna,SE,59.3833,16.45
+02450,Eggegrund,SE,60.7333,17.5667
+02452,Kilsbergen-suttarboda,SE,59.3,14.9
+02453,Gvle,SE,60.7167,17.1667
+02456,Film,SE,60.2333,17.9
+02458,Uppsala,SE,59.9,17.6
+02460,Stockholm/Arlanda,SE,59.6333,17.95
+02462,Upppsala Aut,SE,59.6333,17.95
+02464,Stockholm/Bromma,SE,59.3667,17.9
+02468,Stora Spnsberget,SE,60.3833,15.1333
+02469,Tullinge,SE,59.1833,17.9167
+02476,Floda,SE,59.05,16.4
+02481,Sala,SE,59.9167,16.6833
+02482,Kerstinbo,SE,60.2667,16.9833
+02483,Stockholm Sol,SE,59.35,18.0667
+02484,Stockholm/Observatoriet,SE,59.5667,18.1
+02486,Adels,SE,59.3667,17.5167
+02487,Stavsns,SE,59.3,18.7
+02488,Rskr,SE,60.5333,18.3833
+02489,Berga,SE,59.0667,18.1
+02490,Svanberga,SE,59.8333,18.6333
+02492,Svenska Hgarna Sol,SE,59.45,19.5
+02493,Sderarm,SE,59.75,19.4167
+02498,Svenska Hgarna A,SE,59.45,19.5
+02500,Nordkoster,SE,58.9,11.0167
+02501,Vderarna,SE,58.5833,11.0667
+02503,Nordkoster Sol,SE,58.8833,11.0
+02505,Mseskr,SE,58.1,11.3333
+02513,Gteborg,SE,57.7,12.0
+02516,Vinga,SE,57.6333,11.6
+02518,Nidingen,SE,57.3,11.9
+02520,Stens,SE,58.4333,12.7167
+02531,Gteborg Sol,SE,57.6833,11.9833
+02536,Rngedala,SE,57.7833,13.1667
+02539,Ullared,SE,57.1167,12.7833
+02540,Kroppefjll,SE,58.6,12.2
+02542,Hllum,SE,58.3167,13.0333
+02544,Karlsborg,SE,58.5167,14.5
+02545,Axstl,SE,58.5667,14.5667
+02546,Grdsj,SE,58.8833,14.3833
+02548,Visings,SE,58.1,14.4167
+02549,Tomtabacken,SE,57.5,14.4667
+02550,Jnkping/Axamo,SE,57.75,14.0833
+02552,Malexander,SE,58.0667,15.2333
+02554,Kettstaka,SE,58.7167,15.0333
+02556,Hagshult,SE,57.3,14.1333
+02557,Horn,SE,57.8833,15.8667
+02558,Kolmrden-strmsfors,SE,58.6833,16.3167
+02559,Gladhammar,SE,57.7,16.4667
+02561,Kvarn,SE,58.6333,15.4333
+02562,Linkping/Malmsltt,SE,58.4,15.5333
+02563,Harstena,SE,58.25,17.0167
+02565,Mlilla,SE,57.3833,15.8
+02567,Landsort,SE,58.75,17.8667
+02573,Lands Norra Udde Sol,SE,57.3667,17.1
+02574,Norrkping,SE,58.5833,16.15
+02575,Lands Norra Udde,SE,57.3667,17.1
+02587,Frsund-ar,SE,57.9167,18.95
+02589,Gotska Sandn,SE,58.4,19.2
+02590,Visby Flygplats,SE,57.6667,18.35
+02598,Stergarnsholm,SE,57.4333,18.9833
+02604,Halmstad,SE,56.6833,12.8167
+02605,Hallands Vder,SE,56.45,12.55
+02607,Ngelholm/Barkkra,SE,56.3,12.85
+02611,Helsingborg,SE,56.0333,12.7667
+02615,Falsterbo A,SE,55.3833,12.8167
+02618,Torup,SE,56.95,13.0667
+02622,Ljungby,SE,56.85,13.8833
+02623,Hrby,SE,55.8667,13.6667
+02625,Skillinge,SE,55.4833,14.3167
+02628,Han,SE,56.0167,14.85
+02629,Hstveda,SE,56.2667,13.9333
+02632,Utklippan,SE,55.95,15.7
+02633,Lund Sol,SE,55.7167,13.2167
+02635,Malm,SE,55.5667,13.0667
+02636,Malm/Sturup,SE,53.5167,13.3833
+02643,Vxj Sol,SE,56.9333,14.7333
+02644,Lands Sdra Udde,SE,56.2,16.4
+02648,Vxj,SE,56.85,14.8333
+02661,Kosta,SE,56.85,15.45
+02664,Ronneby-brekkra,SE,56.2667,15.25
+02665,Karlskrona Sol,SE,56.1167,15.5833
+02667,Karlskrona-sderstjerna,SE,56.15,15.5833
+02670,Kalmar,SE,56.6833,16.3
+02678,Hoburg Sol,SE,56.9167,18.15
+02679,Hoburg A,SE,56.9167,18.15
+02701,Enonteknö Kilpisjärvi Saana,FI,69.0667,20.85
+02702,Inari Kaamanen,FI,69.1333,27.2667
+02704,Hattula Lepaa,FI,61.1,24.3167
+02705,Pelkosenniemi Pyhätunturi,FI,67.0167,27.2167
+02706,Lohja Porla,FI,60.25,24.05
+02708,Karvia Alkkia,FI,62.1833,22.8
+02710,Vesanto Sonkari,FI,62.9167,26.4167
+02714,Vaala Pelso,FI,64.5,26.4167
+02717,Kittilä Pokka,FI,68.1667,25.7833
+02718,Puumala Parish,FI,61.5167,28.1833
+02719,Sodankylä Lokka,FI,67.8167,27.75
+02720,Kittilä Airport,FI,67.7,24.85
+02721,Kokkola Tankar,FI,63.95,22.85
+02722,Inari Saariselkä Tourist Center,FI,68.4167,27.4167
+02724,Lumparland Långnäs Harbour,FI,60.1167,20.3
+02725,Halsua Purola,FI,63.45,24.45
+02726,Enontekiö Näkkälä,FI,68.6,23.5833
+02727,Asikkala Pulkkilanharju,FI,61.2667,25.5167
+02732,Kuopio Ritoniemi,FI,62.8,27.9
+02733,Lappeenranta Konnunsuo,FI,61.0333,28.5667
+02734,Parikkala Koitsanlahti,FI,61.45,29.4667
+02735,Virrat Äijänneva,FI,62.3333,23.55
+02736,Juva Partala,FI,61.9,27.8833
+02737,Toholampi Laitala,FI,63.8167,24.1667
+02738,Pyhäjärvi Ojakylä,FI,63.7333,25.7
+02739,Sotkamo Kuolaniemi,FI,64.1167,28.3333
+02741,Jomala Jomalaby,FI,60.1833,19.9833
+02743,Kemiönsaari Vänö,FI,59.8667,22.2
+02744,Tampere Tampella,FI,61.5,23.7667
+02745,Salla Naruska,FI,67.1667,29.1833
+02746,Hanko Tulliniemi,FI,59.8167,22.9167
+02747,Turku Rajakari,FI,60.3833,22.1
+02749,Kuusamo Juuma,FI,66.3167,29.4
+02750,Hanko Tvärminne,FI,59.85,23.25
+02751,Pori Tahkoluoto Harbour,FI,61.6333,21.3833
+02752,Kristiinankaupunki Lighthouse,FI,62.2,21.1667
+02753,Kankaanpää Niinisalo Airfield,FI,61.8333,22.4667
+02754,Hämeenlinna Katinen,FI,61.0,24.5
+02755,Ylivieska Airfield,FI,64.05,24.7167
+02756,Salo Kärkkä,FI,60.3667,23.1167
+02757,Raasepori Jussarö,FI,59.8167,23.5667
+02758,Vihti Maasoja,FI,60.4167,24.4
+02759,Porvoo Harabacka,FI,60.3833,25.6
+02760,Kuusamo Ruka Talvijärvi,FI,66.1667,29.1333
+02761,Rauma Kylmäpihlaja,FI,61.15,21.3
+02763,Tampere Härmälä,FI,61.4667,23.75
+02764,Kittilä Lompolonvuoma,FI,68.0,24.2167
+02765,Luhanka Judinsalo,FI,61.7,25.5
+02766,Ilomantsi Pötsonvaara,FI,63.15,31.05
+02767,Hämeenlinna Lammi Pappila,FI,61.05,25.0333
+02768,Heinola Asemantaus,FI,61.2,26.05
+02769,Kauhajoki Kuja-kokko,FI,62.4167,22.1833
+02770,Juupajoki Hyytiälä,FI,61.85,24.2833
+02771,Joutsa Savenaho,FI,61.8833,26.1
+02772,Rantasalmi Rukkasluoto,FI,62.0667,28.5667
+02773,Turku Artukainen,FI,60.45,22.1833
+02774,Mäntsälä Hirvivaara,FI,60.6333,25.2
+02777,Salo Kiikala Airfied,FI,60.4667,23.65
+02778,Savonlinna Punkaharju Laukansaari,FI,61.8,29.3167
+02780,Korsnäs Bredskäret,FI,62.9333,21.1833
+02781,Maalahti Strömmingsbådan,FI,62.9833,20.7333
+02787,Alajärvi Möksy,FI,63.0833,24.25
+02788,Kuopio Maaninka,FI,63.15,27.3167
+02789,Rautavaara Ylä-luosta,FI,63.3833,28.6667
+02790,Kumlinge Parish,FI,60.25,20.75
+02791,Juuka Niemelä,FI,63.2333,29.2333
+02793,Liperi Tuiskavanluoto,FI,62.55,29.6667
+02794,Kirkkonummi Mäkiluoto,FI,59.9167,24.35
+02795,Helsinki Harmaja,FI,60.1,24.9833
+02796,Lieksa Lampela,FI,63.3167,30.05
+02797,Haapavesi Mustikkamäki,FI,64.15,25.4167
+02798,Valtimo Parish,FI,63.6667,28.8333
+02799,Kuhmo Kalliojoki,FI,64.3,30.1667
+02800,Raahe Nahkiainen,FI,64.6167,23.9
+02801,Enontekiö Kilpisjärvi,FI,69.0333,20.7833
+02803,Siikajoki Ruukki,FI,64.6833,25.0833
+02804,Taivalkoski Parish,FI,65.5667,28.2167
+02805,Utsjoki Kevo,FI,69.75,27.0
+02807,Inari Ivalo Airport,FI,68.6167,27.4167
+02811,Kuusamo Kiutaköngäs,FI,66.3667,29.3167
+02812,Ylitornio Meltosjärvi,FI,66.5333,24.65
+02813,Rovaniemi Apukka,FI,66.5833,26.0167
+02814,Kemijärvi Airfield,FI,66.7167,27.15
+02815,Savukoski Parish,FI,67.2833,28.1833
+02816,Sodankylä Vuotso,FI,68.0833,27.1833
+02817,Inari Saariselkä Kaunispää,FI,68.4333,27.45
+02818,Inari Raja-jooseppi,FI,68.4833,28.3
+02819,Salla Värriötunturi,FI,67.75,29.6167
+02820,Muonio Laukukero,FI,68.0667,24.0333
+02821,Muonio Sammaltunturi,FI,67.9667,24.1167
+02823,Muonio Parish,FI,67.95,23.6833
+02824,Kittilä Kenttärova,FI,67.9833,24.2333
+02825,Utsjoki Nuorgam,FI,70.0833,57.9
+02827,Inari Väylä,FI,69.0667,27.5
+02828,Kaarina Yltöinen,FI,60.3833,22.55
+02829,Hyvinkää Hyvinkäänkylä,FI,60.6,24.8
+02830,Kouvola Anjala,FI,60.7,26.8167
+02831,Virolahti Koivuniemi,FI,60.5333,27.6667
+02832,Tohmajärvi Kemie,FI,62.2333,30.35
+02833,Seinäjoki Pelmaa,FI,62.9333,22.4833
+02834,Vieremä Kaarakkala,FI,63.8333,27.2167
+02835,Inari Nellim,FI,68.85,28.3
+02836,Sodankylä Tähtelä,FI,67.3667,26.6333
+02844,Pello Parish,FI,66.7667,23.9667
+02845,Rovaniemi Airport,FI,66.5667,25.8333
+02847,Rovaniemi Railway Station,FI,66.5,25.7167
+02849,Salla Parish,FI,66.8167,28.6833
+02850,Varkaus Kosulanniemi,FI,62.3167,27.9
+02851,Oulu Oulunsalo Pellonpää,FI,64.9333,25.3667
+02857,Inari Angeli Lintupuoliselkä,FI,68.9,25.7333
+02858,Inari Kirakkajärvi,FI,69.5833,28.9
+02859,Puolanka Paljakka,FI,64.6667,28.05
+02860,Kittilä Parish,FI,67.65,24.9
+02862,Kemi Ajos,FI,65.6667,24.5167
+02863,Kemi I Lighthouse,FI,65.3833,24.1
+02864,Kemi Kemi-tornio Airport,FI,65.7833,24.5833
+02866,Pudasjärvi Airfield,FI,65.4,26.9667
+02868,Kuusamo Rukatunturi,FI,66.1667,29.15
+02869,Kuusamo Airport,FI,65.9833,29.2333
+02872,Raahe Lapaluoto Harbour,FI,64.6667,24.4
+02873,Hailuoto Marjaniemi,FI,65.0333,24.5667
+02874,Hailuoto Keskikylä,FI,65.0167,24.7333
+02876,Oulu Vihreäsaari Harbour,FI,65.0,25.4
+02881,Ranua Airfield,FI,65.9833,26.3667
+02882,Kiittilä Matorova,FI,67.9833,24.2333
+02883,Kajaani Petäisenniska,FI,64.2167,27.75
+02888,Inari Seitalaassa,FI,69.05,27.75
+02889,Suomussalmi Pesiö,FI,64.9333,28.75
+02890,Utsjoki Kevo Kevojärvi,FI,69.75,27.0167
+02897,Kajaani Airport,FI,64.2833,27.6667
+02903,Kruunupyy Kokkola-pietarsaari Airport,FI,63.7167,23.1333
+02906,Kemiönsaari Kemiö,FI,60.1667,22.75
+02907,Kalajoki Ulkokalla,FI,64.3333,23.45
+02910,Mustasaari Valassaaret,FI,63.4333,21.0667
+02913,Kauhava Airfield,FI,63.1167,23.0333
+02915,Viitasaari Haapaniemi,FI,63.0833,25.8667
+02917,Siilinjärvi Kuopio Airport,FI,63.0,27.8
+02919,Lappeenranta Hiekkapakka,FI,61.2,28.4667
+02920,Pietarsaari Kallan,FI,63.75,22.5167
+02924,Ähtäri Myllymäki,FI,62.5333,24.2167
+02926,Pori Railway Station,FI,61.4833,21.7833
+02927,Multia Karhila,FI,62.5167,24.8
+02928,Joensuu Linnunlahti,FI,62.6,29.7167
+02929,Liperi Joensuu Airport,FI,62.6667,29.6167
+02931,Kaskinen Sälgrund,FI,62.3333,21.1833
+02935,Jyväskylä Airport,FI,62.4,25.6667
+02937,Kokemäki Tulkkila,FI,60.25,22.35
+02939,Ilomantsi Mekrijärvi,FI,62.7667,30.9667
+02942,Kankaanpää Niinisalo Puolustusvoimat,FI,61.8333,22.4667
+02943,Tampere Siilinkari,FI,61.5167,23.75
+02944,Pirkkala Tampere-pirkkala Airport,FI,61.4167,23.6167
+02945,Jämsä Halli Airport,FI,61.85,24.8
+02946,Jämsä Halli Lentoasemantie,FI,61.8667,24.8167
+02947,Mikkeli Airport,FI,61.6833,27.2
+02948,Savonlinna Airport,FI,61.95,28.9333
+02949,Somero Salkola,FI,60.65,23.8
+02950,Parainen Fagerholm,FI,60.1167,21.7
+02955,Kuopio Savilahti,FI,62.9,27.6333
+02956,Kouvola Utti Lentoportintie,FI,60.8833,26.9333
+02957,Vaasa Klemettilä,FI,63.1,21.6333
+02958,Lappeenranta Airport,FI,61.05,28.15
+02959,Lappeenranta Lepola,FI,61.05,28.2167
+02963,Jokioinen Ilmala,FI,60.8167,23.5
+02964,Kustavi Isokari,FI,60.7167,21.0333
+02966,Kouvola Utti Airport,FI,60.9,26.95
+02967,Kotka Haapasaari,FI,60.2833,27.1833
+02974,Vantaa Helsinki-vantaa Airport,FI,60.3333,24.95
+02976,Kotka Rankki,FI,60.3833,26.9667
+02978,Helsinki Kaisaniemi,FI,60.1667,24.9333
+02979,Kökär Bogskär,FI,59.5,20.35
+02980,Lemland Nyhamn,FI,59.9667,19.95
+02981,Parainen Utö,FI,59.7833,21.3667
+02982,Hanko Russarö,FI,59.7667,22.95
+02983,Nurmijärvi Röykkä,FI,60.5167,24.65
+02984,Inkoo Bågaskär,FI,59.9333,24.0167
+02985,Espoo Tapiola,FI,60.1833,24.7833
+02986,Espoo Nuuksio,FI,60.2833,24.5667
+02987,Porvoo Kalbådagrund,FI,59.9833,25.6
+02989,Helsinki Lighthouse,FI,59.95,24.9333
+02991,Porvoo Emäsalo,FI,60.2,25.6333
+02992,Loviisa Orrengrund,FI,60.2667,26.45
+02993,Hammarland Märket,FI,60.3,19.1333
+02994,Porvoo Kilpilahti Harbour,FI,60.3,25.55
+02997,Maarianhamina West Harbour,FI,60.0833,19.9333
+02998,Helsinki Kumpula,FI,60.2,24.9667
+03951,Sherkin Island,IE,51.4667,-9.4167
+03952,Roches Point,IE,51.8,-8.25
+03953,Valentia Observatory,IE,51.9333,-10.2333
+03955,Cork Airport,IE,51.85,-8.4833
+03956,Johnstown Castle,IE,52.2833,-6.4833
+03961,Oak Park, Carlow,IE,52.85,-6.9
+03962,Shannon Airport,IE,52.7,-8.9167
+03963,Mace Head,IE,53.3167,-9.9
+03966,Gurteen,IE,53.0167,-8.0
+03967,Casement Aerodrome,IE,53.3,-6.4333
+03969,Dublin Airport,IE,53.4333,-6.25
+03970,Claremorris,IE,53.7167,-8.9833
+03971,Mullingar,IE,53.5333,-7.3667
+03973,Connaught Airport,IE,53.9,-8.8167
+03976,Belmullet,IE,54.2333,-10.0
+03978,Finner,IE,54.4833,-8.2333
+03979,Ballyhaise Cavan,IE,54.05,-7.3
+03980,Malin Head,IE,55.3667,-7.3333
+04187,Bjarnarey ,IS ,65.7833,-14.3167
+04198,Seley ,IS ,64.9833,-13.5167
+06011,Torshavn (fa),DK,62.0167,-6.7667
+06019,Silstrup,DK,56.9333,8.65
+06021,Hanstholm,DK,57.1167,8.5833
+06030,Flyvestation Aalborg,DK,57.1,9.85
+06031,Tylstrup,DK,57.1833,9.95
+06032,Stenhoej,DK,57.3833,10.3333
+06033,Hirtshals,DK,57.5833,9.95
+06041,Skagen Fyr,DK,57.7333,10.6333
+06044,Hals,DK,58.6,10.3
+06049,Hald Vest,DK,56.5667,10.1
+06052,Thyboroen,DK,56.7,8.2167
+06055,Torsminde,DK,56.3667,8.1167
+06058,Hvide Sande,DK,56.0,8.15
+06060,Flyvestation Karup,DK,56.3,9.1167
+06069,Foulum,DK,56.5,9.5667
+06070,Aarhus Lufthavn,DK,56.3167,10.6333
+06074,Aarhus Syd,DK,56.0833,10.1333
+06079,Anholt Havn,DK,56.7167,11.5167
+06080,Esbjerg Lufthavn,DK,55.5167,8.5667
+06081,Blaavandshuk Fyr,DK,55.55,8.0833
+06096,Roemoe/Juvre,DK,55.1833,8.5667
+06104,Billund Lufthavn,DK,55.7333,9.1667
+06108,Kolding Lufthavn,DK,55.4333,9.3333
+06110,Flyvestation Skrydstrup,DK,55.2333,9.2667
+06119,Kegnaes Fyr,DK,54.85,9.9833
+06120,Hc Andersen Airport,DK,55.4833,10.3333
+06123,Assens/Toroe,DK,55.25,9.8833
+06124,Sydfyns Flyveplads,DK,55.0167,10.5667
+06136,Tystofte,DK,55.25,11.3333
+06138,Langoe,DK,54.8167,11.1667
+06141,Abed,DK,54.8333,11.3333
+06149,Gedser,DK,54.5833,11.95
+06151,Omoe Fyr,DK,55.1667,11.1333
+06156,Holbaek Flyveplads,DK,55.7333,11.6
+06159,Roesnaes Fyr,DK,55.75,10.8667
+06165,Hesseloe,DK,56.2,11.7167
+06168,Nakkehoved Fyr,DK,56.1167,12.35
+06169,Gniben,DK,56.0167,11.2833
+06170,Roskilde Lufthavn,DK,55.5833,12.1333
+06174,Tesseboelle,DK,55.4,12.15
+06180,Koebenhavns Lufthavn,DK,55.6167,12.65
+06181,Jaegersborg,DK,55.7667,12.5333
+06183,Drogden Fyr,DK,55.5333,12.7167
+06190,Bornholms Lufthavn,DK,55.0667,14.75
+06193,Hammer Odde Fyr,DK,55.3,14.7667
+06197,Nexoe,DK,55.05,15.1
+06201,North Sea Platform D15-fa-1,NL,54.3167,2.9333
+06203,North Sea Platform P-11,NL,52.3667,3.35
+06204,North Sea Platform K14-f,NL,53.2667,3.6333
+06205,North Sea Platform A-12-ccp,NL,55.4167,3.8167
+06206,North Sea Platform F-16,NL,54.1167,4.0167
+06207,North Sea Platform L9-ff-1,NL,53.6167,4.9667
+06208,North Sea Platform Awg-1,NL,30.0,5.95
+06209,Ijmond Windmast,NL,52.4667,4.5167
+06211,North Sea Platform J6-a,NL,53.8167,2.95
+06212,Hoorn-a,NL,52.9167,4.15
+06215,Voorschoten,NL,52.1333,4.4333
+06225,Ijmuiden Windmast,NL,52.4667,4.5667
+06229,Texelhors Windmast,NL,53.0,4.75
+06235,Den Helder/de Kooy,NL,52.9167,4.7833
+06239,North Sea Platform F3-fb-1,NL,54.85,4.7333
+06240,Amsterdam Airport Schiphol,NL,52.3,4.7667
+06242,Vlieland,NL,53.25,4.9167
+06248,Wijdenes Windmast,NL,52.6333,5.1667
+06249,Berkhout,NL,52.65,4.9833
+06251,Hoorn/Terschelling,NL,53.3833,5.35
+06252,North Sea Platform K13-a,NL,53.2167,3.2167
+06257,Wijk Aan Zee,NL,52.5,4.6
+06258,Houtribdijk Windmast,NL,52.65,5.4
+06260,De Bilt,NL,52.1,5.1833
+06267,Stavoren,NL,52.8833,5.3833
+06269,Lelystad,NL,52.45,5.5333
+06270,Leeuwarden,NL,53.2167,5.7667
+06273,Marknesse,NL,52.7,5.8833
+06275,Deelen,NL,52.0667,5.8833
+06277,Lauwersoog,NL,53.4167,6.2
+06278,Heino,NL,52.4333,6.2667
+06279,Hoogeveen,NL,52.7333,6.5167
+06280,Groningen/Eelde Airport,NL,53.1333,6.5833
+06283,Hupsel,NL,52.0667,6.65
+06285,Hubertgat Windmast,NL,53.5667,6.4
+06286,Nieuw Beerta,NL,53.2,7.15
+06290,Twenthe,NL,52.2667,6.9
+06308,Cadzand Windmast,NL,51.3833,3.3833
+06310,Vlissingen,NL,51.45,3.6
+06312,Oosterschelde Windmast,NL,51.6833,3.6
+06313,Vlakte V.d. Raan Windmast,NL,51.5,3.25
+06315,Hansweert Windmast,NL,51.45,4.0
+06316,Schaar Windmast,NL,51.65,3.6833
+06319,Westdorpe,NL,51.2333,3.8333
+06320,Platform Goeree,NL,51.9333,3.6667
+06321,Europlatform,NL,52.0,3.2833
+06323,Wilhelminadorp,NL,51.5333,3.9
+06324,Stavenisse Windmast,NL,51.6,4.0
+06330,Hook of Holland,NL,51.9833,4.1
+06331,Tholen Windmast,NL,51.5167,4.1333
+06340,Woensdrecht,NL,51.45,4.3333
+06343,Rotterdam Geulhaven Windmast,NL,51.8833,4.3167
+06344,Rotterdam Airport,NL,51.95,4.45
+06348,Cabauw,NL,51.9667,4.9333
+06350,Gilze Rijen,NL,51.5667,4.9333
+06356,Herwijnen,NL,51.8667,5.15
+06370,Eindhoven Airport,NL,51.45,5.4167
+06375,Volkel,NL,51.65,5.7
+06377,Ell,NL,51.2,5.7667
+06380,Maastricht Airport,NL,50.9167,5.7833
+06391,Arcen,NL,51.5,6.2
+06400,Koksijde,BE,51.0833,2.65
+06407,Oostende Airport,BE,51.2,2.8667
+06414,Beitem,BE,50.9,3.1167
+06418,Zeebrugge Aws,BE,51.35,3.2
+06428,Semmerzake,BE,50.9333,3.6667
+06432,Chievres,BE,50.5667,3.8333
+06434,Melle,BE,50.9833,3.8167
+06438,Stabroek,BE,51.1833,4.2
+06439,Sint-katelijne-waver,BE,51.0833,4.5333
+06447,Uccle,BE,50.8,4.35
+06449,Charleroi/Gosselies,BE,50.4667,4.45
+06450,Antwerpen/Deurne,BE,51.2,4.4667
+06451,Bruxelles National,BE,50.9,4.5333
+06455,Dourbes,BE,50.1,4.6
+06456,Florennes,BE,50.2333,4.65
+06458,Beauchevain,BE,50.75,4.95
+06459,Ernage,BE,50.5667,4.6833
+06464,Retie,BE,51.2167,5.0333
+06465,Schaffen,BE,51.0,5.0667
+06472,Humain,BE,50.2,5.25
+06476,St.-hubert,BE,50.0333,5.4
+06477,Diepenbeek,BE,50.9167,5.45
+06478,Bierset,BE,50.65,5.45
+06479,Kleine Brogel,BE,51.1667,5.4667
+06484,Buzenol,BE,49.6167,5.5833
+06490,Spa/la Sauveniere,BE,50.4833,5.9167
+06494,Mont-rigi,BE,50.5167,6.0667
+06496,Elsenborn,BE,50.4667,6.1833
+07002,Boulogne,FR,50.7333,1.6
+07003,Le Touquet,FR,50.5167,1.6167
+07005,Abbeville,FR,50.1333,1.8333
+07010,Dunkerque,FR,51.05,2.3333
+07015,Lille,FR,50.5667,3.1
+07020,La Hague,FR,49.7333,-1.9333
+07024,Maupertus-gonneville,FR,49.65,-1.4667
+07027,Caen,FR,49.1833,-0.45
+07028,La Heve,FR,49.5167,0.0667
+07031,Deauville,FR,49.3667,0.1667
+07037,Rouen,FR,49.3833,1.1833
+07038,Evreux,FR,49.0333,1.2167
+07040,Dieppe,FR,49.9333,1.0833
+07046,Le Havre,FR,49.5333,0.0833
+07055,Beauvais,FR,49.45,2.1333
+07057,Creil,FR,49.25,2.5167
+07059,Meaulte,FR,49.9667,2.7
+07061,Saint-quentin,FR,49.8167,3.2
+07072,Reims-prunay,FR,49.2167,4.15
+07075,Charleville,FR,49.7833,4.65
+07093,Goin Aeroport,FR,48.9833,6.25
+07100,Ouessant(le Stiff),FR,48.4667,-5.05
+07107,Brignogan,FR,48.6833,-4.3333
+07109,Lanveoc,FR,48.2833,-4.4333
+07110,Brest,FR,48.45,-4.4167
+07117,Ploumanac'h,FR,48.8333,-3.4667
+07118,Lannion,FR,48.75,-3.4667
+07120,Saint-brieuc,FR,48.5333,-2.85
+07125,Dinard,FR,48.5833,-2.0833
+07130,Rennes,FR,48.0667,-1.7333
+07134,Laval,FR,48.0333,-0.75
+07139,Alencon,FR,48.45,0.1167
+07140,Chateaudun,FR,48.0667,1.3833
+07143,Chartres,FR,48.4667,1.5
+07146,Toussus le Noble,FR,48.75,2.1167
+07147,Villacoublay,FR,48.7667,2.2
+07149,Paris/Orly,FR,48.7167,2.3833
+07150,Paris/le Bourget,FR,48.9667,2.4333
+07153,Melun,FR,48.6167,2.6833
+07156,Paris-montsouris,FR,48.8167,2.3333
+07157,Paris-aeroport Cdg,FR,49.0167,2.5333
+07166,Vatry,FR,48.7833,4.1667
+07168,Troyes,FR,48.3167,4.0167
+07169,St-dizier,FR,48.6333,4.9
+07180,Nancy/Essey,FR,48.6833,6.2167
+07181,Nancy/Ochey,FR,48.5833,5.9667
+07190,Strasbourg,FR,48.55,7.6333
+07197,Colmar,FR,47.9333,7.4
+07201,Quimper,FR,47.9667,-4.1667
+07203,Beg Melen,FR,47.65,-3.5
+07205,Lann Bihoue,FR,47.7667,-3.4333
+07207,Belle-ile le Talut,FR,47.3,-3.2167
+07217,St-nazaire,FR,47.3167,-2.15
+07222,Nantes,FR,47.15,-1.6
+07230,Angers,FR,47.4833,-0.6167
+07235,Le Mans,FR,47.9333,0.1833
+07240,Tours,FR,47.45,0.7333
+07245,Blois,FR,47.6833,1.2167
+07247,Romorantin,FR,47.3167,1.6833
+07249,Orleans,FR,47.9833,1.7833
+07255,Bourges,FR,47.0667,2.3667
+07257,Avord,FR,47.05,2.65
+07260,Nevers,FR,47.0,3.1167
+07266,Auxerre-perrigny,FR,47.8167,3.55
+07280,Dijon,FR,47.2667,5.0833
+07283,Langres,FR,47.85,5.3333
+07288,Besancon,FR,47.25,5.9833
+07292,Luxeuil,FR,47.7833,6.3667
+07299,Bale-mulhouse,FR,47.6167,7.5167
+07300,St-sauveur,FR,46.7,-2.3333
+07306,La Roche/Yon,FR,46.7,-1.3833
+07314,Chassiron,FR,46.05,-1.4167
+07316,La Rochelle - Ile de Re,FR,46.1833,-1.2
+07330,Niort,FR,46.3167,-0.4
+07335,Poitiers,FR,46.6,0.3167
+07354,Chateauroux,FR,46.8667,1.7333
+07361,Gueret-st Laurent,FR,46.1833,1.95
+07374,Vichy,FR,46.1667,3.4
+07379,Saint-yan,FR,46.4167,4.0167
+07385,Macon,FR,46.3,4.8
+07386,Dole,FR,47.05,5.4333
+07412,Cognac,FR,45.6667,-0.3167
+07434,Limoges,FR,45.8667,1.1833
+07438,Brive,FR,45.15,1.4667
+07460,Clermont-ferrand,FR,45.7833,3.15
+07471,Le Puy,FR,45.0667,3.7667
+07475,St-etienne Boutheon,FR,45.5333,4.3
+07480,Lyon/Bron,FR,45.7333,4.9333
+07481,Lyon/Satolas,FR,45.7333,5.0833
+07482,Amberieu,FR,45.9833,5.3333
+07486,Grenoble/St.geoirs,FR,45.3667,5.3167
+07491,Chambery/Aix-les-bains,FR,45.6333,5.8833
+07497,Bourg-st-maurice,FR,45.6167,6.7667
+07500,Cap Ferret,FR,44.6333,-1.25
+07503,Biscarrosse,FR,44.4333,-1.25
+07510,Bordeaux/Merignac,FR,44.8333,-0.6833
+07524,Agen,FR,44.1667,0.6
+07530,Bergerac,FR,44.8167,0.5167
+07535,Gourdon,FR,44.75,1.4
+07540,Montauban,FR,44.0333,1.3833
+07549,Aurillac,FR,44.9,2.4167
+07552,Rodez,FR,44.4167,2.4833
+07558,Millau,FR,44.1167,3.0167
+07560,Mont Aigoual,FR,44.1167,3.5833
+07563,Avignon,FR,43.9167,4.9
+07577,Montelimar,FR,44.5833,4.7333
+07579,Orange,FR,44.15,4.8667
+07586,Carpentras,FR,44.0833,5.0667
+07588,St-auban-sur-durance,FR,44.0667,5.9833
+07591,Embrun,FR,44.5667,6.5
+07600,Pointe de Socoa,FR,43.4,-1.6833
+07602,Biarritz,FR,43.4667,-1.5333
+07603,Dax,FR,43.6833,-1.0667
+07607,Mont-de-marsan,FR,43.9167,-0.5
+07610,Pau,FR,43.3833,-0.4167
+07621,Tarbes/Ossun,FR,43.1833,-0.0
+07622,Auch,FR,43.6833,0.6
+07627,St-girons,FR,43.0,1.1
+07630,Toulouse/Blagnac,FR,43.6167,1.3833
+07632,Albi,FR,43.9167,2.1167
+07635,Carcassonne,FR,43.2167,2.3
+07638,Beziers,FR,43.3167,3.35
+07641,Sete,FR,43.4,3.7
+07643,Montpellier,FR,43.5833,3.9667
+07645,Nimes/Courbessac,FR,43.85,4.4
+07646,Nimes/Garons,FR,43.7667,4.4167
+07647,Istres,FR,43.5167,4.9167
+07648,Salon,FR,43.6,5.1
+07650,Marseille/Marignane,FR,43.4333,5.2167
+07661,Cap Cepet,FR,43.0833,5.9333
+07666,Leucate(semaphore),FR,42.9167,3.0667
+07667,Hyeres,FR,43.1,6.15
+07675,Le Luc,FR,43.3833,6.3833
+07684,Cannes,FR,43.55,6.95
+07690,Nice,FR,43.65,7.2167
+07747,Perpignan,FR,42.7333,2.8667
+07749,Cap Bear,FR,42.5167,3.1333
+07753,Ile Rousse,FR,42.6333,8.9167
+07754,Calvi,FR,42.5333,8.7833
+07761,Ajaccio,FR,41.9167,8.8
+07765,Solenzara,FR,41.9167,9.4
+07770,Pertusato,FR,41.3667,9.1833
+07775,Gourette,FR,42.2667,9.5333
+07780,Figari,FR,41.5,9.1
+07785,Cap Corse,FR,43.0,9.3667
+07790,Bastia,FR,42.5333,9.4833
+08001,A Coruna,ES,43.3667,-8.4167
+08002,A Coruna/Alvedro,ES,43.3,-8.3667
+08004,Estaca de Bares,ES,43.7833,-7.6833
+08005,Ferrol-la Graa,ES,43.4833,-8.2667
+08006,Cabo Vilan,ES,43.1667,-9.2167
+08008,Lugo/Rozas,ES,43.1167,-7.45
+08009,Figueras de Castropol,ES,43.5333,-7.0167
+08010,Cabo Busto,ES,43.5667,-6.4667
+08011,Asturias/Aviles,ES,43.5667,-6.0333
+08012,Cabo Penas,ES,43.65,-5.85
+08014,Gijon, Musel,ES,43.5667,-5.7
+08015,Oviedo,ES,43.35,-5.8667
+08016,Llanes,ES,43.4167,-4.75
+08017,San Vicente, Faro,ES,43.4,-4.3833
+08020,Castro Urdiiales,ES,43.4,-3.2333
+08021,Santander/Parayas,ES,43.4333,-3.8333
+08023,Santander,cmt,ES,43.4833,-3.8
+08024,Lekeitio,faro,ES,43.3833,-2.5167
+08025,Bilbao/Aeropuerto,ES,43.3,-2.9
+08026,Zumaya,faro,ES,43.3,-2.25
+08027,San Sebastin,igueldo,ES,43.3,-2.0333
+08029,San Sebastian/Fuenterrabia,ES,43.35,-1.7833
+08030,Irurita,ES,43.1333,-1.5333
+08031,Pajares - Valgrande,ES,42.9833,-5.7833
+08032,Nestares-golf,ES,43.0,-4.1667
+08033,Polientes-casyc,ES,42.8,-3.9167
+08035,Guenes,ES,43.2,-3.1
+08036,Elgoibar,iberdrola,ES,43.2167,-2.4167
+08037,Zumarraga-urzabaleta,ES,43.0833,-2.3167
+08039,Padron,ES,42.7333,-8.6333
+08040,Fisterra,ES,42.9333,-9.2833
+08041,Santiago de Compostela,ES,42.8833,-8.5167
+08042,Santiago de Compostela/Labacolla,ES,42.8833,-8.4167
+08043,Noia-monrw Iroite,ES,42.8,-8.8833
+08044,Pontevedra,ES,42.4333,-8.6167
+08045,Vigo/Peinador,ES,42.2333,-8.6167
+08047,Carballino,ES,42.4167,-8.0833
+08048,Ourense,ES,42.3333,-7.8667
+08050,Xinzo de Limia,ES,42.0667,-7.7167
+08051,Pobra de Trives,san Mamede,ES,42.3333,-7.2833
+08052,Puerto de Leitariegos,ES,43.0,-6.4167
+08053,Ponferrada,ES,42.5667,-6.6
+08054,Almazcara,ES,42.6,-6.5167
+08055,Len/Virgen Del Camino,ES,42.5833,-5.65
+08056,Benavente,ES,42.0167,-5.6667
+08057,Puerto de San Isidro,ES,43.0667,-5.3833
+08058,Cervera de Pisuerga,ES,42.8667,-4.5333
+08059,Punta Galea,ES,43.3833,-3.0167
+08061,Alto Campoo,ES,43.0333,-4.3667
+08063,Medina de Pomar,ES,42.9167,-3.4833
+08068,Carrin de Los Condes,ES,42.3667,-4.6167
+08072,Palencia-autilla Pino,ES,42.0,-4.6
+08075,Burgos/Villafra,ES,42.35,-3.6167
+08077,Belorado,ES,42.4333,-3.15
+08079,Sartaguda,ES,42.3667,-2.05
+08080,Vitoria/Foronda,ES,42.8833,-2.7167
+08084,Logroo/Agoncillo,ES,42.45,-2.3333
+08085,Pamplona/Noain,ES,42.7667,-1.6333
+08087,Bardenas Reales,ES,42.2,-1.4667
+08088,Roncesvalles,ES,43.0,-1.3167
+08089,Ilundain,ES,42.7833,-1.5333
+08090,Sos Del Rey Catlico,ES,42.5,-1.2167
+08091,Jaca,ES,42.5833,-0.55
+08092,Isaba,ES,42.8667,-0.9333
+08094,Huesca/Pirineos,ES,42.0833,-0.3333
+08095,Arages Del Puerto,ES,42.7333,-0.65
+08096,Formigal,sarrios,ES,42.7667,-0.4
+08097,Canfranc,ES,42.75,-0.5167
+08103,Bielsa,ES,42.6333,0.2167
+08104,Benasque,ES,42.6,0.5167
+08106,Cerler,ES,42.5833,0.55
+08107,Arties,ES,42.7,0.8833
+08112,Talarn,ES,42.2167,0.85
+08115,La Seo D'urgell,ES,42.3667,1.45
+08117,La Molina,ES,42.3333,1.9333
+08118,Ripoll,ES,42.2,2.1833
+08119,Sant Julià de Vilatorta,ES,41.9333,2.3167
+08120,Porqueres,ES,-42.1,2.7667
+08123,Lagunas de Somoza,ES,42.3667,-6.1833
+08125,Villardeciervos,ES,41.95,-6.3333
+08129,Vitigudino,ES,41.0333,-6.4333
+08130,Zamora,ES,41.5167,-5.7333
+08140,Valladolid/Villanubla,ES,41.7,-4.85
+08141,Valladolid,ES,41.65,-4.7667
+08142,Olmedo,ES,41.3333,-4.6833
+08143,Cerezo de Arriba,ES,41.1833,-3.4833
+08144,Aranda de Duero,ES,41.6667,-3.75
+08145,Somosierra,ES,41.1333,-3.5667
+08146,Buitrago,ES,40.9833,-3.6333
+08148,Soria,ES,41.7667,-2.4667
+08149,Palacios de la Sierra,ES,41.9667,-3.1333
+08150,Siguenza,ES,41.0833,-2.6333
+08152,Calahorra,ES,42.3333,-1.9667
+08153,Cadreita,ES,42.2,-1.7167
+08154,Tudela I,ES,42.05,-1.6
+08156,Calatayud,ES,41.3333,-1.65
+08157,Daroca I,ES,41.1167,-1.4167
+08159,Zaragoza-valdespartera,ES,-41.6167,-0.9333
+08160,Zaragoza/Aeropuerto,ES,41.6667,-1.0
+08161,Zaragoza,ES,41.6333,-0.9
+08163,Sariena,ES,41.7833,-0.15
+08164,Alcaniz,ES,41.05,-0.1333
+08165,Bujaraloz,ES,41.5167,-0.1667
+08166,Calanda,ES,40.9333,-0.2333
+08168,Tamarite de Litera,ES,41.7833,0.3667
+08169,Vandellos,ES,40.9667,0.8667
+08171,Lleida,ES,41.6333,0.6
+08172,Igualada,ES,41.5833,-1.6167
+08173,Trrega,ES,41.65,1.15
+08174,Manresa,ES,41.7167,1.8333
+08175,Reus/Aeropuerto,ES,41.15,1.1833
+08180,Barcelona,cmt,ES,41.3833,2.2
+08181,Barcelona/Aeropuerto,ES,41.3,2.0667
+08184,Girona/Costa Brava,ES,41.9167,2.7667
+08186,Arenys de Mar,ES,41.5833,2.55
+08188,Santa Susana,ES,41.65,2.7167
+08192,Sabadell/Aerdromo,ES,41.5167,2.1
+08195,Saelices El Chico,ES,40.6333,-6.6333
+08201,Salamanca,obs.,ES,40.9667,-5.6667
+08202,Salamanca/Matacan,ES,40.9667,-5.5
+08205,La Hoya , la Cobatilla,ES,40.35,-5.6833
+08206,Navarredonda de Gredos,ES,40.35,-5.15
+08208,Sotillo de la Adrada,ES,40.2833,-4.5833
+08210,Avila,ES,40.65,-4.6833
+08212,Robledo de Chavela,ES,40.4333,-4.25
+08213,Segovia,ES,40.95,-4.1333
+08215,Navacerrada,puerto,ES,40.7833,-4.0167
+08217,Alto de Los Leones,ES,40.7,-4.1333
+08218,Torrelodones,ES,40.5833,-3.9333
+08219,Colmenar Viejo/Famet,ES,40.7,-3.7667
+08220,Madrid, C. Universitaria,ES,40.45,-3.7167
+08221,Madrid/Barajas,ES,40.45,-3.55
+08222,Madrid,retiro,ES,40.4167,-3.6833
+08223,Madrid/Cuatro Vientos,ES,40.3833,-3.7833
+08224,Madrid/Getafe,ES,40.3,-3.7167
+08226,Guadalajara,ES,40.6333,-3.15
+08229,Aranjuez,ES,40.0667,-3.55
+08230,Canizares,ES,40.5333,-2.15
+08231,Cuenca,ES,40.0667,-2.1333
+08232,Molina de Aragn,ES,40.85,-1.8833
+08233,Calamocha,ES,40.9333,-1.3
+08235,Teruel,ES,40.35,-1.1167
+08236,Montalbn,ES,40.8333,-0.7833
+08237,Castellfort,ES,40.5,-0.1833
+08238,Tortosa,ES,40.8167,0.5
+08239,Vinaroz,ES,40.5667,0.4333
+08240,Sant Jaume,ES,40.7,0.8167
+08241,Villafranca,ES,40.4333,-0.25
+08251,Coria,ES,40.0,-6.55
+08252,Plasencia,ES,40.05,-6.0833
+08254,Navalmoral de la Mata,ES,39.9333,-5.5833
+08256,San Clemente,ES,39.4,-2.4167
+08260,Valencia de Alcntara,ES,39.4167,-7.25
+08261,Caceres,ES,39.4667,-6.3333
+08263,Trujillo,ES,39.4833,-5.85
+08264,Herrera Del Duque,ES,39.1667,-5.0667
+08270,San Pablo de Los Montes,ES,39.55,-4.3667
+08271,Puebla de Don Rodrigo,ES,39.0167,-4.4833
+08272,Toledo,ES,39.8833,-4.05
+08273,Madridejos,ES,39.4667,-3.5333
+08274,Talavera de la Reina,ES,39.9667,-4.8333
+08275,Quintanar de la Orden,ES,39.6,-3.0333
+08276,Tomelloso,ES,39.15,-3.0167
+08277,Tarancon,ES,40.0167,-3.0167
+08278,Chinchilla/Cenad,ES,38.9333,-1.6667
+08279,Albacete,obs.,ES,39.0,-1.8667
+08280,Albacete/Los Llanos,ES,38.95,-1.85
+08281,Utiel, la Cubera,ES,39.5833,-1.25
+08282,Oliva,ES,38.9333,-0.1
+08284,Valencia/Aeropuerto,ES,39.4833,-0.4667
+08285,Valencia,ES,39.4833,-0.3667
+08286,Castellon-almazora,ES,39.95,-0.0667
+08287,Polinya,ES,39.2,-0.3667
+08290,Xativa,ES,38.9833,-0.5167
+08301,Palma-porto Pi,ES,39.55,2.6167
+08302,Son Bonet, Aeropuerto,ES,39.6,-2.7
+08303,Sierra de Alfabia,ES,39.7333,2.7167
+08304,Lluc,ES,39.8167,2.8833
+08306,Palma de Mallorca/Son San Juan,ES,39.55,2.7333
+08309,Porto Colom,ES,39.4167,3.2667
+08310,Porreres,ES,39.5167,3.0167
+08311,Capdepera,faro,ES,39.7167,3.4833
+08312,Sa Pobla-sa Canova,ES,39.75,3.0167
+08314,Menorca/Ma,ES,39.8667,4.2167
+08316,Soller,ES,39.8,-2.6833
+08330,Badajoz/Talavera la Real,ES,38.8833,-6.8333
+08331,Mrida,ES,38.9167,-6.3833
+08333,Don Benito,ES,38.9667,-5.8833
+08335,Hinojosa Del Duque,ES,38.5,-5.1333
+08336,Llerena,ES,38.2333,-6.0167
+08337,Jerez de Los Caballeros,ES,38.3,-6.7667
+08345,Viso Del Marques,ES,38.5167,-3.5667
+08346,Villanueva de Crdoba,ES,38.3333,-4.6167
+08347,Andujar,ES,38.0333,-4.0667
+08348,Ciudad Real,ES,38.9833,-3.9167
+08350,Santa Elena,ES,38.3333,-3.5333
+08351,Valdepenas,ES,38.7667,-3.4167
+08352,Arroyo Del Ojanco,ES,38.3167,-2.8833
+08353,Cazorla I,ES,37.9167,-3.0
+08354,Villarodrigo,ES,38.4833,-2.6333
+08355,Hellin,ES,38.5167,-1.5333
+08356,Yecla,ES,38.6167,-1.1
+08357,Pinoso,ES,38.4,-1.0333
+08359,Alicante,ES,38.3667,-0.5
+08360,Alicante/El Altet,ES,38.2833,-0.55
+08363,Cieza, Parque de Bomberos,ES,38.2333,-1.3833
+08365,Caravaca,fuente Del Marques,ES,38.1,-1.8833
+08370,Javea, Ayuntamiento,ES,38.7833,0.1667
+08373,Ibiza/Es Codola,ES,38.8833,1.3667
+08380,Alajar, Cabezo Molino,ES,37.8667,-6.6667
+08381,Ayamonte, Isla Canela,ES,37.2,-7.4
+08383,Huelva, Ronda Este,ES,37.2833,-6.9167
+08384,El Arenosillo,ES,37.1,-6.7333
+08389,Sevilla,cmt,ES,37.4,-6.0167
+08391,Sevilla/San Pablo,ES,37.4167,-5.9
+08392,Cazalla de la Sierra,ES,37.9333,-5.7667
+08395,Ecija,ES,37.5167,-5.0833
+08397,Morn de la Frontera,ES,37.1667,-5.6167
+08399,Roda de Andalucia,ES,37.2,-4.7667
+08410,Cordoba/Aeropuerto,ES,37.85,-4.85
+08412,Doa Mencia,ES,37.55,-4.35
+08413,Antequera-bobadilla,ES,37.0333,-4.75
+08414,Loja,ES,37.1667,-4.1667
+08417,Jaen,ES,37.7833,-3.8
+08419,Granada/Aeropuerto,ES,37.1833,-3.7833
+08420,Granada/Base Aerea,ES,37.1333,-3.6333
+08424,Baza, Cruz Roja,ES,37.5,-2.7333
+08426,Lorca,ES,37.65,-1.6833
+08427,Abla,ES,37.15,-2.7833
+08428,Huercal Overa,ES,37.4,-1.95
+08429,Murcia/Alcantarilla,ES,37.95,-1.2333
+08430,Murcia,ES,38.0,-1.1667
+08432,Aguilas,ES,37.4167,-1.5833
+08433,Murcia/San Javier,ES,37.7833,-0.8
+08434,Cartagena,ES,37.6,-0.9833
+08443,Ronda,ES,36.75,-5.1667
+08451,Jerez de la Frontera/Aeropuerto,ES,36.75,-6.0667
+08452,Cadiz,ES,36.5,-6.25
+08453,San Fernando,ES,36.4667,-6.2
+08455,Grazalema,ES,36.7667,-5.3667
+08457,Vejer de la Frontera,ES,36.25,-5.9667
+08458,Tarifa,ES,36.0167,-5.6
+08463,Estepona,ES,36.4167,-5.15
+08479,Mlaga,puerto,ES,36.7167,-4.4167
+08480,Fuengirola,ES,36.5333,-4.6167
+08481,Mlaga,cmt,ES,36.7167,-4.4833
+08482,Malaga/Aeropuerto,ES,36.6833,-4.4833
+08484,Torrox,faro,ES,36.7333,-3.95
+08485,Motril,club Natico,ES,36.7167,-3.5333
+08486,Adra,club Natico,ES,36.75,-3.0167
+08487,Almeria/Aeropuerto,ES,36.85,-2.35
+08488,Carboneras,ES,36.9667,-1.9
+08490,Alboran-isla,ES,35.9333,-3.0333
+08492,Roquetas de Mar-faro Sabinar,ES,36.6833,-2.7
+08501,Flores/Aeródromo,PT,39.45,-31.1333
+08502,Corvo/Aeródromo,PT,39.6667,-31.1167
+08505,Horta/Aeródromo,PT,38.5167,-28.7
+08506,Horta/Observatório Príncipe Alberto Mónaco/Faial,PT,38.5167,-28.6333
+08507,Graciosa/Aeródromo,PT,39.0833,-28.0333
+08509,Lajes/Base Aérea,PT,38.7667,-27.1
+08511,Angra Do Heroísmo/Observatório,PT,38.25,-27.7667
+08512,Ponta Delgada/Nordela,PT,37.7333,-25.7
+08515,Santa Maria/Aeródromo,PT,36.9667,-25.1667
+08521,Funchal/Aeródromo,PT,32.6833,-16.7667
+08522,Funchal/Observatório,PT,32.6333,-16.9
+08524,Porto Santo/Aeródromo,PT,33.1,-16.35
+08532,Sintra/Granja,PT,38.8333,-9.3333
+08533,Sagres,PT,37.0,-8.95
+08534,Montijo,PT,38.7,-9.0333
+08535,Lisboa/Geofísico,PT,38.7167,-9.15
+08540,Monte Real,PT,39.8333,-8.8833
+08541,Sines/Monte Chãos,PT,37.95,-8.4667
+08544,Ovar/Maceda,PT,40.9167,-8.6333
+08545,Porto/Pedras Rubras/Aeródromo,PT,41.6833,-8.6833
+08548,Coimbra/Cernache/Aeródromo,PT,40.15,-8.4667
+08551,Viana Do Castelo/Chafé,PT,41.6333,-8.8
+08552,Tancos,PT,39.4833,-8.4333
+08554,Faro/Aeródromo,PT,37.0167,-7.9667
+08558,Évora/Coord. Centre,PT,38.5333,-7.8833
+08560,Viseu/Coord. Centre,PT,40.2,-7.8833
+08561,Beja/Base Aerea,PT,38.0667,-7.9167
+08562,Beja,PT,38.0167,-7.8667
+08567,Vila Real/Coord. Centre,PT,41.2667,-7.7333
+08568,Penhas Douradas/Observatório,PT,40.4167,-7.55
+08570,Castelo Branco/Coord. Centre,PT,39.8333,-7.4833
+08571,Portalegre,PT,39.2833,-7.4167
+08575,Bragança,PT,41.8,-6.7333
+08577,Odemira/S. Teotónio,PT,37.55,-8.7167
+08579,Lisboa/Gago Coutinho,PT,38.7667,-9.15
+08604,Vila Nova de Cerveira/Aeródromo,PT,41.9833,-8.6833
+08605,Monção/Valinha,PT,42.0667,-8.3833
+08606,Lamas de Mouro/Porto Ribeiro,PT,42.0333,-8.1833
+08611,Montalegre,PT,41.8167,-7.7833
+08615,Ponte de Lima/Escola Agrícola,PT,41.7667,-8.6
+08616,Chaves/Aeródromo,PT,41.7167,-7.4667
+08619,Cabril/S. Lourenço,PT,41.7167,-8.0167
+08622,Braga/Merelim,PT,41.5833,-8.4167
+08630,Cabeceiras de Basto,PT,41.5333,-7.9667
+08632,Mirandela,PT,41.5167,-7.2
+08633,Macedo de Cavaleiros/Izeda-morais,PT,41.5667,-6.7833
+08635,Miranda Do Douro,PT,41.5167,-6.2833
+08637,Mogadouro,PT,41.3333,-6.7333
+08644,Carrazêda de Ansiães,PT,41.2333,-7.2833
+08654,Moncorvo,PT,41.1833,-7.0167
+08666,Trancoso/Bandarra,PT,40.7833,-7.3667
+08671,Figueira de Castelo Rodrigo/V.torpim,PT,40.75,-6.8833
+08683,Guarda,PT,40.5333,-7.25
+08685,Nelas,PT,40.5167,-7.85
+08686,Pampilhosa Da Serra,PT,40.1333,-7.9167
+08687,Covilhã/Aeródromo,PT,40.25,-7.4833
+08697,Lousã/Aeródromo,PT,40.1333,-8.2333
+08702,Aveiro/Universidade,PT,40.6333,-8.6667
+08705,Anadia/Est. Vitivinícula Da Bairrada,PT,40.4333,-8.4333
+08713,Figueira Da Foz/Vila Verde,PT,40.15,-8.85
+08716,Ansião,PT,39.9,-8.4167
+08718,Leiria/Aeródromo,PT,39.7833,-8.8167
+08724,Tomar/Valdonas,PT,39.6,-8.3667
+08726,Alcobaça/Est. Frutic. Vieira Natividade,PT,39.5167,-8.9667
+08729,Rio Maior,PT,39.35,-8.9333
+08734,Santarém/Fonte Boa,PT,39.2,-8.7333
+08739,Torres Vedras/Dois Portos,PT,39.0333,-9.1833
+08744,Coruche/Estação de Regadio,PT,38.95,-8.5333
+08765,Cabo Raso/Farol,PT,38.7167,-9.4833
+08766,Barreiro/Lavradio,PT,38.6833,-9.05
+08770,Setúbal/Estação de Fruticultura,PT,38.5167,-8.9
+08773,Almada/Praia Da Rainha,PT,38.6,-9.2167
+08776,Alcácer Do Sal/Barrosinha,PT,38.3667,-8.4833
+08783,Alvalade/Est. Regadio,PT,37.95,-8.4
+08789,Aljezur,PT,37.3333,-8.8
+08800,Sabugal/Martim Rei,PT,41.25,-7.0333
+08803,Zebreira,PT,39.8667,-7.0167
+08806,Proença-a-nova/Pista Moitas,PT,39.7333,-7.8667
+08812,Alvega,PT,39.4667,-8.05
+08824,Avis/Benavila,PT,39.1,-7.8667
+08835,Elvas,PT,38.8833,-7.15
+08837,Estremoz/Techocas,PT,38.8667,-7.5167
+08848,Portel/Oriola,PT,38.3167,-7.8667
+08851,Amareleja,PT,38.2,-7.2167
+08863,Mértola/Vale Formoso,PT,37.75,-7.55
+08864,Castro Verde/Neves Corvo,PT,37.5833,-7.9667
+08865,Alcoutim/Martinlongo,PT,37.4333,-7.7667
+08867,Castro Marim/Res. Nac. Do Sapal,PT,37.2167,-7.45
+08878,Portimão/Aeródromo,PT,37.1167,-8.5667
+08915,Panticosa, Petrosos,ES,42.7,-0.2833
+08919,Torla-ordesa, El Cebollar,ES,42.65,-0.1167
+08923,Cerler, Cogulla,ES,42.55,0.55
+08932,Ponta Delgada/Nordeste,PT,37.8333,-25.15
+08936,Cap de Vaqueira,ES,42.6833,0.9667
+08938,Port Aine, L'orri,ES,42.4167,1.2167
+08940,Cap de Rec,ES,42.4333,1.6667
+08960,Santana/Ponta de S. Jorge,PT,32.8333,-16.9
+08973,Areeiro/Madeira,PT,32.7167,-16.9167
+08980,Sierra Nevada,ES,37.0667,-3.3833
+08986,Ponta Do Sol/Lugar de Baixo,PT,32.6667,-17.0833
+08990,Calheta/Ponta Do Pargo,PT,32.8167,-17.2667
+09663,Moimenta Da Beira,PT,40.9833,-7.6
+10004,Ufs Tw Ems,DE,54.1667,6.35
+10007,Ufs Deutsche Bucht,DE,54.1667,7.45
+10015,Helgoland,DE,54.1833,7.9
+10020,List Auf Sylt,DE,55.0167,8.4167
+10022,Leck,DE,54.7833,8.95
+10028,Sankt Peter-ording,DE,54.3333,8.6
+10033,Glücksburg-meierwik,DE,54.8333,9.5
+10035,Schleswig,DE,54.5333,9.55
+10037,Schleswig-jagel,DE,54.45,9.5167
+10038,Hohn,DE,54.3167,9.5333
+10042,Schönhagen (ostseebad),DE,54.6333,10.0167
+10044,Leuchtturm Kiel,DE,54.5,10.2667
+10046,Kiel-holtenau,DE,54.3833,10.15
+10055,Fehmarn,DE,54.5333,11.0667
+10067,Marienleuchte,DE,54.5,11.2333
+10091,Arkona,DE,54.6833,13.4333
+10093,Putbus,DE,54.3667,13.4833
+10097,Greifswalder Oie,DE,54.25,13.9167
+10113,Norderney,DE,53.7167,7.15
+10124,Leuchtturm Alte Weser,DE,53.8667,8.1333
+10126,Wittmundhafen,DE,53.55,7.6667
+10129,Bremerhaven,DE,53.5333,8.5833
+10130,Elpersbüttel,DE,54.0667,9.0167
+10131,Cuxhaven,DE,53.8667,8.7
+10136,Nordholz (flugplatz),DE,53.7667,8.6667
+10139,Bremervörde,DE,53.45,9.1333
+10142,Itzehoe,DE,53.9833,9.5667
+10146,Quickborn,DE,53.7333,9.8833
+10147,Hamburg-fuhlsbüttel,DE,53.6333,9.9833
+10150,Dörnick,DE,54.1667,10.35
+10152,Pelzerhaken,DE,54.0833,10.8833
+10156,Lübeck-blankensee,DE,53.8,10.7
+10161,Boltenhagen,DE,54.0,11.1833
+10162,Schwerin,DE,53.65,11.3833
+10168,Goldberg,DE,53.6,12.1
+10170,Rostock-warnemünde,DE,54.1833,12.0833
+10172,Laage (flugplatz),DE,53.9167,12.2833
+10180,Barth,DE,54.3333,12.7167
+10184,Greifswald,DE,54.1,13.4
+10193,Ueckermünde,DE,53.75,14.0667
+10200,Emden,DE,53.3833,7.2333
+10210,Friesoythe-altenoythe,DE,53.0667,7.9
+10224,Bremen,DE,53.05,8.8
+10235,Soltau,DE,52.9667,9.8
+10238,Bergen,DE,52.8167,9.9167
+10246,Fassberg,DE,52.9167,10.1833
+10249,Boizenburg,DE,53.3833,10.6833
+10253,Lüchow,DE,52.9667,11.1333
+10261,Seehausen,DE,52.8833,11.7333
+10264,Marnitz,DE,53.3167,11.9333
+10267,Kyritz,DE,52.9333,12.4167
+10268,Waren (müritz),DE,53.5167,12.6667
+10271,Neuruppin - Alt Ruppin,DE,52.95,12.85
+10281,Trollenhagen,DE,53.6,13.3
+10282,Feldberg/Mecklenburg,DE,53.3167,13.4167
+10289,Grünow,DE,53.3167,13.9333
+10291,Angermünde,DE,53.0333,13.9833
+10304,Meppen,DE,52.7167,7.3167
+10309,Ahaus,DE,52.0833,6.9333
+10312,Belm,DE,52.3167,8.1667
+10315,Münster/Osnabrück,DE,52.1333,7.7
+10321,Diepholz,DE,52.5833,8.35
+10325,Salzuflen, Bad,DE,52.1,8.75
+10334,Wunstorf,DE,52.4667,9.4333
+10335,Bückeburg,DE,52.2833,9.0833
+10338,Hannover,DE,52.4667,9.6833
+10343,Celle,DE,52.6,10.0333
+10348,Braunschweig,DE,52.2833,10.45
+10356,Ummendorf,DE,52.1667,11.1833
+10359,Gardelegen,DE,52.5167,11.4
+10361,Magdeburg,DE,52.1,11.5833
+10365,Genthin,DE,52.3833,12.1667
+10368,Wiesenburg,DE,52.1167,12.4667
+10376,Baruth,DE,52.0667,13.5
+10379,Potsdam,DE,52.3833,13.0667
+10381,Berlin-dahlem (fu),DE,52.45,13.3167
+10384,Berlin-tempelhof,DE,52.4667,13.4
+10385,Berlin-brandenburg,DE,52.3833,13.5333
+10393,Lindenberg,DE,52.2167,14.1167
+10396,Manschnow,DE,52.55,14.55
+10400,Düsseldorf,DE,51.3,6.7667
+10410,Essen-bredeney,DE,51.4,6.9667
+10418,Lüdenscheid,DE,51.25,7.65
+10424,Werl,DE,51.5833,7.8833
+10427,Kahler Asten,DE,51.1833,8.4833
+10430,Lippspringe, Bad,DE,51.7833,8.8333
+10433,Lügde-paenbruch,DE,51.8667,9.2667
+10435,Warburg,DE,51.5,9.1167
+10439,Fritzlar (flugplatz),DE,51.1167,9.2833
+10441,Schauenburg-elgershausen,DE,51.2833,9.3667
+10442,Alfeld,DE,51.9667,9.8
+10444,Göttingen,DE,51.5,9.95
+10449,Leinefelde,DE,51.4,10.3167
+10452,Braunlage,DE,51.7167,10.6
+10453,Brocken,DE,51.8,10.6167
+10454,Wernigerode,DE,51.85,10.7667
+10458,Harzgerode,DE,51.65,11.1333
+10460,Artern,DE,51.3667,11.3
+10469,Leipzig/Halle,DE,51.4333,12.2333
+10471,Leipzig-holzhausen,DE,51.3167,12.45
+10474,Wittenberg,DE,51.8833,12.65
+10476,Holzdorf (flugplatz),DE,51.7667,13.1667
+10480,Oschatz,DE,51.3,13.1
+10488,Dresden-klotzsche,DE,51.1333,13.75
+10490,Doberlug-kirchhain,DE,51.65,13.5667
+10495,Hoyerswerda,DE,51.45,14.25
+10496,Cottbus,DE,51.7833,14.3167
+10499,Görlitz,DE,51.1667,14.95
+10500,Geilenkirchen (flugplatz),DE,50.9667,6.0333
+10502,Nörvenich (flugplatz),DE,50.8333,6.6667
+10505,Aachen-orsbach,DE,50.8,6.0167
+10506,Nürburg-barweiler,DE,50.3667,6.8667
+10513,Köln-bonn,DE,50.8667,7.15
+10519,Königswinter-heiderhof,DE,50.7333,7.2
+10520,Andernach,DE,50.4167,7.4167
+10526,Marienberg, Bad,DE,50.6667,7.9667
+10532,Giessen/Wettenberg,DE,50.6,8.65
+10534,Hoherodskopf/Vogelsberg,DE,50.5167,9.2167
+10537,Neu-ulrichstein,DE,50.75,9.0167
+10540,Eisenach,DE,51.0,10.3667
+10542,Hersfeld, Bad,DE,50.85,9.7333
+10544,Wasserkuppe,DE,50.5,9.95
+10548,Meiningen,DE,50.5667,10.3833
+10552,Schmücke,DE,50.65,10.7667
+10554,Erfurt-weimar,DE,50.9833,10.9667
+10557,Neuhaus Am Rennweg,DE,50.5,11.1333
+10564,Schleiz,DE,50.5667,11.8
+10565,Osterfeld,DE,51.0833,11.9333
+10567,Gera-leumnitz,DE,50.8833,12.1333
+10569,Plauen,DE,50.4833,12.1333
+10574,Carlsfeld,DE,50.4333,12.6167
+10577,Chemnitz,DE,50.7833,12.8667
+10578,Fichtelberg,DE,50.4333,12.95
+10579,Marienberg,DE,50.65,13.15
+10582,Zinnwald-georgenfeld,DE,50.7333,13.75
+10591,Lichtenhain-mittelndorf,DE,50.9333,14.2167
+10609,Trier-petrisberg,DE,49.75,6.6667
+10613,Büchel (flugplatz),DE,50.1667,7.0667
+10615,Deuselbach,DE,49.7667,7.05
+10616,Hahn,DE,49.95,7.2667
+10618,Idar-oberstein,DE,49.7,7.3333
+10628,Geisenheim,DE,49.9833,7.95
+10635,Kleiner Feldberg/Taunus,DE,50.2167,8.45
+10637,Frankfurt/Main,DE,50.0333,8.5167
+10641,Offenbach-wetterpark,DE,50.0833,8.7833
+10646,Neuhütten/Spessart,DE,50.0167,9.4167
+10648,Michelstadt-vielbrunn,DE,49.7167,9.1
+10655,Würzburg,DE,49.7667,9.95
+10658,Kissingen, Bad,DE,50.2167,10.0833
+10671,Lautertal-oberlauter,DE,50.3,10.9667
+10675,Bamberg,DE,49.8667,10.9167
+10685,Hof,DE,50.3167,11.8833
+10686,Wunsiedel-schönbrunn,DE,50.0333,11.9667
+10688,Weiden,DE,49.6667,12.1833
+10704,Berus,DE,49.2667,6.6833
+10706,Tholey,DE,49.4667,7.0333
+10708,Saarbrücken-ensheim,DE,49.2167,7.1
+10724,Weinbiet,DE,49.3833,8.1167
+10729,Mannheim,DE,49.5,8.5667
+10731,Rheinstetten,DE,48.9667,8.3333
+10733,Waibstadt,DE,49.3,8.9
+10736,Mühlacker,DE,48.9667,8.8667
+10738,Stuttgart-echterdingen,DE,48.6833,9.2167
+10739,Stuttgart (schnarrenberg),DE,48.8333,9.2
+10742,Öhringen,DE,49.2,9.5167
+10743,Niederstetten,DE,49.3833,9.9667
+10747,Kaisersbach-cronhütte,DE,48.9167,9.6833
+10756,Feuchtwangen-heilbronn,DE,49.1667,10.3667
+10761,Weissenburg-emetzheim,DE,49.0167,10.9333
+10763,Nürnberg,DE,49.5,11.05
+10765,Roth,DE,49.2167,11.1
+10771,Kümmersbruck,DE,49.4333,11.9
+10776,Regensburg,DE,49.05,12.1
+10777,Gelbelsee,DE,48.95,11.4333
+10782,Waldmünchen,DE,49.3833,12.6833
+10788,Straubing,DE,48.8333,12.5667
+10791,Grosser Arber,DE,49.1167,13.1333
+10796,Zwiesel,DE,49.0333,13.2333
+10803,Freiburg,DE,48.0167,7.8333
+10805,Lahr,DE,48.3667,7.8333
+10815,Freudenstadt,DE,48.45,8.4167
+10818,Klippeneck,DE,48.1,8.75
+10827,Messstetten-appental,DE,48.1667,8.95
+10836,Stötten,DE,48.6667,9.8667
+10837,Laupheim,DE,48.2167,9.9167
+10840,Ulm-mähringen,DE,48.45,9.9167
+10850,Harburg,DE,48.8,10.7
+10852,Augsburg,DE,48.4333,10.95
+10853,Neuburg/Donau (flugplatz),DE,48.7167,11.2167
+10856,Lechfeld,DE,48.1833,10.85
+10860,Ingolstadt (flugplatz),DE,48.7167,11.5333
+10863,Weihenstephan-dürnast,DE,48.4,11.7
+10865,München-stadt,DE,48.1667,11.55
+10870,München-flughafen,DE,48.35,11.8167
+10872,Gottfrieding,DE,48.6667,12.5333
+10875,Mühldorf,DE,48.2833,12.5
+10895,Fürstenzell,DE,48.55,13.35
+10908,Feldberg/Schwarzwald,DE,47.8833,8.0
+10929,Konstanz,DE,47.7,9.1333
+10945,Leutkirch-herlazhofen,DE,47.8,10.0333
+10946,Kempten,DE,47.7167,10.3333
+10948,Oberstdorf,DE,47.4,10.2833
+10954,Altenstadt,DE,47.8333,10.8667
+10961,Zugspitze,DE,47.4167,10.9833
+10962,Hohenpeissenberg,DE,47.8,11.0167
+10963,Garmisch-partenkirchen,DE,47.4833,11.0667
+10982,Chieming,DE,47.8833,12.5333
+11001,Wolfsegg,AT,48.1,13.6667
+11002,Enns,AT,48.2,14.45
+11004,Reichersberg,AT,48.3333,13.3833
+11007,Kollerschlag,AT,48.6,13.8333
+11008,Rohrbach,AT,48.5667,14.0
+11010,Linz/Hoersching-flughafen,AT,48.2333,14.1833
+11012,Kremsmuenster,AT,48.05,14.1333
+11015,Freistadt,AT,48.5,14.5
+11018,Amstetten,AT,48.1,14.9
+11019,Allentsteig,AT,48.6833,15.3667
+11020,Stiftzwettl,AT,48.6167,15.2
+11021,Litschau,AT,48.95,15.0333
+11022,Retz,AT,48.7667,15.95
+11023,Gars Am Kamp,AT,48.6,15.6667
+11024,Jauerling,AT,48.3333,15.3333
+11025,Weitra,AT,48.7,14.9
+11027,Stockerau,AT,48.4,16.2
+11030,Tulln/Langenlebarn,AT,48.3167,16.1167
+11032,Poysdorf,AT,48.6667,16.6333
+11034,Wien/Innere Stadt,AT,48.2,16.3667
+11035,Wien/Hohe Warte,AT,48.25,16.35
+11036,Wien/Schwechat,AT,48.1167,16.5667
+11040,Wien/Unterlaa,AT,48.1167,16.4167
+11042,Stammersdorf,AT,48.3,16.4
+11044,Wien Jubilaeumswarte,AT,48.2167,16.2667
+11045,Wolkersdorf,AT,48.3833,16.5
+11047,Raabs/Thaya,AT,48.85,15.5
+11048,Gaenserdorf,AT,48.3333,16.7167
+11049,Mattighofen,AT,48.1,13.15
+11050,Reichenau/Muehlkreis,AT,48.4667,14.35
+11051,Ranshofen,AT,48.2167,13.0333
+11053,Ried Im Innkreis,AT,48.2167,13.4833
+11054,Melk,AT,48.2167,15.3333
+11055,Schaerding,AT,48.4667,13.4333
+11056,Voecklabruck,AT,48.0,13.65
+11057,Bad Zell,AT,48.35,14.6667
+11058,Waizenkirchen,AT,48.3333,13.8667
+11059,Wels/Schleissheim,AT,48.1667,14.0667
+11060,Linz-stadt,AT,48.3,14.2833
+11061,Ostermiething,AT,48.05,12.8333
+11062,Aspach,AT,48.1833,13.3
+11063,Rottenmann,AT,47.5,14.4333
+11066,Buchberg,AT,48.2167,15.95
+11070,Krems,AT,48.4167,15.6167
+11075,Langenlois,AT,48.4667,15.7
+11077,Brunn Am Gebirge,AT,48.1,16.2667
+11078,Lilienfeld/Tarschenberg,AT,48.0333,15.5833
+11079,Berndorf,AT,47.9333,16.1
+11080,Wien/Mariabrunn,AT,48.2,16.2333
+11081,Baden,AT,48.0167,16.2333
+11082,Gumpoldskirchen,AT,48.0333,16.2833
+11083,Leiserberge,AT,48.5667,16.3667
+11085,Zwerndorf-marchegg,AT,48.3333,16.8333
+11090,Wien-donaufeld,AT,48.25,16.4333
+11100,Sulzberg,AT,47.5167,9.9167
+11101,Bregenz,AT,47.5,9.75
+11102,Bludenz,AT,47.15,9.8167
+11104,Fraxern,AT,47.3167,9.6833
+11105,Feldkirch,AT,47.2667,9.6167
+11108,Gaschurn,AT,46.9833,10.0333
+11110,Galzig,AT,47.1333,10.2333
+11111,Tannheim,AT,47.5,10.5
+11112,Landeck,AT,46.9833,10.3167
+11113,Nauders,AT,46.8833,10.5
+11115,Imst,AT,47.2333,10.75
+11117,Umhausen,AT,47.15,10.9333
+11118,Ehrwald,AT,47.4167,10.9167
+11119,Seefeld,AT,47.3333,11.1833
+11121,Innsbruck-flughafen (aut),AT,47.25,11.35
+11123,Rinn,AT,47.25,11.5
+11125,Alpbach,AT,47.4,11.9333
+11126,Patscherkofel,AT,47.2167,11.4667
+11127,Obergurgl,AT,46.8667,11.0167
+11129,Brennerneu,AT,47.0,11.5
+11130,Kufstein,AT,47.5833,12.1667
+11131,Koessen,AT,47.6667,12.4
+11135,Hahnenkamm/Ehrenbachh,AT,47.4167,12.3667
+11136,Krimml,AT,47.2333,12.1833
+11138,Rudolfhuette,AT,47.1333,12.6333
+11140,Lofer,AT,47.5833,12.7
+11141,Bischofshofen,AT,47.4,13.2167
+11144,Zell Am See,AT,47.3333,12.8
+11147,Radstadt,AT,47.3833,13.45
+11148,St.michael/Lungau,AT,47.1,13.6167
+11149,Obertauern,AT,47.25,13.5667
+11150,Salzburg-flughafen,AT,47.8,13.0
+11152,Mattsee,AT,47.9833,13.1
+11153,Mondsee,AT,47.85,13.35
+11154,Gmunden,AT,47.9167,13.8
+11155,Feuerkogel,AT,47.8167,13.7167
+11157,Aigen Im Ennstal,AT,47.5333,14.1333
+11161,Praebichl,AT,47.5167,14.95
+11166,Seckau,AT,47.2667,14.7833
+11167,Hall/Admont,AT,47.6,14.4833
+11170,Lunz,AT,47.85,15.0667
+11171,Mariazell/St Sebastian,AT,47.7833,15.3
+11173,Fischbach,AT,47.45,15.65
+11174,St.michael/Leoben,AT,47.3333,15.0
+11177,Muerzzuschlag,AT,47.6,15.6667
+11180,Rax/Seilbahn-bergstat,AT,47.7167,15.7833
+11182,Wiener Neustadt,AT,47.8333,16.2333
+11185,Moenichkirchen,AT,47.5167,16.0333
+11188,Aspang,AT,47.5667,16.1
+11189,Mattersburg,AT,47.75,16.3833
+11190,Eisenstadt,AT,47.85,16.5333
+11192,Kleinzicken,AT,47.2,16.3333
+11194,Neusiedl Am See,AT,47.95,16.85
+11197,Bernstein,AT,47.4167,16.2667
+11198,Guessing,AT,47.0667,16.3167
+11199,Mooslandl,AT,47.65,14.7667
+11200,Kals,AT,47.0,12.65
+11201,Sillian,AT,46.75,12.4167
+11204,Lienz,AT,46.8333,12.8
+11206,Doellach,AT,46.95,12.9
+11213,Villach,AT,46.6167,13.8667
+11214,Preitenegg,AT,46.9333,14.9167
+11215,Millstatt,AT,46.8,13.5667
+11216,Kanzelhoehe,AT,46.6833,13.9
+11217,Loibl/Tunnel,AT,46.45,14.25
+11218,Bad Bleiberg,AT,46.6333,13.6833
+11220,Neumarkt,AT,47.0667,14.4167
+11222,Flattnitz,AT,46.9333,14.0333
+11223,Zeutschach,AT,47.0667,14.3833
+11224,Voelkermarkt,AT,46.6667,14.6167
+11225,Weitensfeld,AT,46.85,14.1833
+11226,Fresach,AT,46.7167,13.6833
+11227,Feldkirchen,AT,46.7167,14.1
+11228,Friesach,AT,46.9667,14.4
+11229,St.andrae I.l.,AT,46.7667,14.8333
+11232,Feistritz Ob Bleiburg,AT,46.5667,14.7667
+11234,Bad Eisenkappel,AT,46.5,14.6
+11235,Ferlach,AT,46.5333,14.3167
+11237,St.veit/Glan,AT,46.7333,14.3833
+11238,Graz/Strassgang,AT,47.05,15.4167
+11240,Graz-thalerhof,AT,46.9833,15.45
+11241,Schoeckl,AT,47.2,15.4667
+11242,St.radegund,AT,47.1833,15.4833
+11243,Weiz,AT,47.2167,15.6333
+11244,Bad Gleichenberg,AT,46.8667,15.9
+11246,Fuerstenfeld,AT,47.0333,16.0833
+11247,Gleisdorf,AT,47.1167,15.7
+11248,Bad Radkersburg,AT,46.6833,15.9833
+11249,Frohnleiten,AT,47.25,15.3167
+11252,Virgen,AT,47.0,12.45
+11255,Koetschach-mauthen,AT,46.6833,13.0
+11259,Hermagor,AT,46.6167,13.5
+11260,Mallnitz-bad,AT,46.9833,13.1667
+11261,Obervellach,AT,46.9333,13.2167
+11263,Weissensee/Gatschach,AT,46.7167,13.2833
+11265,Villacher Alpe (aut),AT,46.6,13.6833
+11270,Dellach Im Drautal,AT,46.75,13.0833
+11272,Spittal/Drau,AT,46.7833,13.4833
+11273,Gmuend/Kaernten,AT,46.9,13.5333
+11275,Arriach,AT,46.7333,13.85
+11278,Poertschach,AT,46.6333,14.1667
+11280,Murau,AT,47.1167,14.1833
+11285,Deutschlandsberg,AT,46.8167,15.2333
+11290,Graz Universitaet,AT,47.0833,15.45
+11292,Lassnitzhoehe,AT,47.0667,15.6
+11296,Leibnitz,AT,46.7667,15.55
+11298,Feldbach,AT,46.95,15.8833
+11299,Rohrspitz,AT,47.5,9.6333
+11300,St.jakob/Defreggen,AT,46.9167,12.35
+11301,Alberschwende,AT,47.45,9.85
+11302,Dornbirn,AT,47.4333,9.7333
+11303,Schoppernau,AT,47.3167,10.0167
+11304,Brand,AT,47.1,9.7333
+11306,Schroecken,AT,47.25,10.0833
+11307,Langen/Arlberg,AT,47.1333,10.1167
+11308,Warth,AT,47.25,10.1833
+11309,Haiming,AT,47.2667,10.8833
+11310,Ischgl/Dalpe,AT,46.9833,10.3167
+11311,St.anton/Arlberg,AT,47.1333,10.2667
+11312,Galtuer,AT,46.9667,10.1833
+11314,Reutte,AT,47.5,10.7167
+11315,Holzgau,AT,47.25,10.3333
+11316,Pitztaler Gletscher,AT,46.9333,10.8833
+11317,St.leonhard/Pitztal,AT,47.0333,10.8667
+11318,Brunnenkogel/Oetztaler Alpen,AT,46.9167,10.8667
+11320,Innsbruck/Universitaet,AT,47.2667,11.3833
+11324,Neustift/Milders,AT,47.1,11.3
+11325,Jenbach,AT,47.3833,11.75
+11328,Achenkirch,AT,47.5333,11.7167
+11329,Steinach Am Brenner,AT,47.1,11.4667
+11330,Mayrhofen,AT,47.1667,11.85
+11331,Klagenfurt-flughafen (aut),AT,46.65,14.3167
+11333,Hohenau,AT,48.6167,16.9
+11334,Schoengrabern,AT,48.6,16.0667
+11335,Laa/Thaya,AT,48.7333,16.3833
+11336,Kitzbuehel,AT,47.45,12.4
+11337,Loferer Alm,AT,47.6,12.65
+11338,Uttendorf,AT,47.2667,12.5667
+11339,Hochfilzen,AT,47.4667,12.6167
+11340,Schmittenhoehe,AT,47.5,12.7333
+11341,Weyer,AT,47.85,14.6667
+11343,Sonnblick (aut),AT,47.05,12.95
+11344,Kolm-saigurn,AT,47.0667,12.9833
+11345,St.veit Im Pongau,AT,47.35,13.15
+11346,Rauris,AT,47.2167,13.0
+11347,Micheldorf/Ode,AT,47.8833,14.1333
+11348,Mariapfarr,AT,47.15,13.75
+11349,Katschberg,AT,47.0667,13.6167
+11350,Salzburg-freisaal,AT,47.7833,13.05
+11351,Ramsau/Dachstein,AT,47.4333,13.6333
+11354,Bad Goisern,AT,47.65,13.6167
+11355,Windschgarsten,AT,47.7167,14.3333
+11356,Bad Aussee,AT,47.6167,13.7833
+11357,St.wolfgang,AT,47.7333,13.45
+11358,Bad Mitterndorf,AT,47.55,13.9333
+11359,Groebming,AT,47.45,13.9
+11360,Irdning/Gumpenstein,AT,47.5,14.1
+11361,Bad Ischl,AT,47.7,13.65
+11362,Kalwang,AT,47.4167,14.7667
+11363,Stolzalpe,AT,47.1167,14.1833
+11364,St.johann Im Pongau (aut),AT,47.3167,13.1833
+11365,Zeltweg (aut),AT,47.2,14.7667
+11366,Saalbach,AT,47.3833,12.65
+11367,Baernkopf,AT,48.3833,15.0
+11368,Waidhofen/Ybbs,AT,47.95,14.7833
+11369,Abtenau,AT,47.5167,13.35
+11370,Kapfenberg,AT,47.45,15.3
+11371,Golling,AT,47.5833,13.1833
+11372,Bad Gasten,AT,47.1167,13.1333
+11373,Kolomannsberg,AT,47.8833,13.2833
+11374,Wachtberg Bei Steyr,AT,48.05,14.4667
+11375,Aflenz,AT,47.55,15.2333
+11376,Oberndorf/Melk,AT,48.0667,15.2167
+11377,Oberwoelz,AT,47.2,14.2833
+11378,Gutenstein-mariahilfberg,AT,47.8667,15.8833
+11379,Wieselburg,AT,48.1333,15.15
+11380,Reichenau/Rax,AT,47.7,15.8333
+11381,Pottschach,AT,47.7,16.0
+11382,Puchberg,AT,47.7833,15.9
+11383,Semmering,AT,47.6333,15.8333
+11384,Hirschenkogel,AT,47.6167,15.8333
+11385,Hohe Wand/Hochkogelhaus,AT,47.8167,16.0333
+11387,Seibersdorf,AT,47.9833,16.5
+11388,Horn,AT,48.6667,15.6667
+11389,St.poelten Landhaus,AT,48.2,15.6333
+11390,Hartberg,AT,47.2833,15.9833
+11391,Klausen-leopoldsdorf,AT,48.0833,16.0
+11392,Woerterberg,AT,47.2333,16.1
+11393,Lutzmannburg,AT,47.4667,16.65
+11394,Bruckneudorf,AT,48.0167,16.85
+11395,Andau,AT,47.7667,17.0333
+11397,Hirschenstein,AT,47.35,16.3833
+11398,Eichberg,AT,47.4,15.9333
+11399,Tamsweg,AT,47.1333,13.8
+11406,Cheb,CZ,50.0667,12.3833
+11414,Karlovy Vary,CZ,50.2,12.9167
+11423,Primda,CZ,49.6667,12.6833
+11438,Tusimice,CZ,50.3833,13.3333
+11450,Plzen-mikulka,CZ,49.7667,13.3833
+11457,Churanov,CZ,49.0667,13.6167
+11464,Milesovka,CZ,50.55,13.9333
+11487,Kocelovice,CZ,49.4667,13.8333
+11502,Usti Nad Labem,CZ,50.6833,14.0333
+11509,Doksany,CZ,50.4667,14.1667
+11518,Praha/Ruzyne,CZ,50.1,14.25
+11519,Praha-karlov,CZ,50.0667,14.4333
+11520,Praha-libus,CZ,50.0,14.45
+11538,Temelin,CZ,49.2,14.35
+11546,C.budejovice-roznov,CZ,48.95,14.4667
+11567,Praha/Kbely,CZ,50.1167,14.5333
+11603,Liberec,CZ,50.7667,15.0167
+11609,Jicin,CZ,50.4333,15.35
+11624,Caslav,CZ,49.9333,15.3833
+11628,Kosetice,CZ,49.5667,15.0833
+11636,Kostelni Myslova,CZ,49.1667,15.4333
+11643,Pec Pod Snezkou,CZ,50.7,15.7333
+11652,Pardubice,CZ,50.0167,15.7333
+11653,Snezka,CZ,50.7333,15.7333
+11659,Pribyslav,CZ,49.5833,15.7667
+11669,Polom,CZ,50.35,16.3167
+11679,Usti Nad Orlici,CZ,49.9833,16.4167
+11683,Svratouch,CZ,49.7333,16.0333
+11692,Namest Nad Oslavou,CZ,49.1667,16.1167
+11693,Dukovany,CZ,49.1,16.1333
+11698,Kucharovice,CZ,48.8833,16.0833
+11710,Luka,CZ,49.65,16.95
+11723,Brno/Turany,CZ,49.15,16.6833
+11730,Serak,CZ,50.1833,17.1167
+11747,Prostejov,CZ,49.45,17.1333
+11766,Cervena U Libave,CZ,49.7833,17.55
+11774,Holesov,CZ,49.3167,17.5667
+11782,Ostrava/Mosnov,CZ,49.7,18.1167
+11787,Lysa Hora,CZ,49.55,18.45
+11791,Hostalkova-maruska,CZ,49.3667,17.8333
+11812,Maly Javornik,SK,48.25,17.15
+11813,Bratislava Koliba,SK,48.1667,17.1
+11816,Bratislava-letisko,SK,48.1667,17.2
+11819,Jaslovske Bohunice,SK,48.4833,17.6667
+11826,Piestany,SK,48.6167,17.8333
+11841,Zilina/Hricov,SK,49.2333,18.6167
+11855,Nitra,SK,48.2833,18.1333
+11856,Mochovce,SK,48.2833,18.45
+11858,Hurbanovo,SK,47.8667,18.2
+11867,Prievidza,SK,48.7667,18.6
+11880,Dudince,SK,48.1667,18.8833
+11900,Ziar Nad Hronom,SK,48.5833,18.85
+11903,Sliac,SK,48.6333,19.1333
+11916,Chopok,SK,48.95,19.5833
+11918,Liesek,SK,49.3667,19.6833
+11927,Lucenec,SK,48.3333,19.7333
+11930,Lomnicky Stit,SK,49.2,20.2167
+11933,Strbske Pleso,SK,49.1167,20.0667
+11934,Poprad/Tatry,SK,49.0667,20.25
+11938,Telgart,SK,48.85,20.1833
+11952,Poprad-ganovce,SK,49.0333,20.3167
+11958,Kojsovska Hola,SK,48.7833,20.9833
+11968,Kosice,SK,48.6667,21.2333
+11976,Stropkov, Tisinec,SK,49.2167,21.65
+11978,Milhostov,SK,48.6667,21.7167
+11993,Kamenica Nad Cirochou,SK,48.9333,22.0
+12100,Kolobrzeg,PL,54.1833,15.5833
+12105,Koszalin,PL,54.2,16.15
+12115,Ustka,PL,54.5833,16.85
+12120,Leba,PL,54.75,17.5333
+12125,Lebork,PL,54.55,17.7167
+12135,Hel,PL,54.6,18.8167
+12160,Elblag-milejewo,PL,54.2167,19.55
+12185,Ketrzyn,PL,54.0667,21.3667
+12195,Suwalki,PL,54.1333,22.95
+12200,Swinoujscie,PL,53.9167,14.25
+12205,Szczecin-dabie,PL,53.4,14.6167
+12210,Resko-smolsko,PL,53.7667,15.4167
+12215,Szczecinek,PL,53.7167,16.75
+12230,Pila,PL,53.1333,16.75
+12235,Chojnice,PL,53.7167,17.5333
+12250,Torun,PL,53.05,18.6
+12270,Mlawa,PL,53.1,20.3667
+12272,Olsztyn,PL,53.7667,20.4667
+12280,Miko?ajki,PL,53.7833,21.5833
+12285,Ostroleka,PL,53.0667,21.5333
+12295,Bialystok,PL,53.1,23.1667
+12300,Gorzow Wlkp.,PL,52.7333,15.2833
+12310,Slubice,PL,52.35,14.6167
+12330,Poznan,PL,52.4167,16.8333
+12345,Kolo,PL,52.2,18.6667
+12360,Plock,PL,52.5833,19.7333
+12375,Warszawa,PL,52.1667,20.9667
+12385,Siedlce,PL,52.1833,22.25
+12399,Terespol,PL,52.0833,23.6167
+12400,Zielona Gora,PL,51.9333,15.5167
+12415,Legnica,PL,51.2,16.2
+12418,Leszno,PL,51.8333,16.5333
+12424,Wroclaw,PL,51.1,16.9
+12435,Kalisz,PL,51.7833,18.0833
+12455,Wielun,PL,51.2167,18.55
+12465,Lodz,PL,51.7167,19.4
+12469,Sulejow,PL,51.35,19.8667
+12488,Kozienice,PL,51.5667,21.55
+12495,Lublin-radawiec,PL,51.2167,22.4
+12497,Wlodawa,PL,51.55,23.5333
+12500,Jelenia Gora,PL,50.9,15.7833
+12510,Sniezka,PL,50.7333,15.7333
+12520,Klodzko,PL,50.4333,16.6167
+12530,Opole,PL,50.6333,17.9667
+12540,Raciborz,PL,50.0667,18.1833
+12550,Czestochowa,PL,50.8167,19.1
+12560,Katowice,PL,50.2333,19.0333
+12566,Krakow-balice,PL,50.0833,19.8
+12570,Kielce-sukw,PL,50.8167,20.7
+12575,Tarnow,PL,50.0333,20.9833
+12580,Rzeszow-jasionka,PL,50.1167,22.0167
+12585,Sandomierz,PL,50.7,21.7167
+12595,Zamosc,PL,50.7,23.2
+12600,Bielsko-biala,PL,49.8,19.0
+12625,Zakopane,PL,49.3,19.9667
+12650,Kasprowy Wierch,PL,49.2333,19.9833
+12660,Nowy Sacz,PL,49.6333,20.6833
+12670,Krosno,PL,49.7,21.7667
+12690,Lesko,PL,49.4667,22.3333
+12695,Przemysl,PL,49.8,22.7667
+14216,Rijeka Kozala,HR,45.3333,14.45
+14219,Parg,HR,45.6,14.6333
+14232,Karlovac,HR,45.5,15.5667
+14234,Krapina,HR,46.1333,15.8833
+14235,Puntijarka,HR,45.9167,15.9667
+14236,Zagreb/Grič,HR,45.8167,15.9833
+14240,Zagreb/Maksimir,HR,45.8167,16.0333
+14241,Zagred/Pleso,HR,45.7333,16.0667
+14244,Sisak,HR,45.5,16.3667
+14246,Varaždin,HR,46.3,16.3833
+14248,Križevci,HR,46.0333,16.55
+14253,Bjelovar,HR,45.9167,16.85
+14256,Bilogora,HR,45.8833,17.2
+14258,Daruvar,HR,45.6,17.2333
+14280,Osijek/Čepin,HR,45.5,18.5667
+14284,Osijek/Klisa,HR,45.4667,18.8167
+14307,Pula/Aerodrom,HR,44.9,13.9167
+14308,Pazin,HR,45.2333,13.9333
+14314,Mali Lošinj,HR,44.5333,14.4833
+14317,Rijeka/Omišalj,HR,45.2167,14.5833
+14321,Rab,HR,44.75,14.7667
+14323,Senj,HR,45.0,14.9
+14324,Zavižan,HR,44.8167,14.9833
+14328,Ogulin,HR,45.2667,15.2333
+14330,Gospić,HR,44.55,15.3833
+14365,Gorice,,45.2167,17.2833
+14370,Slavonski Brod,HR,45.1667,18.0
+14382,Gradište,HR,45.15,18.7
+14428,Zadar/Puntamika,HR,44.1333,15.2167
+14431,Zadar/Zemunik,HR,44.1,15.35
+14438,Šibenik,HR,43.7333,15.9167
+14441,Komiža,HR,43.05,16.1
+14442,Knin,HR,44.0333,16.2
+14443,Palagruža,HR,42.4,16.2667
+14444,Split/Resnik,HR,43.5333,16.3
+14445,Split/Marjan,HR,43.5167,16.4333
+14447,Hvar,HR,43.1667,16.45
+14452,Lastovo,HR,42.7667,16.9
+14454,Makarska,HR,43.2833,17.0167
+14462,Ploče,HR,43.0333,17.4333
+14472,Dubrovnik/Gorica,HR,42.65,18.0833
+14474,Dubrovnik/Čilipi,HR,42.6,18.2667
+15000,Darabani,RO,48.2,26.5667
+15004,Sighetul Marmatiei,RO,47.9333,23.9
+15007,Radauti,RO,47.8333,25.8833
+15010,Satu Mare,RO,47.7167,22.8833
+15014,Baia Mare,RO,47.6667,23.4667
+15015,Ocna Sugatag,RO,47.7833,23.95
+15020,Botosani,RO,47.7333,26.65
+15023,Suceava,RO,47.6333,26.2333
+15025,Stanca Stefanesti,RO,47.8333,27.2167
+15033,Varfu Iezer,RO,47.6,24.65
+15042,Sacuieni,RO,47.35,22.1
+15044,Supuru de Jos,RO,47.45,22.7833
+15047,Targu Lapus,RO,47.4333,23.8667
+15056,Cotnari,RO,47.3667,26.9333
+15063,Zalau,RO,47.2,23.05
+15069,Poiana Stampei,RO,47.3167,25.1333
+15073,Targu Neamt,RO,47.2167,26.3833
+15080,Oradea,RO,47.0333,21.9
+15083,Dej,RO,47.1333,23.9
+15085,Bistrita,RO,47.15,24.5167
+15088,Calimani Retitis,RO,47.1,25.25
+15090,Iasi,RO,47.15,27.6167
+15094,Barnova,RO,47.0167,27.5833
+15095,Borod,RO,46.9833,22.6
+15099,Huedin,RO,46.85,23.0333
+15107,Toplita,RO,46.9333,25.3667
+15108,Ceahlau Toaca,RO,46.9833,25.95
+15109,Piatra Neamt,RO,46.9167,26.3833
+15111,Roman,RO,46.9667,26.9167
+15113,Negresti,RO,46.85,27.45
+15117,Holod,RO,46.7833,22.1167
+15118,Stana de Vale,RO,46.6833,22.6167
+15119,Vladeasa 1800,RO,46.7667,22.8
+15120,Cluj-napoca,RO,46.7833,23.5667
+15123,Sarmasu,RO,46.75,24.1667
+15124,Batos,RO,46.8833,24.65
+15127,Joseni,RO,46.7,25.5167
+15136,Chisineu-cris,RO,46.5167,21.5333
+15138,Dumbravita de Codru,RO,46.65,22.1667
+15143,Turda,RO,46.5833,23.7833
+15145,Targu-mures,RO,46.5333,24.5167
+15148,Bucin,RO,46.65,25.3
+15150,Bacau,RO,46.55,26.9
+15154,Vaslui,RO,46.65,27.7167
+15160,Stei,RO,46.5333,22.4667
+15162,Campeni,RO,46.3667,23.05
+15163,Baisoara,RO,46.5333,23.3167
+15165,Tarnaveni,RO,46.3667,24.2333
+15168,Odorheiul Secuiesc,RO,46.3,25.3
+15170,Miercurea Ciuc,RO,46.3667,25.7667
+15179,Siria,RO,46.2667,21.6667
+15182,Gurahont,RO,46.2833,22.3333
+15184,Rosia Montana,RO,46.3167,23.1333
+15189,Dumbraveni,RO,46.2333,24.6
+15194,Targu Ocna,RO,46.2667,26.65
+15197,Barlad,RO,46.2333,27.65
+15199,Sannicolaul Mare,RO,46.0667,20.6
+15200,Arad,RO,46.1333,21.35
+15204,Varadia de Mures,RO,46.0167,22.15
+15206,Tebea,RO,46.1667,22.7333
+15208,Alba Iulia,RO,46.0667,23.5667
+15209,Blaj,RO,46.1833,23.9333
+15215,Baraolt,RO,46.0833,25.6
+15217,Targu Secuiesc,RO,46.0,26.1167
+15219,Adjud,RO,46.1,27.1667
+15230,Deva,RO,45.8667,22.9
+15231,Sebes-alba,RO,45.9667,23.5333
+15235,Fagaras,RO,45.8333,24.9333
+15238,Sfantu Gheorghe Covasna,RO,45.8667,25.8
+15245,Jimbolia,RO,45.7833,20.7
+15247,Timisoara,RO,45.7667,21.25
+15254,Paltinis Sibiu,RO,45.65,23.9333
+15260,Sibiu,RO,45.7833,24.0833
+15261,Intorsura Buzaului,RO,45.6667,26.05
+15262,Lacauti,RO,45.8167,26.3833
+15264,Focsani,RO,45.6833,27.2
+15265,Tecuci,RO,45.85,27.4167
+15270,Lugoj,RO,45.6833,21.9333
+15277,Boita,RO,45.65,24.2667
+15279,Balea Lac,RO,45.6,24.6167
+15280,Varfu Omu,RO,45.45,25.45
+15284,Penteleu,RO,45.6,26.4167
+15289,Banloc,RO,45.3833,21.1333
+15292,Caransebes,RO,45.4167,22.2333
+15296,Petrosani,RO,45.4,23.3833
+15297,Obarsia Lotrului,RO,45.4333,23.6333
+15300,Brasov-ghimbav,RO,45.7,25.5333
+15301,Fundata,RO,45.4333,25.2667
+15302,Predeal,RO,45.5,25.5833
+15307,Ramnicu Sarat,RO,45.3833,27.0333
+15310,Galati,RO,45.4667,28.0333
+15314,Resita,RO,45.3167,21.8833
+15315,Semenic,RO,45.1833,22.05
+15316,Cuntu,RO,45.3,22.5
+15317,Tarcu,RO,45.2833,22.5333
+15320,Parang,RO,45.3833,23.4667
+15324,Campulung Muscel,RO,45.2667,25.0333
+15325,Sinaia 1500,RO,45.35,25.5167
+15328,Patarlagele,RO,45.3167,26.3667
+15333,Braila,RO,45.2,27.9167
+15335,Tulcea,RO,45.1833,28.8167
+15336,Gorgova,RO,45.1833,29.15
+15337,Mahmudia,RO,45.0833,29.0667
+15338,Oravita,RO,45.0333,21.7167
+15340,Targu-jiu,RO,45.0333,23.2667
+15341,Apa Neagra,RO,45.0,22.8667
+15343,Horezu 1550,RO,45.25,23.9333
+15344,Polovragi,RO,45.1667,23.8167
+15345,Moraresti,RO,45.0167,24.5667
+15346,Ramnicu Valcea,RO,45.0833,24.3667
+15347,Curtea de Arges,RO,45.1833,24.6667
+15349,Campina,RO,45.15,25.7333
+15350,Buzau,RO,45.1333,26.85
+15360,Sulina,RO,45.1667,29.7333
+15364,Bozovici,RO,44.9167,22.0
+15366,Baile Herculane,RO,44.8833,22.4167
+15369,Targu Logresti,RO,44.8833,23.7167
+15373,Pitesti,RO,44.85,24.8667
+15375,Targoviste,RO,44.9333,25.4333
+15377,Ploiesti,RO,44.95,25.9833
+15387,Sfantu Gheorghe Delta,RO,44.9,29.6
+15388,Moldova Veche,RO,44.7167,21.6333
+15395,Dragasani,RO,44.6667,24.2333
+15402,Urziceni,RO,44.7167,26.65
+15405,Grivita,RO,44.7333,27.3
+15406,Harsova,RO,44.6833,27.9667
+15408,Corugea,RO,44.7333,28.35
+15409,Jurilovca,RO,44.7667,28.8833
+15410,Drobeta-turnu Severin,RO,44.6333,22.6333
+15412,Bacles,RO,44.4833,23.1167
+15416,Stolnici,RO,44.5667,24.7833
+15419,Titu,RO,44.65,25.5833
+15420,Bucuresti Baneasa,RO,44.5167,26.0833
+15421,Bucuresti Afumati,RO,44.5,26.2167
+15422,Bucuresti Filaret,RO,44.4167,26.1
+15425,Slobozia,RO,44.55,27.3833
+15428,Gura Portitei,RO,44.6833,29.0
+15434,Slatina,RO,44.45,24.35
+15444,Fetesti,RO,44.3833,27.8333
+15445,Cernavoda,RO,44.35,28.05
+15450,Craiova,RO,44.3167,23.8667
+15455,Videle,RO,44.2833,25.5333
+15460,Calarasi,RO,44.2,27.3333
+15462,Medgidia,RO,44.25,28.25
+15465,Bailesti,RO,44.0333,23.3333
+15469,Caracal,RO,44.1,24.35
+15470,Rosiorii de Vede,RO,44.1,24.9833
+15475,Oltenita,RO,44.0667,26.6333
+15479,Adamclisi,RO,44.0833,27.9667
+15480,Constanta,RO,44.2167,28.65
+15482,Calafat,RO,43.9833,22.95
+15483,Constanta Dig,RO,44.2167,28.6333
+15489,Alexandria,RO,45.9833,25.35
+15490,Turnu-magurele,RO,43.7667,24.8833
+15491,Giurgiu,RO,43.8833,25.9333
+15494,Bechet,RO,43.7833,23.95
+15498,Zimnicea,RO,43.6667,25.35
+15499,Mangalia,RO,43.8167,28.5833
+16330,Gavd,GR,34.85,24.0833
+16602,Smth,GR,40.4667,25.45
+16603,Orme,GR,41.75,26.1667
+16604,Polk,GR,40.9833,22.6167
+16605,Andr,GR,37.9667,24.7
+16606,Serres,GR,41.0833,23.5333
+16608,Kava,GR,40.9333,24.4
+16613,Florina,GR,40.8,21.4167
+16614,Kastoria,GR,40.45,21.2667
+16618,Edessa,GR,40.8,22.0333
+16622,Thessaloniki,GR,40.5333,22.9667
+16624,Hrisoupoli,GR,40.9167,24.6167
+16627,Alexandroupoli,GR,40.85,25.95
+16628,Konitsa,GR,40.05,20.7333
+16629,Sofa,GR,39.3333,22.1
+16630,Gavd,GR,34.8667,24.0833
+16632,Kozani,GR,40.2833,21.8333
+16633,Tino,GR,37.5333,25.1667
+16635,Kili,GR,37.9333,21.15
+16639,Agef,GR,39.5333,24.9833
+16641,Kerkira,GR,39.6,19.9167
+16642,Ioannina,GR,39.7,20.8167
+16643,Aktio,GR,38.9167,20.7667
+16648,Larisa,GR,39.65,22.4667
+16649,Tith,GR,38.6,22.7167
+16650,Limnos,GR,39.9167,25.2333
+16655,Astros,GR,37.4,22.7167
+16660,Skiathos,GR,39.1833,23.5
+16663,Alon,GR,39.1,23.9833
+16664,Skop,GR,39.2,23.5833
+16665,Aghialos,GR,39.2167,22.8
+16666,Araxova,GR,38.4833,22.5833
+16667,Mitilini,GR,39.05,26.6
+16673,Naypaktos,GR,38.4,21.8333
+16675,Lami,GR,38.8833,22.4333
+16679,Orei,GR,38.9,23.15
+16682,Andravida,GR,37.9167,21.2833
+16684,Skyros,GR,38.9667,24.4833
+16685,Kefalonia,GR,38.1167,20.5
+16686,Meso,GR,38.3667,21.4167
+16687,Araxos,GR,38.15,21.4167
+16688,Diavolitsi,GR,37.3,21.9667
+16693,Desf,GR,38.4167,22.5333
+16699,Tanagra,GR,38.3333,23.5667
+16703,Kary,GR,38.0,24.3833
+16706,Hios,GR,38.35,26.1333
+16710,Tripoli,GR,37.5167,22.4
+16715,Tatoi,GR,38.1,23.7833
+16716,Hellinikon,GR,37.8833,23.75
+16718,Elefsina,GR,38.0667,23.55
+16719,Zakynthos,GR,37.75,20.8833
+16723,Samos,GR,37.6833,26.9167
+16724,Argo,GR,37.6333,22.7667
+16726,Kalamata,GR,37.0667,22.0167
+16727,Leon,GR,37.15,22.8833
+16729,Spetses,GR,37.2667,23.15
+16732,Naxo,GR,37.1,25.3667
+16734,Meth,GR,36.8333,21.7
+16736,Egin,GR,37.75,23.4167
+16739,Astypalea,GR,36.5833,26.3667
+16741,El. Venizelos,GR,37.9167,23.9333
+16742,Kos,GR,36.8,27.0833
+16743,Kyth,GR,36.15,22.9833
+16744,Santorini,GR,36.4,25.4667
+16749,Rodos,GR,36.4,28.0833
+16754,Iraklio,GR,35.3333,25.1833
+16757,Siteia,GR,35.2167,26.1
+16759,Tymbaki,GR,35.0667,24.7667
+16760,Kastelli,GR,35.1833,25.3333
+16765,Karpathos,GR,35.4333,27.15
+16766,Paros,GR,37.0167,25.1333
+16767,Kastellorizo,GR,36.15,29.5667
+16768,Leros,GR,37.1833,26.8
+16769,Plho,GR,35.2167,23.6667
+16770,Kasos,GR,35.4167,26.9167
+16774,Syros,GR,37.4167,24.95
+16775,Lavr,GR,37.75,24.0833
+16779,Ikaria,GR,37.6833,26.35
+16780,Mare,GR,37.8667,23.9667
+16785,Ekol,GR,37.9667,23.7333
+16789,Kotr,GR,38.1333,23.95
+16791,Nfil,GR,38.05,23.75
+16792,Oaka,GR,38.0333,23.7833
+16793,Rafi,GR,38.0333,24.0
+16795,Psyt,GR,37.9333,23.5833
+16796,Uaso,GR,40.7833,24.7
+16797,Sxin,GR,38.15,24.0167
+16831,Kytn,GR,37.4333,24.4333
+16832,Naxos,GR,37.0833,25.3667
+16833,Kalymnos,GR,36.9667,25.9333
+16834,Anti,GR,38.3333,21.7667
+16835,Megara,GR,37.9833,23.3833
+16836,Strf,GR,37.25,21.0167
+16837,Othn,GR,39.8667,19.4167
+16839,Kbla,GR,40.9167,24.3667
+16840,Doxa,GR,41.0667,24.25
+16850,Kimi,GR,38.6667,24.1167
+16851,Sufl,GR,41.2,26.2833
+16852,Anky,GR,35.8833,23.2833
+16853,Psar,GR,38.5333,25.55
+16854,Xant,GR,41.1333,24.9
+17015,Akcakoca,TR,41.15,31.1333
+17020,Bartin,TR,41.6333,32.5
+17022,Zonguldak,TR,41.45,31.8
+17024,Inebolu,TR,41.9833,33.7833
+17026,Sinop,TR,42.0333,35.1667
+17030,Samsun,TR,41.3333,36.25
+17031,Carsamba/Samsun,TR,41.25,36.55
+17033,Ordu,TR,40.9833,37.9
+17034,Giresun,TR,40.9167,38.3833
+17038,Trabzon,TR,41.0,39.7167
+17040,Rize,TR,41.0333,40.5
+17042,Hopa,TR,41.4,41.4333
+17045,Artvin,TR,41.1833,41.8167
+17046,Ardahan,TR,40.7667,42.7
+17050,Edirne,TR,41.6667,26.5667
+17052,Kirklareli,TR,41.7333,27.2333
+17056,Tekirdag,TR,40.9833,27.4833
+17058,Istanbul Havalimani,TR,41.25,28.7167
+17059,Kumkoy/Istanbul,TR,41.25,29.0333
+17060,Ataturk/Istanbul,TR,40.9667,28.8167
+17061,Sariyer/Istanbul,TR,41.1333,29.0667
+17063,Sabiha Gokcen Havalimani,TR,40.8833,29.3
+17064,Kartal/Istanbul,TR,40.9,29.15
+17066,Kocaeli,TR,40.7667,29.9167
+17068,Cengiz Topel,TR,40.85,29.9
+17069,Sakarya(adapazari),TR,40.6833,30.4167
+17070,Bolu,TR,40.7333,31.6
+17072,Duzce,TR,40.8333,31.1667
+17074,Kastamonu,TR,41.3667,33.7833
+17077,Kapullu,TR,41.3833,32.6333
+17080,Cankiri,TR,40.6167,33.6167
+17082,Merzifon,TR,40.85,35.45
+17084,Corum,TR,40.55,34.9667
+17085,Amasya,TR,40.65,35.85
+17086,Tokat,TR,40.3,36.5667
+17088,Gumushane,TR,40.4667,39.4667
+17089,Bayburt,TR,40.4167,40.3667
+17090,Sivas,TR,39.75,37.0167
+17092,Erzincan,TR,39.75,39.5
+17094,Erzincan,TR,39.75,39.4833
+17095,Erzurum,TR,39.9,41.25
+17096,Erzurum,TR,39.95,41.1667
+17098,Kars,TR,40.5667,43.1
+17099,Agri,TR,39.7333,43.05
+17100,Igdir,TR,39.9167,44.05
+17109,Koca Seyit Havalimani/Canakkale,TR,40.2,25.8833
+17112,Canakkale,TR,40.1333,26.4
+17115,Bandirma,TR,40.3167,27.9667
+17116,Bursa,TR,40.2167,29.0
+17118,Yenisehir,TR,40.2333,29.5333
+17119,Yalova/Meydan,TR,40.6833,29.3667
+17120,Bilecik,TR,40.15,29.9667
+17124,Eskisehir,TR,39.7833,30.5667
+17127,Akinci/Ankara,TR,40.0667,32.5667
+17128,Esenboga/Ankara,TR,40.1167,33.0
+17129,Etimesgut/Ankara,TR,39.95,32.6833
+17130,Ankara Central,TR,39.9667,32.8667
+17131,Guvercinlik/Ank.,TR,39.9333,32.75
+17135,Kirikkale,TR,39.8333,33.5167
+17140,Yozgat,TR,39.8167,34.8
+17143,Edremit Havalimani/Balikesir,TR,39.55,27.0167
+17150,Balikesir,TR,39.6167,27.9333
+17155,Kutahya,TR,39.4167,29.9667
+17160,Kirsehir,TR,39.15,34.1667
+17165,Tunceli,TR,39.1167,39.55
+17170,Van,TR,38.45,43.3167
+17175,Ayvalik,TR,39.3,26.6833
+17180,Dikili,TR,39.0667,26.8833
+17184,Akhisar,TR,38.9167,27.85
+17185,Usak Havalimani,TR,39.1333,29.4667
+17186,Manisa,TR,38.6167,27.4333
+17190,Afyon,TR,38.75,30.5333
+17191,Cihanbeyli,TR,38.65,32.95
+17192,Aksaray,TR,38.3833,34.05
+17193,Nevsehir,TR,38.5833,34.6667
+17195,Erkilet/Kayseri,TR,38.8167,35.4333
+17197,Tulga Havalimani/Malatya,TR,38.35,38.25
+17200,Erhac/Malatya,TR,38.4333,38.0833
+17202,Elazig Havalimani,TR,38.65,39.25
+17203,Bingol,TR,38.8667,40.5
+17204,Mus,TR,38.6833,41.4833
+17208,Sirnak,TR,38.4,42.1
+17210,Siirt,TR,37.9167,42.0
+17218,Cigli/Izmir,TR,38.5167,27.0167
+17219,Adnan Menderes Havalimani,TR,38.2667,27.15
+17220,Guzelyali/Izmir,TR,38.3833,27.0667
+17221,Cesme,TR,38.3,26.3667
+17232,Kusadasi,TR,37.8667,27.25
+17234,Aydin,TR,37.85,27.85
+17237,Denizli,TR,37.7833,29.0833
+17238,Burdur,TR,37.6667,30.3333
+17239,Aksehir,TR,38.3667,31.4167
+17240,Isparta,TR,37.75,30.55
+17241,Suleyman Demirel Havalimani Isparta,TR,37.85,30.3667
+17242,Beysehir,TR,37.6667,31.7333
+17244,Konya,TR,37.9667,32.55
+17246,Karaman,TR,37.2,33.2167
+17248,Eregli/Konya,TR,37.5,34.05
+17250,Nigde,TR,37.9667,34.6833
+17256,Kahramanmaras Havalimani,TR,37.5333,36.9667
+17257,Cardak,TR,37.8333,29.6833
+17260,Gaziantep/Oguzeli,TR,37.0833,37.3667
+17261,Gaziantep,TR,37.05,37.35
+17262,Kilis,TR,36.7167,37.0833
+17265,Adiyaman,TR,37.75,38.2833
+17270,Sanliurfa,TR,37.1667,38.7833
+17271,Sanliurfa Havalimani,TR,37.4333,38.9
+17275,Mardin,TR,37.5167,41.2
+17280,Diyarbakir,TR,37.8833,40.2
+17282,Batman,TR,37.5833,41.1167
+17285,Hakkari,TR,37.5667,43.7333
+17287,Sirnak,TR,37.5167,42.45
+17290,Bodrum,TR,37.0333,27.4333
+17291,Milas Bodrum Havalimani,TR,37.25,27.65
+17292,Mugla,TR,37.2167,28.3667
+17295,Dalaman,TR,36.7,28.7833
+17296,Fethiye,TR,36.6167,29.1167
+17297,Datca,TR,36.7,27.6833
+17298,Marmaris,TR,36.85,28.2667
+17300,Antalya,TR,36.9167,30.8
+17302,Antalya Bolge,TR,36.7,30.7333
+17310,Alanya,TR,36.55,32.0
+17320,Anamur,TR,36.0833,32.8333
+17330,Silifke,TR,36.3833,33.9333
+17340,Mersin,TR,36.8,34.6333
+17350,Incirlik/Adana,TR,37.0,35.4167
+17352,Adana/Meydan,TR,36.9833,35.3
+17355,Osmaniye,TR,37.1,36.25
+17370,Iskenderun,TR,36.5833,36.1667
+17371,Hatay Meydan,TR,36.35,36.2833
+17375,Finike,TR,36.3,30.15
+17380,Kas,TR,36.2,29.65
+26229,Ainazi,LV,57.8667,24.3667
+26238,Rujiena,LV,57.8833,25.3667
+26313,Kolka,LV,57.7333,22.5833
+26314,Ventspils,LV,57.3833,21.5333
+26318,Stende,LV,57.1833,22.55
+26324,Mersrags,LV,57.3333,23.1
+26326,Skulte,LV,57.3,24.4
+26335,Priekuli,LV,57.3167,25.3333
+26339,Zoseni,LV,57.1333,25.9
+26346,Aluksne,LV,57.4333,27.0333
+26348,Gulbene,LV,57.1333,26.7167
+26403,Pavilosta,LV,56.8833,21.1833
+26406,Liepaja,LV,56.4667,21.0167
+26416,Saldus,LV,56.6667,22.5
+26422,Riga,LV,56.95,24.1167
+26424,Dobele,LV,56.6167,23.3167
+26425,Jelgava,LV,56.55,23.9667
+26429,Bauska,LV,56.3667,24.2167
+26435,Skriveri,LV,56.6333,25.1167
+26436,Zilani,LV,56.5167,25.9167
+26446,Rezekne,LV,56.5333,27.2667
+26503,Rucava,LV,56.15,21.1667
+26544,Daugavpils,LV,55.8667,26.6167
+60001,Hierro/Aeropuerto,ES,27.8167,-17.8833
+60004,Tazacorte,ES,28.6,-17.9167
+60005,La Palma/Aeropuerto,ES,28.6333,-17.75
+60007,La Gomera/Aeropuerto,ES,28.0333,-17.2167
+60008,San Sebastian de la Gomera,ES,28.0833,-17.1
+60010,Izana,ES,28.3167,-16.5
+60012,Puerto de la Cruz,ES,28.4167,-16.55
+60015,Tenerife/Los Rodeos,ES,28.4667,-16.3167
+60018,Tenerife-guimar,ES,28.3167,-16.3833
+60020,Sta.cruz de Tenerife,ES,28.45,-16.25
+60025,Tenerife/Sur,ES,28.05,-16.5667
+60027,La Aldea de San Nicolas,ES,28.0,-15.8
+60029,Las Palmas G.c.,san Cristbal,ES,28.1,-15.4167
+60030,Las Palmas de Gran Canaria/Gando,ES,27.9333,-15.3833
+60032,Las Palmas - Plaza de la Feria,ES,28.1167,-15.4167
+60034,Pajara-morro Jable,ES,28.05,-14.35
+60035,Fuerteventura/Aeropuerto,ES,28.45,-13.8667
+60036,Mogan, Puerto I,ES,27.8167,-15.7667
+60037,Maspalomas,ES,27.7333,-15.6
+60038,Tejeda Casco,ES,28.0,-15.6167
+60040,Lanzarote/Aeropuerto,ES,28.95,-13.6
+60045,Teguise la Graciosa-helipuerto,ES,29.2333,-13.5167
+60320,Ceuta,ES,35.8833,-5.35
+60338,Melilla,ES,35.2833,-2.95
+61968,Iles Glorieuses,FR,-11.5833,47.2833
+61970,Ile Juan de Nova,FR,-17.05,42.7167
+61972,Ile Europa,FR,-22.35,40.3333
+61976,Serge-frolow(ile Tromelin),FR,-15.8833,54.5167
+61980,Saint-denis/Gillot(reunion),FR,-20.9,55.5333
+61996,Martin de Vivies(ile Amsterdam),FR,-37.8,77.5667
+61997,Alfred Faure(iles Crozet),FR,-46.4333,51.85
+61998,Port-aux-francais(iles Kerguelen,FR,-49.35,70.25
+67005,Dzaoudzi/Pamandzi(mayotte),FR,-12.8,45.2833
+71805,Saint-pierre-et-miquelon,FR,46.7667,-56.1833
+78890,La Desirade,FR,16.3333,-61.0
+78894,Gustavia-st-barthelemy,FR,17.9,-62.85
+78897,Le Raizet,guadeloupe,FR,16.2667,-61.5167
+78922,Trinite - Caravelle,FR,14.7667,-60.8833
+78925,Le Lamentin,FR,14.6,-61.0
+81401,Saint-laurent-du-maroni,FR,5.4833,-54.0333
+81405,Cayenne/Rochambeau,FR,4.8167,-52.3667
+81408,Saint Georges de L'oyapock,FR,3.8833,-51.8
+81415,Maripasoula,FR,3.6333,-54.0333
+89002,Georg Von Neumayer,DE,-70.65,-8.2667
+89642,Dumont D'urville,FR,-66.6667,140.0
+91570,Ile Surprise,FR,-18.4667,163.0833
+91573,Ile Art (belep),FR,-19.7167,163.65
+91574,Ile Loop (chesterfield),FR,-19.9667,158.4667
+91577,Koumac (nlle-caledonie),FR,-20.55,164.2833
+91578,Kone,FR,-21.05,164.8333
+91579,Ouloup (ile Ouvea),FR,-20.6333,166.5667
+91582,Ouanaham (ile Lifou),FR,-20.7667,167.2333
+91583,Poindimie (nlle-caledonie),FR,-20.9333,165.3333
+91586,Touho Aerod.,FR,-20.7833,165.25
+91587,La Roche (ile Mare),FR,-21.4833,168.0333
+91590,La Tontouta (nlle-caledonie),FR,-22.0167,166.2167
+91592,Noumea (nlle-caledonie),FR,-22.2833,166.45
+91596,Moue (ile Des Pins),FR,-22.5833,167.45
+91598,Matthew (ilot),FR,-22.35,171.35
+91753,Hihifo (ile Wallis),FR,-13.2333,-176.2
+91754,Maopoopo (ile Futuna),FR,-14.3,-178.1167

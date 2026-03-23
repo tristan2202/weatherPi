@@ -1,0 +1,37 @@
+## WeatherPi — files that should not be committed
+
+# Database files
+*.db
+*.db-wal
+*.db-shm
+
+# Log files
+*.log
+*.log.*
+
+# Backup files
+*.bak
+*.bak[0-9]
+bak_archive/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment internals (this repo lives inside the venv dir,
+# but the venv binaries/libs themselves should not be committed)
+bin/
+lib/
+lib64
+include/
+pyvenv.cfg
+share/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

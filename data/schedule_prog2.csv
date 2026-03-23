@@ -1,0 +1,134 @@
+﻿2. Prog.,C o n t e n t s,Heading / Time (UTC),
+00:00,"Strong wind, gale and storm warnings for German Bight, Western and Southern Baltic
+Sea, German North Sea and Baltic Sea coast (in German / English)","WODL45
+EDZW 0000",
+00:05,"Weather report North Sea and Baltic Sea (in German), Weather situation, forecast valid for 12 hours and outlook valid for another 12 hours",FQEN50 EDZW 0000,
+00:20,"Weather report German North Sea and Baltic Sea coast (in German), Weather situation and forecast valid for 12 hours",FQEN51 EDZW 0000,
+00:30,"Medium range weather report Baltic Sea (in German), Weather situation and time series forecast for 5 days",FEBQ52 EDZW 0000,
+00:55,"Medium range weather report North Sea (in German), Weather situation and time series forecast for 5 days",FEBQ53 EDZW 0000,
+01:25,Station reports North Sea and Baltic Sea (in German),SMEN40 EDZW 0000,
+01:30,Station reports Mediterranean Sea (in German),SXMM41 EDZW 0000,
+01:35,"Medium range weather report Mediterranean Sea (in German), Weather situation and time series forecast for 5 days",FEMM54 EDZW 0000,
+02:00,"Medium range weather report eastern Atlantic (in German), time series forecast for 5 days",FEAE55 EDZW 0000,
+02:35,"Advice transmission trouble, notices",NODL40 EDZW 0000,
+03:00,"Warnings for the sea areas (in German / English), see 00:00 UTC",WODL45 EDZW 0300,
+03:05,"Weather report North Sea and Baltic Sea (in English), see 00:05 UTC","FQEN50
+EDZW 0300",
+03:20,"Weather report German North Sea and Baltic Sea coast (in German),
+see 00:20 UTC","FQEN51
+EDZW 0300",
+03:25,"Weather report Norwegian Sea and Baltic Sea (in German). Route North Cape – Shet-
+lands, The Quark - Gulf of Finland. Weather situation, time series forecast for 2 days","FQEN55
+EDZW 0000",
+03:50,"Weather report North Atlantic (in German). Route Pentlands - Southwest Greenland.
+Weather situation and time series forecast for 2 days","FQNT56
+EDZW 0000",
+04:25,Station reports North Sea and Baltic Sea (in German),"SMEN40
+EDZW 0300",
+04:30,Station reports Mediterranean Sea (in German),SXMM41 EDZW 0300,
+04:35,Weather report Western European Sea (in German). Route Southern Ireland - Area Canarias. Weather situation and time series forecast for 2 days,FQEW57 EDZW 0000,
+05:00,"Warnings for the sea areas (in German / English), see 00:00 UTC",WODL45 EDZW 0300,
+05:05,"Weather report North Sea and Baltic Sea (in German), see 00:05 UTC",FQEN50 EDZW 0500,
+05:20,"Weather report German North Sea and Baltic Sea coast (in German), see 00:20 UTC",FQEN51 EDZW 0500,
+05:30,Station reports North Sea and Baltic Sea (in German),"SXEN40
+EDZW 0300",
+05:35,Medium range weather report Mediterranean Sea (in German),"FEMM54
+EDZW 0000",
+06:00,"Warnings for the sea areas (in German / English), see 00:00 UTC","WODL45
+EDZW 0600",
+06:05,"Weather report North Sea and Baltic Sea (in German), see 00:05 UTC","FQEN50
+EDZW 0600",
+06:20,"Weather report German North Sea and Baltic Sea coast (in German),
+see 00:20 UTC","FQEN51
+EDZW 0600",
+06:30,"Weather report Norwegian Sea and Baltic Sea (in German), see 03:25 UTC",FQEN55 EDZW 0600,
+07:00,"Weather report North Atlantic (in German), see 03:30 UTC","FQNT56
+EDZW 0600",
+07:25,Station reports North Sea and Baltic Sea (in German),SXEN40 EDZW 0600,
+07:30,Station reports Mediterranean Sea (in German),SXMM41 EDZW 0600,
+07:34,"Medium range weather report eastern Atlantic (in German), time series forecast for 5 days",FEAE55 EDZW 0600,
+07:55,"SHIP (FM 13-XI Ext.) Coded ship reports from North Sea, North Polar Sea, Atlantic and Mediterranean Sea",SMVX41-48 EDZW 0600,
+08:20,"Weather report Western European Sea (in German), see 04:35 UTC",FQEW57 EDZW 0600,
+08:40,Weather report Western Mediterranean Sea (in German). Route Alboran - Tunis. Weather situation and time series forecast for 2 days,FQMM58 EDZW 0600,
+09:00,"Warnings for the sea areas (in German / English), see 00:00 UTC",WODL45 EDZW 0900,
+09:05,"Weather report North Sea and Baltic Sea (in German), see 00:05 UTC",FQEN50 EDZW 0800,
+09:20,"Weather report German North Sea and Baltic Sea coast (in German), see 00:20 UTC",FQEN51 EDZW 0800,
+09:30,Weather report Eastern Mediterranean Sea (in German). Route Eastern Tunis - Rhodes/Cyprus. Weather situation and time series forecast for 2 days,FQMM59 EDZW 0600,
+09:50,"Navigational warnings for North Sea, Baltic Sea and German coast
+(in German / English)","WWXX60
+EDZW 0900",
+10:10,"Advice on the use of weather data (in German)
+Advices transmission trouble, notices (in German)","NOXX50
+EDZW 0600",
+10:25,Station reports North Sea and Baltic Sea (in German),"SXEN40
+EDZW 0900",
+10:30,Station reports Mediterranean Sea (in German),"SXMM41
+EDZW 0900",
+10:35,Medium range weather report Baltic Sea (in German),"FEBQ52
+EDZW 0600",
+11:00,Medium range weather report North Sea (in German),"FEEN53
+EDZW 0600",
+11:20,Medium range weather report Mediterranean Sea (in German),"FEMM54
+EDZW 0600",
+11:45,Special transmissions for research vessels (only if required),,
+12:00,"Warnings for the sea areas (in German / English), see 00:00 UTC",WODL45 EDZW 1200,
+12:05,"Weather report North Sea and Baltic Sea (in German), see 00:05 UTC",FQEN50 EDZW 1100,
+12:20,"Weather report German North Sea and Baltic Sea coast (in German), see 00:20 UTC",FQEN51 EDZW 1100,
+12:30,"Repetition weather report Norwegian Sea and Baltic Sea (in German),",FQEN55 EDZW 0600,
+13:00,Repetition weather report North Atlantic (in German),FQNT56 EDZW 0600,
+13:25,Station reports North Sea and Baltic Sea (in German),"SXEN40
+EDZW 1200",
+13:30,Station reports Mediterranean Sea (in German),"SXMM41
+EDZW 1200",
+14:20,Repetition weather report Western European Sea (in German),"FQEW57
+EDZW 0600",
+14:40,Repetition weather report Western Mediterranean Sea (in German),"FQMM58
+EDZW 0600",
+15:00,"Warnings for the sea areas (in German / English), see 00:00 UTC","WODL45
+EDZW 1500",
+15:05,"Weather report North Sea and Baltic Sea (in German), see 00:05 UTC",FQEN50 EDZW 1400,
+15:20,"Weather report German North Sea and Baltic Sea coast (in German), see 00:20 UTC","FQEN51
+EDZW 1400",
+15:30,Repetition weather report Eastern Mediterranean Sea (in German),FQMM59 EDZW 0600,
+15:45,Repetition Medium range weather report Baltic Sea,FEBQ52 EDZW 0600,
+16:10,"Weather report Mediterranean Sea (in German), Weather situation and forecast valid for 24 hours",FQMM60 EDZW 1500,
+16:25,Station reports North Sea and Baltic Sea (in German),SXEN40 EDZW 1500,
+16:30,Station reports Mediterranean Sea (in German),SXMM41 EDZW 1500,
+16:35,Repetition Medium range weather report North Sea (in German) from 00:55 UTC and / or Special transmissions for research vessels (only if required),FEEN53 EDZW 0600,
+17:15,"Navigational warnings for North Sea, Baltic Sea and German coast (in German / English)",WWXX60 EDZW 1700,
+17:35,Repetition medium range weather report Mediterranean Sea (in German),FEMM54 EDZW 0600,
+18:00,"Warnings for the sea areas (in German / English), see 00:00 UTC",WODL45 EDZW 1800,
+18:05,"Weather report North Sea and Baltic Sea (in German), see 00:05 UTC",FQEN50 EDZW 1700,
+18:20,"Weather report German North Sea and Baltic Sea coast (in German),
+see 05:20 UTC","FQEN51
+EDZW 1700",
+18:30,Weather report Norwegian Sea and Baltic Sea (in German),"FQEN55
+EDZW 1800",
+19:00,Weather report North Atlantic (in German),"FQNT56
+EDZW 1800",
+19:25,Station reports North Sea and Baltic Sea (in German),"SXEN40
+EDZW 1800",
+19:30,Station reports Mediterranean Sea (in German),"SXMM41
+EDZW 1800",
+19:34,"Medium range weather report eastern Atlantic (in German),
+time series forecast for 5 days","FEAE55
+EDZW 1800",
+19:55,"SHIP (FM 13-XI Ext.), see 07:55 UTC","SMVX41-48
+EDZW 1800",
+20:20,Weather report Western European Sea (in German),"FQEW57
+EDZW 1800",
+20:40,Weather report Western Mediterranean Sea (in German),"FQMM58
+EDZW 1800",
+21:00,"Warnings for the sea areas (in German / English), see 00:00 UTC","WODL45
+EDZW 2100",
+21:05,"Weather report North Sea and Baltic Sea (in German), see 00:05 UTC",FQEN50 EDZW 2000,
+21:20,"Weather report German North Sea and Baltic Sea coast (in German), see 00:20 UTC",FQEN51 EDZW 2000,
+21:30,Weather report Eastern Mediterranean Sea (in German),FQMM59,
+,,EDZW 1800,
+21:55,"Medium range weather report Baltic Sea (in German), Weather situation and time series forecast for 5 days",FEBQ52 EDZW 1200,
+22:25,Station reports North Sea and Baltic Sea (in German),SXEN40 EDZW 2100,
+22:30,Station reports Mediterranean Sea (in German),SXMM41 EDZW 2100,
+22:35,"Medium range weather report North Sea (in German), Weather situation and time series forecast for 5 days",FEEN53 EDZW 1200,
+23:05,"Medium range weather report Mediterranean Sea (in German), Weather situation and time series forecast for 5 days",FEMM54 EDZW 1200,
+as available,Warnings for Baltic Sea (in English),WOBQ61 EDZW GGgg,
+as available,Warnings for North Sea and Baltic Sea (in English),WOEN69 EDZW GGgg,

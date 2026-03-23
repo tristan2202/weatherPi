@@ -1,0 +1,18 @@
+[Unit]
+Description=FLDigi RTTY 450Hz shift (DWD HF shortwave)
+After=network.target sound.target
+Conflicts=fldigi-rtty85.service fldigi-navtex.service
+
+[Service]
+ExecStart=/usr/bin/fldigi --config-dir /home/pi/.fldigi-rtty450 --xmlrpc-server-port 7362
+Restart=always
+RestartSec=12
+TimeoutStopSec=5
+User=pi
+Group=pi
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/pi/.Xauthority
+Nice=5
+
+[Install]
+WantedBy=graphical.target

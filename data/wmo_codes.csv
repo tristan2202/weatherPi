@@ -1,0 +1,394 @@
+﻿TT;Explanation
+AB;Weather summaries
+AC;Convective/Cyclone discussions
+AH;Thickness
+AI;Ice discussions
+AO;Ozone discussions
+AR;Radar discussions
+AS;Surface discussions/analyses
+AT;Satellite discussions
+AU;Upper air discussions
+AX;Tropical and miscellaneous discussions
+CA;Climatic anomalies
+CE;Monthly data - upper air
+CH;Monthly data - surface
+CO;Monthly data - ocean areas
+CS;Monthly data - surface
+CU;Monthly data - upper air
+FA;Aviation area/GAMET forecasts
+FB;Upper level windows and temperatures
+FC;Aerodrome forecasts (VT < 12hr)
+FD;Radiological trajectory
+FE;Extended forecasts
+FF;Shipping forecasts
+FI;Iceberg forecasts
+FJ;Radio warning service
+FK;Tropical cyclone advisories
+FL;Local advisories
+FM;Temperature extreme forecasts
+FO;Model guidance forecasts
+FP;Public forecasts
+FQ;Other shipping forecasts
+FR;Aviation route forecasts
+FS;Surface forecasts
+FT;Aerodrome forecasts (VT > 12hr)
+FU;Upper air forecasts
+FV;Volcanic ash advisories
+FW;Winter sports forecasts
+FX;Miscellaneous forecasts
+FZ;Shipping area forecasts
+LA;Aviation reports routine (METAR)
+LC;Aerodrome forecast (VT < 12hr) (TAF)
+LK;Tropical cyclone advisory
+LN;Space weather advisories
+LS;Aviation general warning (SIGMET)
+LT;Aerodrome forecast (VT ≥ 12hr) (TAF)
+LU;Volcanic ash advisory
+LV;Aviation volcanic ash warning (SIGMET)
+LW;General aviation advisory (AIRMET)
+LY;Aviation tropical cyclone warning (SIGMET)
+NG;Hydrological notices
+NH;Marine notices
+NN;Nuclear emergency response
+NO;METNO/WIFMA notices
+NP;Product generation delay
+NT;Test messages
+NW;Warning relation and/or cancellation
+SA;Aviation routine reports
+SB;Radar reports (part A)
+SC ;Radar reports (part B)
+SD;Radar reports (parts A & B)
+SE;Earthquake/Seismic reports
+SF;Atmopsheric reports
+SG;Radiological data reports
+SI;Intermediate synoptic hour reports
+SM;Main synoptic hour reports
+SN;Nonstandard synoptic reports
+SO;Oceanographic data
+SP;Special aviation reports
+SR;Hydrological reports
+SS;Drifting buoy reports
+ST;Sea ice reports
+SU;Snow depth reports
+SV;Lake ice reports
+SW;Wave reports
+SX;Miscellaneous reports
+SY;Seismic waveform reports
+SZ;Sea level data and deep ocean tsunami data
+TB;Satellite orbit parameters
+TC;Satellite cloud interpretations
+TH;Satellite derived upper air soundings
+TI;Satellite imagery
+TR;Clear radiance observations
+TT;Sea surface temperatures
+TW;Winds and cloud temperatures
+TX;Miscellaneous satellite reports
+UA;Aircraft reports
+UB;Aircraft reports
+UC;Constant balloon data
+UD;Aircraft reports
+UE;Upper air temp data (part D)
+UF;Upper air temp data (part C, D)
+UG;Upper air wind data (part B)
+UH;Upper air wind data (part C)
+UI;Upper air wind data (part A, B)
+UK;Upper air temp data (part B)
+UL;Upper air temp data (part C)
+UM;Upper air temp data (part A, B)
+UN;Rocketsonde reports
+UP;Upper air wind data (part A)
+UQ;Upper air wind data (part D)
+UR;Aircraft recon reports
+US;Upper air temp data (part A)
+UT;Aircraft reports
+UX;Miscellaneous upper air reports
+UY;Upper air wind data (part C, D)
+UZ;Dropsonde reports
+WA;AIRMET advisories
+WC;Tropical cyclone SIGMET
+WE;Tsunami warnings
+WF;Tornado
+WG;Hydrological/River flood
+WH;Maritime/coastal flood
+WO;Other watches and warnings
+WS;Aviation SIGMET
+WT;Tropical cyclone
+WU;Severe thunderstorm
+WV;Volcanic ash SIGMET
+WW;Warnings and weather summary
+AA;Region
+AA;Antarctica
+AB;Albania
+AC;Artic
+AE;South-East Asia
+AF;Africa
+AG;Argentina
+AH;Afghanistan
+AI;Ascension lsland
+AK;Alaska
+AL;Algeria
+AM;Central Africa
+AN;Angola
+AO;West Africa
+AP;Southern Africa
+AS;Asia
+AT;Antigua, St Kitts and other British Islands in the vicinity
+AU;Australia
+AW;Near East
+AX;Arabian Sea area
+AY;Armenia
+AZ;Azores
+BA;Bahamas
+BC;Botswana
+BD;Bruei Darussalam
+BE;Bermuda
+BH;Belize
+BI;Burundi
+BJ;Benin
+BK;Banks Island
+BM;Myanmar
+BN;Bahrain
+BO;Bolivia
+BQ;Baltic Sea area
+BR;Barbados
+BU;Bulgaria
+BV;Bouvet Island
+BW;Bangladesh
+BX;Belgium, Luxembourg
+BY;Belarus
+BZ;Brazil
+CA;Caribbean and Central America
+CD;Chad
+CE;Central African Republic
+CG;Congo
+CH;Chile
+CI;China
+CM;Cameroon
+CN;Canada
+CO;Colombia
+CR;Spain (Canary Islands)
+CS;Costa Rica
+CT;Canton Island
+CU;Cuba
+CV;Cape Verde
+CY;Cyprus
+CZ;Czech Republic
+DJ;Djibouti
+DL;Germany
+DN;Denmark
+DO;Dominica
+DR;Dominican Republic
+EA;East Africa
+EC;East China Sea area
+EE;Eastern Europe
+EG;Egypt
+EM;Middle Europe
+EN;Northern Europe
+EQ;Ecuador
+ER;United Arab Emirates
+ES;El Salvador
+ET;Ethiopia
+EU;Europe
+EW;Western Europe
+FA;Faeroes
+FE;Far East
+FG;French Guyana
+FI;Finland
+FJ;Fiji
+FK;Falkland Islands (Malvinas)
+FP;St Pierre and Miquelon
+FR;France
+FW;Wallis and Futuna Islands
+GA;Gulf of Alaska area
+GB;Gambia
+GC;Cayman Islands
+GD;Grenada
+GE;Gough Island
+GH;Ghana
+GI;Gibraltar
+GL;Greenland
+GM;Guam
+GN;Guinea
+GO;Gabon
+GQ;Equatorial Guinea
+GR;Greece
+GU;Guatemala
+GW;Guinea-Bissau
+GX;Gulf of Mexico area
+GY;Guyana
+HA;Haiti
+HE;St. Helena
+HK;Hong Kong, China
+HO;Honduras
+HU;Hungary
+HV;Burkina Faso
+HW;Hawaiian Islands
+IC;Comoros
+ID;Indonesia
+IE;Ireland
+IL;Iceland
+IN;India
+IO;Indian Ocean area
+IQ;Iraq
+IR;Iran, Islamic Republic of
+IS;Isreal
+IV;Cote d'Ivoire
+IY;Italy
+JD;Jordan
+JM;Jamaica
+JP;Japan
+KA;Caroline Islands
+KB;Kiribati
+KI;Chistmas Island
+KK;Cocos Islands
+KN;Kenya
+KO;Korea, Republic of
+KP;Cambodia
+KR;Democratic People's Republic of Korea
+KU;Cook Islands
+KW;Kuwait
+KY;Kyrgyzstan
+KZ;Kazakhstan
+LA;Lao People's Democratic Republic (Laos)
+LB;Lebanon
+LC;Saint Lucia
+LI;Liberia
+LN;Southern Line Islands
+LS;Lesotho
+LT;Lithuania
+LV;Latvia
+LY;Libyan Arab Jamahiriya
+MA;Mauritius
+MB;Marion Island
+MC;Morocco
+MD;Madeira
+ME;Eastern Mediterranean area
+MF;Saint Martin, Saint Bartholomew, Guadeloupe and other French Islands in the vicinity
+MG;Madagascar
+MH;Marshall Island
+MI;Mali
+MJ;Republic of Macedonia
+MK;Montenegro
+ML;Malta
+MM;Mediterranean area
+MN;Mt Maarten, St Eustatius and Saba
+MO;Mongolia
+MP;Central Mediterranean area
+MQ;Western Mediterranean area
+MR;Martinique
+MS;Malaysia
+MT;Mauritania
+MU;Macao, China
+MV;Maldives
+MW;Malawi
+MX;Mexico
+MY;Mariana lslands
+MZ;Mozambique
+NA;North America
+NC;New Caledonia
+NG;Papua New Guinea
+NI;Nigeria
+NK;Nicaragua
+NL;Netherlands
+NM;Namibia
+NO;Norway
+NP;Nepal
+NR;Niger
+NT;North Atlantic area
+NU;Netherlands Antilles (Aruba, Bonaire, Curacao)
+NV;Vanuatu
+NW;Nauru
+NZ;New Zealand
+OC;Oceania
+OH;Sea of Okhotsk
+OM;Oman
+OR;South Orkney Islands
+OS;Austria
+PA;Pacific area
+PE;Persian Gulf area
+PF;French Polynesia
+PH;Phillippines
+PI;Phoenix Islands
+PK;Pakistan
+PL;Poland
+PM;Panama
+PN;North Pacific area
+PO;Portugal
+PQ;Western North Pacific
+PR;Peru
+PS;South Pacific area
+PT;Pitcairn
+PU;Puerto Rico
+PW;Western Pacific area
+PY;Paraguay
+PZ;Eastern Pacific area
+QB;Bosnia and Herzegovina
+QT;Qatar
+RA;Russian Federation (East)
+RE;Reunion and associated islands
+RH;Croatia
+RM;Moldova, Republic of
+RO;Romania
+RS;Russian Federation (West)
+RW;Rwanda
+SA;South America
+SB;Sri Lanka
+SC;Seychelles
+SD;Saudi Arabia
+SE;Southern Ocean area
+SG;Senegal
+SI;Somalia
+SJ;Sea of Japan area
+SK;Sarawak
+SL;Sierra Leone
+SM;Suriname
+SN;Sweden
+SO;Solomon Islands
+SP;Spain
+SQ;Slovakia
+SR;Singapore
+SS;South China Sea area
+ST;South Atlantic area
+SU;Sudan
+SV;Swaziland
+SW;Switzerland
+SX;Santa Cruz Islands
+SY;Syria Arab Republic
+SZ;Spitzbergen Islands
+TC;Tristan da Cunha
+TD;Trinidad and Tobago
+TG;Togo
+TH;Thailand
+TI;Turk Islands
+TK;Tokelau
+TM;Timor-Leste
+TN;Tanzania, United Republic of
+TO;Tonga
+TP;Sao Tome and Principe
+TR;Turkmenistan
+TS;Tunisia
+TU;Turkey
+TV;Tuvalu
+UG;Uganda
+UK;United Kingdom of Great Britain and Northern Ireland
+UR;Ukraine
+US;United States of America
+UY;Uraguay
+UZ;Uzbekistan
+VG;Saint Vincent and the Grenadines
+VI;Virgin Islands
+VN;Venezuela
+VS;Viet Nam
+XE;Eastern hemisphere
+XN;Northern hemisphere
+XS;Southern hemisphere
+XT;Tropical belt
+XW;Western hemisphere
+XX;for use where other designator are not appropriate
+YE;Yemen
+YG;Serbia
+ZA;South Africa
+ZB;Zambia
+ZM;Samoa
+ZR;Democratic Republic of the Congo
+ZW;Zimbabwe

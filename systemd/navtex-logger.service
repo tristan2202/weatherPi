@@ -1,0 +1,14 @@
+[Unit]
+Description=WeatherPi — NAVTEX/RTTY message logger (XML-RPC + Flask)
+After=network.target
+
+[Service]
+ExecStart=/home/pi/fldigi-venv/bin/python3 /home/pi/fldigi-venv/navtex_logger.py
+Restart=always
+RestartSec=15
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/fldigi-venv
+
+[Install]
+WantedBy=graphical.target

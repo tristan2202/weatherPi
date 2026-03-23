@@ -1,0 +1,1991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WeatherPi — Maritime Logger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg0:#eef2f7;
+  --glass:rgba(255,255,255,0.62);--glass-border:rgba(255,255,255,0.85);--glass-shadow:rgba(100,130,180,0.13);
+  --ink:#1a2535;--ink2:#4a5a72;--ink3:#8898b0;
+  --accent:#2155a3;--accent2:#1a4080;
+  --gold:#a07820;--gold-light:#c9a840;
+  --safe:#1a7a4a;--warn:#c84820;
+  --teal:#1a7a72;--teal-light:rgba(26,122,114,0.12);--teal-border:rgba(26,122,114,0.35);
+  --mono:'IBM Plex Mono','Courier New',monospace;
+  --serif:'Libre Baskerville',Georgia,serif;
+  --fs:13px;--fs-sm:12px;--fs-xs:11px;--fs-lg:15px;
+  --r:12px;--r-sm:8px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--mono);font-size:var(--fs);color:var(--ink);background:var(--bg0);
+  background-image:
+    radial-gradient(ellipse at 20% 10%,rgba(100,150,240,0.18) 0%,transparent 55%),
+    radial-gradient(ellipse at 80% 85%,rgba(60,120,200,0.12) 0%,transparent 50%);
+  min-height:100vh;padding-bottom:60px}
+.glass{background:var(--glass);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);
+  border:1px solid var(--glass-border);border-radius:var(--r);
+  box-shadow:0 4px 24px var(--glass-shadow),0 1px 0 rgba(255,255,255,0.9) inset}
+.glass-sm{background:rgba(255,255,255,0.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.75);border-radius:var(--r-sm);box-shadow:0 2px 12px var(--glass-shadow)}
+.wrap{max-width:1440px;margin:0 auto;padding:0 24px}
+
+/* ── Header ── */
+header{padding:20px 0 16px;display:flex;align-items:center;gap:24px;margin-bottom:20px;
+  border-bottom:1px solid rgba(33,85,163,0.12)}
+.logo{font-family:var(--serif);font-size:22px;color:var(--accent2);letter-spacing:0.04em;line-height:1}
+.logo em{font-style:italic;color:var(--gold)}
+.logo small{display:block;font-family:var(--mono);font-size:var(--fs-xs);color:var(--ink3);
+  letter-spacing:0.25em;font-weight:300;margin-top:4px}
+.h-clock{font-size:26px;font-weight:300;color:var(--accent);letter-spacing:0.06em;font-family:var(--mono);margin-left:auto}
+.h-clock small{font-size:var(--fs-xs);color:var(--ink3);letter-spacing:0.2em;display:block;text-align:right;margin-top:2px}
+/* Header mode buttons */
+.hdr-mode-group{display:flex;align-items:center;gap:5px;margin-left:10px}
+.hdr-mode-lbl{font-size:var(--fs-xs);letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--ink3);margin-right:4px;white-space:nowrap}
+.hdr-mode-btn{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;
+  border-radius:6px;border:1px solid rgba(100,140,200,0.25);
+  background:rgba(255,255,255,0.55);font-family:var(--mono);font-size:var(--fs-xs);
+  cursor:pointer;color:var(--ink3);transition:all 0.15s;letter-spacing:0.08em;white-space:nowrap}
+.hdr-mode-btn:hover{border-color:var(--accent);color:var(--accent)}
+.hdr-mode-btn.mode-active{background:rgba(33,85,163,0.08);border-color:rgba(33,85,163,0.3);color:var(--ink2)}
+.hdr-mode-btn.switching{opacity:0.4;pointer-events:none}
+.hled{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+/* DB view tabs */
+.db-tabs{display:flex;border-bottom:2px solid rgba(33,85,163,0.10);margin-bottom:14px}
+.db-tab{padding:9px 26px;font-family:var(--mono);font-size:var(--fs-xs);letter-spacing:0.14em;
+  text-transform:uppercase;cursor:pointer;color:var(--ink3);background:none;border:none;
+  border-bottom:3px solid transparent;margin-bottom:-2px;transition:all 0.15s}
+.db-tab:hover{color:var(--accent)}
+.db-tab.on{color:var(--accent2);border-bottom-color:var(--accent);font-weight:500}
+/* Font size slider */
+.font-sizer{display:flex;align-items:center;gap:7px;margin-left:18px}
+.font-sizer .fs-a-sm{font-size:11px;color:var(--ink3);font-family:var(--serif);line-height:1;user-select:none}
+.font-sizer .fs-a-lg{font-size:17px;color:var(--ink3);font-family:var(--serif);line-height:1;user-select:none}
+#font-slider{-webkit-appearance:none;appearance:none;width:72px;height:4px;
+  border-radius:2px;background:rgba(33,85,163,0.2);outline:none;cursor:pointer}
+#font-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;
+  width:14px;height:14px;border-radius:50%;background:var(--accent);cursor:pointer}
+#font-slider::-moz-range-thumb{width:14px;height:14px;border-radius:50%;
+  background:var(--accent);cursor:pointer;border:none}
+.hstats{display:flex;gap:28px}
+.stat{text-align:right}
+.stat-v{font-size:20px;font-weight:500;color:var(--accent2);line-height:1;font-family:var(--serif)}
+.stat-l{font-size:var(--fs-xs);color:var(--ink3);letter-spacing:0.2em;text-transform:uppercase;margin-top:3px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--safe);
+  margin-right:5px;box-shadow:0 0 5px var(--safe);animation:pulse 2s infinite}
+.dot.err{background:var(--warn);box-shadow:0 0 5px var(--warn)}
+.status-row{display:flex;align-items:center;gap:6px;font-size:var(--fs-xs);color:var(--ink3)}
+
+/* ══ FLdigi mode LED row ══════════════════════════════════════════════════ */
+.ctl-row{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.ctl-label{font-size:var(--fs-xs);letter-spacing:0.22em;text-transform:uppercase;
+  color:var(--ink3);white-space:nowrap;min-width:90px}
+
+/* LED indicators — profile status lights */
+.led-group{display:flex;gap:14px;align-items:center;
+  padding:8px 16px;
+  background:rgba(10,18,35,0.82);
+  border:1px solid rgba(255,255,255,0.10);
+  border-radius:10px;
+  box-shadow:0 2px 12px rgba(0,0,0,0.22) inset, 0 1px 0 rgba(255,255,255,0.06)}
+.led-item{display:flex;align-items:center;gap:7px;cursor:default;
+  padding:3px 6px;border-radius:5px}
+.led-item.switching{opacity:0.5;pointer-events:none}
+.led{width:10px;height:10px;border-radius:50%;flex-shrink:0;
+  background:#1a1a1a;
+  box-shadow:0 0 0 1px rgba(0,0,0,0.5), 0 1px 2px rgba(0,0,0,0.4) inset;
+  transition:all 0.25s}
+/* off state — dark recess */
+.led-off{background:rgba(30,35,45,0.9);
+  box-shadow:0 0 0 1px rgba(0,0,0,0.6), 0 1px 3px rgba(0,0,0,0.5) inset}
+/* on states per profile */
+.led-on-navtex{background:#22d46a;
+  box-shadow:0 0 0 1px rgba(0,0,0,0.3), 0 0 8px 2px rgba(34,212,106,0.7), 0 0 16px rgba(34,212,106,0.35)}
+.led-on-rtty450{background:#3ea0f5;
+  box-shadow:0 0 0 1px rgba(0,0,0,0.3), 0 0 8px 2px rgba(62,160,245,0.7), 0 0 16px rgba(62,160,245,0.35)}
+.led-on-rtty85{background:#f5a623;
+  box-shadow:0 0 0 1px rgba(0,0,0,0.3), 0 0 8px 2px rgba(245,166,35,0.7), 0 0 16px rgba(245,166,35,0.35)}
+.led-label{font-family:var(--mono);font-size:10px;letter-spacing:0.15em;
+  color:rgba(180,200,230,0.55);transition:color 0.2s;user-select:none;white-space:nowrap}
+.led-item.led-active .led-label{color:rgba(220,235,255,0.95);font-weight:500}
+
+/* ══ Mode selector pills (teal accent — visually distinct) ══════════════ */
+.mode-row{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.mode-group{display:flex;gap:4px;padding:4px;
+  background:rgba(26,122,114,0.08);
+  border-radius:10px;
+  border:1px solid rgba(26,122,114,0.25);
+  box-shadow:0 2px 8px rgba(26,122,114,0.08)}
+.mode-pill{border:1px solid transparent;border-radius:7px;cursor:pointer;transition:all 0.2s;
+  background:transparent;color:var(--teal);font-family:var(--mono);
+  font-size:var(--fs-sm);letter-spacing:0.08em;padding:7px 20px;
+  white-space:nowrap}
+.mode-pill:hover{color:var(--teal);background:rgba(26,122,114,0.10);border-color:rgba(26,122,114,0.25)}
+.mode-pill.on{background:var(--teal);color:white;font-weight:700;border-color:var(--teal);
+  box-shadow:0 2px 12px rgba(26,122,114,0.30)}
+.mode-pill.switching{opacity:0.5;cursor:wait;pointer-events:none}
+
+/* ── Standard pill (freq toggles, etc) ── */
+.pill-group{display:flex;gap:4px;padding:4px;
+  background:rgba(255,255,255,0.5);border-radius:10px;
+  border:1px solid rgba(255,255,255,0.8);
+  box-shadow:0 2px 8px rgba(100,130,180,0.10)}
+.pill{border:none;border-radius:7px;cursor:pointer;transition:all 0.2s;
+  background:transparent;color:var(--ink3);font-family:var(--mono);
+  letter-spacing:0.08em;text-align:left;line-height:1.25}
+.pill:hover{color:var(--accent);background:rgba(33,85,163,0.05)}
+.pill.on{background:white;color:var(--accent2);font-weight:700;
+  box-shadow:0 2px 12px rgba(33,85,163,0.14)}
+.pill-sm{padding:4px 12px;font-size:var(--fs-xs)}
+.pill-md{padding:7px 20px;font-size:var(--fs-sm)}
+
+/* ── Live strip ── */
+.live-panel{margin-bottom:18px;padding:0;overflow:hidden}
+.live-hdr{display:flex;align-items:center;gap:10px;padding:8px 16px;
+  border-bottom:1px solid rgba(33,85,163,0.08);font-size:var(--fs-xs);letter-spacing:0.2em;color:var(--ink3);text-transform:uppercase}
+.live-dot{width:6px;height:6px;border-radius:50%;background:var(--safe);display:inline-block;
+  box-shadow:0 0 4px var(--safe);animation:pulse 1.5s infinite}
+.live-dot.disconnected{background:var(--ink3);box-shadow:none;animation:none}
+.live-state{padding:2px 8px;border:1px solid;border-radius:3px;font-size:var(--fs-xs);letter-spacing:0.12em;font-weight:500}
+.ls-idle{color:var(--ink3);border-color:rgba(100,130,180,0.3)}
+.ls-receiving{color:var(--warn);border-color:var(--warn);animation:pulse 1.2s infinite}
+.ls-complete{color:var(--safe);border-color:var(--safe)}
+.live-body{padding:6px 16px;height:28px;overflow:hidden;font-size:var(--fs-sm);
+  line-height:1.6;white-space:nowrap;text-overflow:ellipsis;color:var(--ink)}
+.lv-zczc{color:var(--accent);font-weight:500}
+.lv-nnnn{color:var(--safe);font-weight:500}
+
+/* ── NAVTEX / DWD timeline strip ── */
+.tl-panel{margin-bottom:14px;padding:14px 18px 16px}
+.tl-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.tl-title{font-family:var(--serif);font-size:var(--fs-lg);color:var(--accent2)}
+.tl-utc{font-size:var(--fs-xs);color:var(--ink3);letter-spacing:0.15em}
+.timeline-wrap{overflow-x:auto;padding-bottom:4px}
+.timeline{display:flex;gap:3px;min-width:max-content;height:58px;align-items:stretch}
+.tl-slot{display:flex;flex-direction:column;justify-content:center;padding:4px 7px;
+  border-radius:6px;border:1px solid transparent;min-width:52px;text-align:center;transition:all 0.2s}
+.tl-slot .tl-b1{font-family:var(--serif);font-size:15px;font-weight:700;line-height:1;color:var(--ink2)}
+.tl-slot .tl-time{color:var(--ink3);font-size:9px;margin-top:2px}
+.tl-slot .tl-name{color:var(--ink3);font-size:9px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:60px}
+.tl-past{background:rgba(100,130,180,0.06);border-color:rgba(100,130,180,0.12);opacity:0.55}
+.tl-future{background:rgba(100,130,180,0.06);border-color:rgba(100,130,180,0.12)}
+.tl-now{background:rgba(33,85,163,0.12);border-color:var(--accent);box-shadow:0 0 0 2px rgba(33,85,163,0.12)}
+.tl-now .tl-b1{color:var(--accent)}
+.tl-prev{background:rgba(33,85,163,0.06);border-color:rgba(33,85,163,0.25);opacity:0.8}
+.tl-next{background:rgba(160,120,32,0.08);border-color:rgba(160,120,32,0.35)}
+.tl-next .tl-b1{color:var(--gold)}
+.tl-status{margin-top:10px;font-size:var(--fs-xs);color:var(--ink3);display:flex;gap:16px;flex-wrap:wrap}
+
+/* ── DWD compact cards ── */
+.dwd-tx-row{display:flex;align-items:center;gap:10px;padding:5px 0;
+  border-bottom:1px solid rgba(100,140,200,0.07)}
+.dwd-tx-row:last-child{border-bottom:none}
+.dwd-tx-badge{font-size:9px;letter-spacing:0.15em;font-weight:500;padding:1px 7px;border-radius:3px;
+  white-space:nowrap;min-width:44px;text-align:center}
+.dwd-badge-prev{background:rgba(100,130,180,0.08);color:var(--ink3);border:1px solid rgba(100,130,180,0.15)}
+.dwd-badge-now {background:rgba(33,85,163,0.10);color:var(--accent);border:1px solid rgba(33,85,163,0.25)}
+.dwd-badge-next{background:rgba(160,120,32,0.10);color:var(--gold);border:1px solid rgba(160,120,32,0.3)}
+.dwd-tx-time{font-size:var(--fs-xs);color:var(--ink3);white-space:nowrap;min-width:38px}
+.dwd-tx-wmo{font-family:var(--mono);font-size:var(--fs-xs);color:var(--accent2);min-width:68px;font-weight:500}
+.dwd-tx-desc{font-size:var(--fs-xs);color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dwd-empty{font-size:var(--fs-xs);color:var(--ink3);font-style:italic;padding:8px 0}
+
+/* ── Expandable schedule ── */
+.exp-toggle{display:flex;align-items:center;gap:8px;padding:8px 14px;
+  margin-bottom:14px;cursor:pointer;font-size:var(--fs-xs);letter-spacing:0.18em;
+  text-transform:uppercase;color:var(--ink3);border-radius:var(--r-sm);
+  transition:all 0.18s;background:rgba(255,255,255,0.4);
+  border:1px solid rgba(100,140,200,0.18);width:fit-content}
+.exp-toggle:hover{color:var(--accent);border-color:var(--accent)}
+.exp-toggle .arrow{transition:transform 0.2s;display:inline-block}
+.exp-toggle.open .arrow{transform:rotate(90deg)}
+.exp-table-wrap{margin-bottom:18px;padding:0;overflow:hidden}
+.exp-table{width:100%;border-collapse:collapse;font-size:var(--fs-xs)}
+.exp-table thead th{font-family:var(--serif);font-size:var(--fs-xs);letter-spacing:0.18em;
+  color:var(--accent2);padding:10px 14px;text-align:left;
+  border-bottom:1px solid rgba(33,85,163,0.14);font-weight:700;text-transform:uppercase;
+  background:rgba(33,85,163,0.04)}
+.exp-table tbody tr{border-bottom:1px solid rgba(100,140,200,0.08);transition:background 0.15s}
+.exp-table tbody tr:hover{background:rgba(33,85,163,0.04)}
+.exp-table tbody td{padding:7px 14px;color:var(--ink2);vertical-align:middle}
+.col-b1{font-family:var(--serif);font-size:14px;font-weight:700;color:var(--accent2);text-align:center;width:34px}
+.row-now{background:rgba(33,85,163,0.07)}
+.row-now .col-b1{color:var(--accent)}
+.badge-onair{display:inline-block;padding:1px 7px;background:var(--accent);color:white;
+  border-radius:3px;font-size:9px;letter-spacing:0.15em;font-weight:500;margin-left:6px}
+.badge-next-sm{display:inline-block;padding:1px 7px;background:var(--gold-light);color:white;
+  border-radius:3px;font-size:9px;letter-spacing:0.15em;font-weight:500;margin-left:6px}
+.range-pill{display:inline-block;padding:1px 6px;background:rgba(100,140,200,0.12);
+  border-radius:10px;font-size:10px;color:var(--ink3)}
+
+/* ── DB management panel ── */
+.db-mgmt{margin-bottom:18px;padding:12px 18px}
+.db-mgmt-hdr{font-size:var(--fs-xs);letter-spacing:0.22em;color:var(--accent2);text-transform:uppercase;
+  margin-bottom:12px;border-bottom:1px solid rgba(33,85,163,0.10);padding-bottom:7px;
+  display:flex;justify-content:space-between;align-items:center;font-family:var(--serif)}
+.db-mgmt-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.db-sep{width:1px;height:22px;background:rgba(100,140,200,0.2)}
+.db-mgmt select{background:rgba(255,255,255,0.75);border:1px solid rgba(100,140,200,0.25);
+  color:var(--ink);padding:6px 10px;font-family:var(--mono);font-size:var(--fs-sm);
+  outline:none;border-radius:6px}
+.btn-mgmt{background:transparent;border:1px solid rgba(100,140,200,0.3);color:var(--ink3);
+  padding:6px 16px;font-family:var(--mono);font-size:var(--fs-xs);letter-spacing:0.12em;
+  cursor:pointer;text-transform:uppercase;transition:all 0.18s;border-radius:6px}
+.btn-mgmt:hover{border-color:var(--accent);color:var(--accent)}
+.btn-mgmt-warn{border-color:rgba(200,72,32,0.3);color:var(--warn)}
+.btn-mgmt-warn:hover{background:rgba(200,72,32,0.06);border-color:var(--warn)}
+
+/* ══ RTTY Filter panel ════════════════════════════════════════════════════ */
+.rtty-filters{margin-bottom:14px;padding:14px 18px}
+.rtty-filters-hdr{font-size:var(--fs-xs);letter-spacing:0.22em;color:var(--accent2);text-transform:uppercase;
+  margin-bottom:12px;border-bottom:1px solid rgba(33,85,163,0.10);padding-bottom:7px;
+  font-family:var(--serif)}
+
+/* Two-column filter grid */
+.rf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:10px}
+.rf-box{display:flex;flex-direction:column;gap:5px}
+.rf-box label{font-size:var(--fs-xs);letter-spacing:0.2em;text-transform:uppercase;color:var(--ink3)}
+.rf-inner{padding:7px 8px;background:rgba(255,255,255,0.75);border:1px solid rgba(100,140,200,0.25);
+  border-radius:6px;display:flex;flex-wrap:wrap;gap:4px;min-height:34px;align-content:flex-start}
+.rf-bottom{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;margin-top:4px}
+.rf-bottom .rf-box{flex:1;min-width:120px}
+
+/* Tag chip */
+.chip{display:inline-flex;align-items:center;gap:5px;
+  padding:3px 10px;border-radius:5px;
+  font-family:var(--mono);font-size:var(--fs-xs);letter-spacing:0.06em;
+  cursor:pointer;user-select:none;transition:all 0.15s;
+  border:1px solid rgba(100,140,200,0.22);background:rgba(255,255,255,0.6);color:var(--ink3)}
+.chip:hover{border-color:var(--accent);color:var(--accent);background:rgba(33,85,163,0.06)}
+.chip.on{background:rgba(33,85,163,0.12);border-color:var(--accent);color:var(--accent2);font-weight:500}
+.chip-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+/* TT chips — blue */
+.chip[data-tt] .chip-dot{background:#2155a3}
+.chip[data-tt].on{background:rgba(33,85,163,0.12);border-color:#2155a3;color:#1a4080}
+/* AA chips — amber */
+.chip[data-aa] .chip-dot{background:#a07820}
+.chip[data-aa].on{background:rgba(160,120,32,0.10);border-color:#a07820;color:#a07820}
+/* content-type chips — teal */
+.chip[data-content] .chip-dot{background:#0e7a82}
+.chip[data-content].on{background:rgba(14,122,130,0.10);border-color:#0e7a82;color:#0e7a82}
+/* quality chips */
+.chip[data-qual="good"].on    {background:rgba(26,122,74,0.10);border-color:#1a7a4a;color:#1a7a4a}
+.chip[data-qual="truncated"].on{background:rgba(200,120,0,0.10);border-color:#c87800;color:#a06000}
+.chip[data-qual="fragment"].on {background:rgba(200,72,32,0.10);border-color:#c84820;color:#c84820}
+
+/* WMO code cell in table */
+.wmo-cell{white-space:nowrap}
+.wmo-code{font-family:var(--mono);font-size:var(--fs-xs);font-weight:600;letter-spacing:0.08em;color:var(--ink2)}
+.wmo-desc{display:block;font-size:9px;color:var(--ink3);letter-spacing:0.06em;margin-top:1px}
+
+/* Search + clear row */
+.filt-bottom-row{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.filt-search{background:rgba(255,255,255,0.75);border:1px solid rgba(100,140,200,0.25);
+  color:var(--ink);padding:7px 10px;font-family:var(--mono);font-size:var(--fs-sm);
+  outline:none;border-radius:6px;min-width:200px}
+.filt-search:focus{border-color:var(--accent)}
+.btn-ghost{background:transparent;border:1px solid rgba(100,140,200,0.3);color:var(--ink3);
+  padding:7px 18px;font-family:var(--mono);font-size:var(--fs-xs);letter-spacing:0.12em;
+  cursor:pointer;text-transform:uppercase;transition:all 0.18s;border-radius:6px}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+/* Active filter summary bar */
+.filt-summary{font-size:var(--fs-xs);color:var(--ink3);letter-spacing:0.1em;margin-bottom:10px;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.filt-count{color:var(--accent2);font-weight:500}
+.filt-tag{display:inline-flex;align-items:center;gap:4px;padding:1px 7px;
+  background:rgba(33,85,163,0.08);border:1px solid rgba(33,85,163,0.18);
+  border-radius:10px;font-size:10px;color:var(--accent2);cursor:pointer}
+.filt-tag:hover{background:rgba(200,72,32,0.08);border-color:rgba(200,72,32,0.25);color:var(--warn)}
+
+/* Group-by controls in db-tabs bar */
+.grp-by-ctrl{margin-left:auto;display:flex;align-items:center;gap:5px;font-size:var(--fs-xs);color:var(--ink3)}
+.grp-by-btn{background:transparent;border:1px solid rgba(100,140,200,0.25);color:var(--ink3);
+  font-size:var(--fs-xs);padding:2px 8px;border-radius:10px;cursor:pointer;font-family:var(--sans)}
+.grp-by-btn:hover{border-color:var(--accent);color:var(--accent)}
+.grp-by-active{background:rgba(33,85,163,0.12);border-color:var(--accent)!important;color:var(--accent)!important;font-weight:600}
+/* Date group header rows */
+tr.grp-hdr td{padding:4px 10px;font-family:var(--serif);font-size:var(--fs-xs);letter-spacing:0.12em;
+  color:var(--accent2);background:rgba(33,85,163,0.06);border-top:1px solid rgba(33,85,163,0.15);
+  border-bottom:1px solid rgba(33,85,163,0.1);cursor:pointer;user-select:none}
+tr.grp-hdr:hover td{background:rgba(33,85,163,0.1)}
+.grp-arrow{display:inline-block;width:14px;font-size:9px;opacity:0.7}
+.grp-cnt{float:right;opacity:0.6;font-size:var(--fs-xs);font-family:var(--sans)}
+
+/* ── NAVTEX filters ── */
+.filters{display:flex;gap:16px;margin-bottom:14px;flex-wrap:wrap;align-items:flex-start}
+.fg{display:flex;flex-direction:column;gap:4px}
+.fg label{font-size:var(--fs-xs);letter-spacing:0.2em;text-transform:uppercase;color:var(--ink3)}
+.fg select,.fg input{background:rgba(255,255,255,0.75);border:1px solid rgba(100,140,200,0.25);
+  color:var(--ink);padding:7px 10px;font-family:var(--mono);font-size:var(--fs-sm);
+  outline:none;min-width:130px;border-radius:6px}
+.fg select:focus,.fg input:focus{border-color:var(--accent)}
+.mc{font-size:var(--fs-sm);color:var(--ink3);letter-spacing:0.12em;margin-bottom:10px}
+.mc span{color:var(--accent2);font-weight:500}
+
+/* NAVTEX picker */
+.picker-wrap{display:flex;flex-direction:column;gap:4px}
+.picker-wrap label{font-size:var(--fs-xs);letter-spacing:0.2em;text-transform:uppercase;color:var(--ink3)}
+.picker{display:grid;gap:4px;padding:6px;
+  background:rgba(255,255,255,0.75);border:1px solid rgba(100,140,200,0.25);
+  border-radius:6px;cursor:default}
+.picker:focus-within{border-color:var(--accent)}
+#pk-b1{grid-template-columns:repeat(4,1fr);width:480px}
+#pk-b2{grid-template-columns:repeat(4,1fr);width:480px}
+.pk{display:flex;align-items:center;justify-content:flex-start;padding:3px 8px;border-radius:4px;
+  font-family:var(--mono);font-size:var(--fs-xs);cursor:pointer;user-select:none;
+  border:1px solid rgba(100,140,200,0.22);background:rgba(255,255,255,0.6);
+  color:var(--ink3);transition:all 0.15s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pk:hover{border-color:var(--accent);color:var(--accent);background:rgba(33,85,163,0.06)}
+.pk.on{background:rgba(33,85,163,0.12);border-color:var(--accent);color:var(--accent2);font-weight:500}
+
+/* ── Tuning modal ── */
+#tune-modal{position:fixed;inset:0;background:rgba(20,35,60,0.55);backdrop-filter:blur(4px);
+  z-index:1000;display:flex;align-items:center;justify-content:center}
+#tune-modal.hidden{display:none!important}
+.tune-box{background:var(--glass);backdrop-filter:blur(24px);border:1px solid var(--glass-border);
+  border-radius:var(--r);box-shadow:0 8px 40px rgba(20,40,100,0.18);
+  padding:28px 32px;max-width:420px;width:90%;text-align:center}
+.tune-icon{font-size:32px;margin-bottom:12px}
+.tune-title{font-family:var(--serif);font-size:17px;color:var(--accent2);font-weight:700;margin-bottom:8px}
+.tune-freq{font-family:var(--mono);font-size:26px;font-weight:500;
+  color:var(--accent);letter-spacing:0.06em;margin:10px 0}
+.tune-sub{font-size:var(--fs-xs);color:var(--ink3);letter-spacing:0.14em;
+  text-transform:uppercase;margin-bottom:20px;line-height:1.7}
+.tune-btns{display:flex;gap:10px;justify-content:center}
+.tune-confirm{background:var(--accent);color:white;border:none;padding:9px 28px;
+  border-radius:6px;font-family:var(--mono);font-size:var(--fs-sm);
+  letter-spacing:0.12em;cursor:pointer;transition:background 0.15s}
+.tune-confirm:hover{background:var(--accent2)}
+.tune-cancel{background:transparent;color:var(--ink3);border:1px solid rgba(100,140,200,0.3);
+  padding:9px 20px;border-radius:6px;font-family:var(--mono);font-size:var(--fs-sm);
+  letter-spacing:0.12em;cursor:pointer;transition:all 0.15s}
+.tune-cancel:hover{border-color:var(--accent);color:var(--accent)}
+.freq-toggle{display:flex;gap:3px;background:rgba(255,255,255,0.5);
+  border:1px solid rgba(100,140,200,0.2);border-radius:6px;padding:2px}
+.freq-btn{padding:3px 10px;border-radius:4px;font-family:var(--mono);font-size:var(--fs-xs);
+  letter-spacing:0.1em;cursor:pointer;border:none;background:transparent;
+  color:var(--ink3);transition:all 0.15s}
+.freq-btn:hover{color:var(--accent)}
+.freq-active{background:var(--accent)!important;color:white!important;font-weight:500}
+.freq-btn.unavail{opacity:0.28;pointer-events:none;cursor:default}
+
+/* ── Quality indicator ── */
+.qdot{display:inline-block;width:8px;height:8px;border-radius:50%;flex-shrink:0;
+  margin:0 auto;vertical-align:middle}
+.qdot-good     {background:#1a7a4a;box-shadow:0 0 4px rgba(26,122,74,0.5)}
+.qdot-truncated{background:#c87820;box-shadow:0 0 4px rgba(200,120,32,0.5)}
+.qdot-fragment {background:#c84820;box-shadow:0 0 4px rgba(200,72,32,0.5)}
+.qdot-unknown  {background:#aab;box-shadow:none}
+.q-legend{display:flex;gap:14px;align-items:center;font-size:var(--fs-xs);
+  color:var(--ink3);margin-bottom:10px;flex-wrap:wrap}
+.q-legend-item{display:flex;align-items:center;gap:5px}
+
+/* ── Message table ── */
+.msg-table-wrap{border-radius:var(--r);overflow:hidden;border:1px solid rgba(255,255,255,0.85);
+  box-shadow:0 4px 24px var(--glass-shadow)}
+table{width:100%;border-collapse:collapse;background:rgba(255,255,255,0.55);backdrop-filter:blur(12px)}
+thead th{font-family:var(--serif);font-size:var(--fs-xs);letter-spacing:0.18em;
+  color:var(--accent2);padding:10px 14px;text-align:left;
+  border-bottom:1px solid rgba(33,85,163,0.12);font-weight:700;text-transform:uppercase;
+  background:rgba(33,85,163,0.05)}
+tbody tr{border-bottom:1px solid rgba(100,140,200,0.08);transition:background 0.15s;cursor:pointer}
+tbody tr:hover{background:rgba(33,85,163,0.04)}
+tbody tr.exp{background:rgba(33,85,163,0.06)}
+tbody td{padding:8px 14px;vertical-align:middle}
+.ts{font-size:var(--fs-xs);color:var(--ink3);white-space:nowrap;width:138px}
+.badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:10px;letter-spacing:0.12em;font-weight:500;border:1px solid transparent}
+.badge-FORECAST{background:rgba(33,85,163,0.10);color:var(--accent2);border-color:rgba(33,85,163,0.2)}
+.badge-WARNING {background:rgba(200,72,32,0.10);color:var(--warn);border-color:rgba(200,72,32,0.25)}
+.badge-BBXX   {background:rgba(26,120,74,0.10);color:var(--safe);border-color:rgba(26,120,74,0.2)}
+.badge-SYNOP  {background:rgba(26,120,74,0.10);color:var(--safe);border-color:rgba(26,120,74,0.2)}
+.badge-ICE    {background:rgba(100,140,220,0.12);color:#1a4080;border-color:rgba(100,140,220,0.25)}
+.badge-NAVTEX {background:rgba(160,120,32,0.10);color:var(--gold);border-color:rgba(160,120,32,0.25)}
+.badge-b2{display:inline-block;padding:1px 5px;border-radius:3px;font-size:9px;font-weight:600;letter-spacing:0.08em;margin-left:3px;background:rgba(160,120,32,0.07);color:var(--ink3);border:1px solid rgba(160,120,32,0.15)}
+.badge-RTTY   {background:rgba(100,130,180,0.08);color:var(--ink3);border-color:rgba(100,130,180,0.18)}
+/* WMO designator decode badge */
+.badge-wmo{display:inline-block;padding:1px 6px;border-radius:3px;font-size:9px;
+  letter-spacing:0.1em;font-weight:500;background:rgba(160,120,32,0.08);
+  color:var(--gold);border:1px solid rgba(160,120,32,0.2);margin-left:4px}
+.stn{font-weight:500;color:var(--ink);font-size:var(--fs-sm)}
+.preview{color:var(--ink2);font-size:var(--fs-sm);max-width:480px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mrow-exp{display:none}
+tr.exp + .mrow-exp{display:table-row}
+.mrow-exp td{padding:0 14px 14px}
+.mexp{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}
+.mexp-decoded{grid-template-columns:2fr 1fr}
+.mexp-decoded .dp{order:-1}
+.mf{background:rgba(255,255,255,0.7);border:1px solid rgba(100,140,200,0.18);
+  border-radius:8px;padding:14px 16px;font-size:var(--fs-sm);line-height:1.65;
+  color:var(--ink);white-space:pre-wrap;word-break:break-word;max-height:340px;overflow-y:auto}
+.mf::-webkit-scrollbar{width:5px}
+.mf::-webkit-scrollbar-thumb{background:rgba(100,140,200,0.25);border-radius:3px}
+
+/* ── Decoded panel ── */
+.dp{display:flex;flex-direction:column;gap:8px}
+.dp-hdr{font-size:var(--fs-xs);letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--ink3);padding-bottom:4px;border-bottom:1px solid rgba(100,140,200,0.15);
+  margin-bottom:2px}
+.dp-loading{color:var(--ink3);font-size:var(--fs-xs);font-style:italic;padding:8px 0}
+.dp-err{color:var(--warn);font-size:var(--fs-xs);padding:8px 0}
+
+/* station card within decoded panel */
+.sc{background:rgba(33,85,163,0.04);border:1px solid rgba(33,85,163,0.11);
+  border-radius:8px;padding:10px 13px;margin-bottom:4px}
+.sc-id{font-size:var(--fs-xs);letter-spacing:0.05em;color:var(--ink3);
+  margin-bottom:7px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.sc-id strong{color:var(--accent2);font-size:var(--fs-sm);letter-spacing:0.02em;text-transform:none}
+.sc-wmo{font-size:var(--fs-xs);letter-spacing:0.15em;opacity:0.55;text-transform:uppercase}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}
+.si{display:flex;flex-direction:column;padding:3px 0;
+  border-bottom:1px solid rgba(100,140,200,0.07)}
+.si:last-child{border-bottom:none}
+.sk{font-size:10px;color:var(--ink3);letter-spacing:0.12em;text-transform:uppercase}
+.sv{font-size:var(--fs-sm);color:var(--ink);font-weight:500;margin-top:1px}
+.sv.sv-hi{color:var(--warn)}
+.sv.sv-lo{color:var(--accent)}
+
+/* METAR card */
+.mc{background:rgba(26,122,114,0.04);border:1px solid rgba(26,122,114,0.15);
+  border-radius:8px;padding:10px 13px}
+.mc-id{font-size:var(--fs-xs);letter-spacing:0.18em;color:var(--ink3);
+  text-transform:uppercase;margin-bottom:7px}
+.mc-id strong{color:var(--teal);font-size:var(--fs-sm)}
+
+/* plain text decode — language badge only */
+.lang-badge{display:inline-block;padding:2px 8px;border-radius:4px;font-size:10px;
+  letter-spacing:0.15em;text-transform:uppercase;
+  background:rgba(160,120,32,0.1);color:var(--gold);border:1px solid rgba(160,120,32,0.25)}
+
+.btn-del{display:inline-flex;align-items:center;gap:5px;background:transparent;
+  border:1px solid rgba(200,72,32,0.3);color:var(--warn);padding:5px 12px;
+  font-family:var(--mono);font-size:var(--fs-xs);letter-spacing:0.12em;cursor:pointer;
+  text-transform:uppercase;transition:all 0.18s;border-radius:5px;margin-top:10px}
+.btn-del:hover{background:rgba(200,72,32,0.08);border-color:var(--warn)}
+
+/* ── Toast ── */
+#toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:white;padding:10px 24px;border-radius:8px;
+  font-size:var(--fs-sm);letter-spacing:0.1em;opacity:0;transition:all 0.3s;
+  pointer-events:none;z-index:999;box-shadow:0 4px 20px rgba(0,0,0,0.18)}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ══ HEADER ══════════════════════════════════════════════════════════════ -->
+<header>
+  <div class="logo">Weather<em>Pi</em><small>MARITIME RADIO LOGGER</small></div>
+  <div class="hstats">
+    <div class="stat">
+      <div class="stat-v" id="tot">{{ total }}</div>
+      <div class="stat-l">Messages</div>
+    </div>
+    <div class="stat">
+      <div class="status-row"><span class="dot" id="dot"></span><span id="st">—</span></div>
+      <div class="stat-l" id="ap">—</div>
+    </div>
+  </div>
+  <div class="hdr-mode-group">
+    <span class="hdr-mode-lbl">Mode</span>
+    {% if 'navtex' in profiles %}
+    <button class="hdr-mode-btn" id="hdr-btn-navtex-518" onclick="switchMode('navtex-518')">
+      <span class="hled led-off" id="hled-navtex-518"></span>NAVTEX 518
+    </button>
+    <button class="hdr-mode-btn" id="hdr-btn-navtex-490" onclick="switchMode('navtex-490')">
+      <span class="hled led-off" id="hled-navtex-490"></span>NAVTEX 490
+    </button>
+    {% endif %}
+    {% if 'rtty450' in profiles %}
+    <button class="hdr-mode-btn" id="hdr-btn-rtty-prog1" onclick="switchMode('rtty-prog1')">
+      <span class="hled led-off" id="hled-rtty-prog1"></span>DWD Prog 1
+    </button>
+    <button class="hdr-mode-btn" id="hdr-btn-rtty-prog2" onclick="switchMode('rtty-prog2')">
+      <span class="hled led-off" id="hled-rtty-prog2"></span>DWD Prog 2
+    </button>
+    {% endif %}
+    {% if 'rtty85' in profiles %}
+    <button class="hdr-mode-btn" id="hdr-btn-rtty-lw" onclick="switchMode('rtty-lw')">
+      <span class="hled led-off" id="hled-rtty-lw"></span>Prog 2 LW
+    </button>
+    {% endif %}
+  </div>
+  <div class="font-sizer">
+    <span class="fs-a-sm">A</span>
+    <input type="range" id="font-slider" min="11" max="20" step="1" value="13"
+           oninput="applyFontSize(+this.value,true)">
+    <span class="fs-a-lg">A</span>
+  </div>
+  <div class="h-clock"><span id="clk">00:00:00</span><small>UTC</small></div>
+</header>
+
+<!-- ══ LIVE DECODE ══════════════════════════════════════════════════════════ -->
+<div class="glass live-panel">
+  <div class="live-hdr">
+    <span class="live-dot" id="sse-dot"></span>
+    <span>Live Decode</span>
+    <span class="live-state ls-idle" id="sw-st">Idle</span>
+  </div>
+  <div class="live-body" id="live-body">Waiting for signal…</div>
+</div>
+
+<!-- ══ DATABASE VIEW TABS ════════════════════════════════════════════════ -->
+<div class="db-tabs">
+  <button class="db-tab" id="dbtab-navtex"   onclick="switchDbView('navtex')">NAVTEX</button>
+  <button class="db-tab" id="dbtab-rtty-hf"  onclick="switchDbView('rtty-hf')">RTTY Weather HF</button>
+  <button class="db-tab" id="dbtab-rtty-lw"  onclick="switchDbView('rtty-lw')">RTTY Weather LW</button>
+  <div class="grp-by-ctrl">
+    <span>Group:</span>
+    <button class="grp-by-btn grp-by-active" id="grpbtn-day"   onclick="setGroupBy('day')">Day</button>
+    <button class="grp-by-btn" id="grpbtn-week"  onclick="setGroupBy('week')">Week</button>
+    <button class="grp-by-btn" id="grpbtn-month" onclick="setGroupBy('month')">Month</button>
+    <button class="grp-by-btn" id="grpbtn-none"  onclick="setGroupBy('none')">None</button>
+  </div>
+</div>
+
+<!-- ════════════════════ RTTY TAB ══════════════════════════════════════════ -->
+<div id="content-rtty" class="hidden">
+
+  <div class="glass tl-panel">
+    <div class="tl-hdr">
+      <div class="tl-title" id="rtty-tl-title">DWD RTTY — Programme 1</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="freq-toggle">
+          <button class="freq-btn freq-active" id="rtty-freq-prog1" onclick="setRttySchedProg('prog1')">Prog 1</button>
+          <button class="freq-btn" id="rtty-freq-prog2" onclick="setRttySchedProg('prog2')">Prog 2</button>
+        </div>
+        <div class="tl-utc">UTC <span id="rtty-clk">—</span></div>
+      </div>
+    </div>
+    <div id="dwd-active-rows"><div class="dwd-empty">Loading…</div></div>
+    <div style="font-size:var(--fs-xs);color:var(--ink3);padding:4px 0 0 2px" id="dwd-active-meta"></div>
+  </div>
+
+  <div class="exp-toggle glass-sm" id="tog-active-prog" onclick="toggleActiveProgSched()">
+    <span class="arrow">▶</span> <span id="tog-active-label">Programme 1 — Full Schedule</span>
+  </div>
+  <div class="glass exp-table-wrap hidden" id="sched-active-prog">
+    <table class="exp-table"><thead><tr>
+      <th>UTC</th><th>WMO</th><th>Content</th>
+    </tr></thead><tbody id="sched-tbody-active"></tbody></table>
+  </div>
+
+  <div class="glass db-mgmt">
+    <div class="db-mgmt-hdr">
+      <span>Database Management</span>
+      <span id="db-count-rtty" style="font-family:var(--mono);font-size:var(--fs-xs);color:var(--ink3);font-weight:400">— messages total</span>
+    </div>
+    <div class="db-mgmt-row">
+      <button class="btn-mgmt btn-mgmt-warn" onclick="deleteAll()">&#x2715; Delete All</button>
+      <div class="db-sep"></div>
+      <span style="font-size:var(--fs-xs);color:var(--ink3);letter-spacing:0.12em;text-transform:uppercase">Delete older than</span>
+      <select id="del-days-rtty">
+        <option value="1">1 day</option>
+        <option value="7" selected>7 days</option>
+        <option value="14">14 days</option>
+        <option value="30">30 days</option>
+      </select>
+      <button class="btn-mgmt btn-mgmt-warn" onclick="deleteOlder('rtty')">&#x2715; Delete</button>
+    </div>
+  </div>
+
+  <!-- ══ RTTY Filter panel ════════════════════════════════════════════════ -->
+  <div class="glass rtty-filters">
+    <div class="rtty-filters-hdr">Filter Messages</div>
+
+    <div class="rf-grid">
+      <div class="rf-box">
+        <label>Message type (TT)</label>
+        <div class="rf-inner" id="chips-tt"></div>
+      </div>
+      <div class="rf-box">
+        <label>Geographic area (AA)</label>
+        <div class="rf-inner" id="chips-aa"></div>
+      </div>
+    </div>
+
+    <div class="rf-bottom">
+      <div class="rf-box">
+        <label>Content</label>
+        <div class="rf-inner" id="chips-content"></div>
+      </div>
+      <div class="rf-box">
+        <label>Quality</label>
+        <div class="rf-inner" id="chips-quality"></div>
+      </div>
+      <input type="text" class="filt-search" id="f-search" placeholder="Search…" oninput="applyFilters()" style="flex:1.2;min-width:160px">
+      <button class="btn-ghost" onclick="clearFilters()" style="align-self:flex-end">Clear</button>
+    </div>
+  </div>
+
+  <div class="filt-summary">
+    Showing <span class="filt-count" id="mc-count-rtty">—</span> messages
+  </div>
+
+  <div class="msg-table-wrap">
+    <table>
+      <thead><tr>
+        <th style="width:24px"></th>
+        <th>Time (UTC)</th>
+        <th>Preview</th>
+      </tr></thead>
+      <tbody id="tbody-rtty">
+        {% for m in rows if m.profile != 'navtex' and m.msg_type != 'NAVTEX' %}
+        <tr onclick="toggleRow(this)" data-id="{{ m.id }}"
+            data-ts="{{ m.timestamp }}"
+            data-freq="{{ m.get('frequency','') or '' }}"
+            data-has-decoded="{{ 'true' if m.has_decoded else 'false' }}"
+            data-tt="{{ m.tt }}"
+            data-aa="{{ m.aa }}"
+            data-quality="{{ m.quality }}">
+          <td style="text-align:center"><span class="qdot qdot-{{ m.quality }}" title="{{ m.quality }}"></span></td>
+          <td class="ts">{{ m.timestamp }}</td>
+          <td class="preview">{{ m.preview[:220] }}</td>
+        </tr>
+        <tr class="mrow-exp"><td colspan="3">
+          <div class="mexp{% if m.has_decoded %} mexp-decoded{% endif %}">
+            <div>
+              <div class="mf" id="mf-{{ m.id }}"></div>
+              <button class="btn-del" data-id="{{ m.id }}" onclick="deleteMsg(+this.dataset.id,event)">&#x2715; Delete</button>
+            </div>
+            {% if m.has_decoded %}<div class="dp" id="dp-{{ m.id }}"></div>{% endif %}
+          </div>
+        </td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div><!-- /rtty -->
+
+<!-- ════════════════════ NAVTEX TAB ════════════════════════════════════════ -->
+<div id="content-navtex">
+
+  <div class="glass tl-panel">
+    <div class="tl-hdr">
+      <div class="tl-title" id="ntx-tl-title">NAVAREA I — 518 kHz (International)</div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="freq-toggle">
+          <button class="freq-btn freq-active" id="ntx-freq-518" onclick="setNavtexSchedFreq(518)">518 kHz</button>
+          <button class="freq-btn" id="ntx-freq-490" onclick="setNavtexSchedFreq(490)">490 kHz</button>
+        </div>
+        <div class="tl-utc">UTC <span id="ntx-clk">—</span></div>
+      </div>
+    </div>
+    <div class="timeline-wrap">
+      <div class="timeline" id="ntx-timeline"></div>
+    </div>
+    <div class="tl-status" id="ntx-status-row"></div>
+  </div>
+
+  <div class="exp-toggle glass-sm" id="ntx-sched-toggle" onclick="toggleNavtexSched()">
+    <span class="arrow">▶</span> NAVAREA I — Full Station Table
+  </div>
+  <div class="glass exp-table-wrap hidden" id="ntx-full-table">
+    <table class="exp-table">
+      <thead><tr>
+        <th style="width:34px">B1</th><th>Country / Station</th>
+        <th>Position</th><th>Range</th><th>Transmission Times (UTC)</th>
+      </tr></thead>
+      <tbody id="ntx-sched-tbody"></tbody>
+    </table>
+  </div>
+
+  <div class="glass db-mgmt">
+    <div class="db-mgmt-hdr">
+      <span>Database Management</span>
+      <span id="db-count-navtex" style="font-family:var(--mono);font-size:var(--fs-xs);color:var(--ink3);font-weight:400">— messages total</span>
+    </div>
+    <div class="db-mgmt-row">
+      <button class="btn-mgmt btn-mgmt-warn" onclick="deleteAll()">&#x2715; Delete All</button>
+      <div class="db-sep"></div>
+      <span style="font-size:var(--fs-xs);color:var(--ink3);letter-spacing:0.12em;text-transform:uppercase">Delete older than</span>
+      <select id="del-days-navtex">
+        <option value="1">1 day</option>
+        <option value="7" selected>7 days</option>
+        <option value="14">14 days</option>
+        <option value="30">30 days</option>
+      </select>
+      <button class="btn-mgmt btn-mgmt-warn" onclick="deleteOlder('navtex')">&#x2715; Delete</button>
+    </div>
+  </div>
+
+  <div class="filters">
+    <div class="picker-wrap">
+      <label>B1 Station</label>
+      <div class="picker" id="pk-b1"></div>
+    </div>
+    <div class="picker-wrap">
+      <label>Message Type (B2)</label>
+      <div class="picker" id="pk-b2">
+        <span class="pk" data-val="A" onclick="togglePk(this,'b2')">A Nav warnings</span>
+        <span class="pk" data-val="B" onclick="togglePk(this,'b2')">B Met warnings</span>
+        <span class="pk" data-val="C" onclick="togglePk(this,'b2')">C Ice</span>
+        <span class="pk" data-val="D" onclick="togglePk(this,'b2')">D SAR</span>
+        <span class="pk" data-val="E" onclick="togglePk(this,'b2')">E Met forecasts</span>
+        <span class="pk" data-val="F" onclick="togglePk(this,'b2')">F Pilot</span>
+        <span class="pk" data-val="G" onclick="togglePk(this,'b2')">G DECCA</span>
+        <span class="pk" data-val="H" onclick="togglePk(this,'b2')">H LORAN</span>
+        <span class="pk" data-val="J" onclick="togglePk(this,'b2')">J GPS</span>
+        <span class="pk" data-val="K" onclick="togglePk(this,'b2')">K Other nav sys</span>
+        <span class="pk" data-val="L" onclick="togglePk(this,'b2')">L Add. nav warn</span>
+        <span class="pk" data-val="V" onclick="togglePk(this,'b2')">V Other nav warn</span>
+        <span class="pk" data-val="W" onclick="togglePk(this,'b2')">W Special</span>
+        <span class="pk" data-val="X" onclick="togglePk(this,'b2')">X Special</span>
+        <span class="pk" data-val="Y" onclick="togglePk(this,'b2')">Y Special</span>
+        <span class="pk" data-val="Z" onclick="togglePk(this,'b2')">Z QRU</span>
+      </div>
+    </div>
+    <div class="fg"><label>Search</label>
+      <input type="text" id="f-ntx-search" placeholder="keyword…" oninput="applyFiltersNavtex()"></div>
+    <div class="rf-box">
+      <label>Quality</label>
+      <div class="rf-inner" id="chips-quality-ntx"></div>
+    </div>
+    <button class="btn-ghost" onclick="clearFiltersNavtex()">Clear</button>
+  </div>
+
+  <div class="filt-summary">
+    Showing <span class="filt-count" id="mc-count-navtex">—</span> messages
+  </div>
+
+  <div class="msg-table-wrap">
+    <table>
+      <thead><tr><th style="width:24px"></th><th>Time (UTC)</th><th>Preview</th></tr></thead>
+      <tbody id="tbody-navtex">
+        {% for m in rows if m.profile == 'navtex' or m.msg_type == 'NAVTEX' %}
+        {% set _stn = m.station or '' %}
+        {% set b1 = _stn[0] if _stn|length >= 1 else '?' %}
+        {% set b2 = _stn[1] if _stn|length >= 2 else '?' %}
+        <tr onclick="toggleRow(this)" data-id="{{ m.id }}" data-b1="{{ b1 }}" data-b2="{{ b2 }}" data-stn="{{ m.station or '—' }}" data-freq="{{ m.frequency or '' }}" data-quality="{{ m.quality }}" data-ts="{{ m.timestamp }}">
+          <td style="text-align:center"><span class="qdot qdot-{{ m.quality }}" title="{{ m.quality }}"></span></td>
+          <td class="ts">{{ m.timestamp }}</td>
+          <td class="preview">{{ (m.content_escaped or m.content)[:220]|e }}</td>
+        </tr>
+        <tr class="mrow-exp"><td colspan="3">
+          <div class="mexp"><div>
+            <div class="mf" id="mf-{{ m.id }}"></div>
+            <button class="btn-del" data-id="{{ m.id }}" onclick="deleteMsg(+this.dataset.id,event)">&#x2715; Delete</button>
+          </div></div>
+        </td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div><!-- /navtex -->
+
+</div><!-- /.wrap -->
+
+<div id="tune-modal" class="hidden">
+  <div class="tune-box">
+    <div class="tune-icon">📻</div>
+    <div class="tune-title" id="tune-title">Tune your receiver</div>
+    <div class="tune-freq" id="tune-freq"></div>
+    <div class="tune-sub" id="tune-sub"></div>
+    <div class="tune-btns">
+      <button class="tune-cancel" onclick="closeModal()">Cancel</button>
+      <button class="tune-confirm" onclick="confirmModal()">Ready — start receiving</button>
+    </div>
+  </div>
+</div>
+<div id="toast"></div>
+
+<script id="msg-data" type="application/json">{{ msg_json | safe }}</script>
+<script>
+var MSG = JSON.parse(document.getElementById('msg-data').textContent);
+
+// ── Font size preference ───────────────────────────────────────────────────
+var _BASE_FS = {fs:13, sm:12, xs:11, lg:15};
+function applyFontSize(px, save){
+  var r = document.documentElement;
+  var scale = px / _BASE_FS.fs;
+  r.style.setProperty('--fs',    px+'px');
+  r.style.setProperty('--fs-sm', Math.round(_BASE_FS.sm*scale)+'px');
+  r.style.setProperty('--fs-xs', Math.round(_BASE_FS.xs*scale)+'px');
+  r.style.setProperty('--fs-lg', Math.round(_BASE_FS.lg*scale)+'px');
+  var sl = document.getElementById('font-slider');
+  if(sl) sl.value = px;
+  if(save) localStorage.setItem('wpFontSize', px);
+}
+(function(){
+  var saved = parseInt(localStorage.getItem('wpFontSize'));
+  if(saved && saved >= 11 && saved <= 20) applyFontSize(saved, false);
+})();
+
+// ══ WMO TTAAii lookup tables (from WMO Manual on the GTS) ═════════════════
+var WMO_TT = {
+  'AB':'Weather summaries','AC':'Convective/Cyclone discussions',
+  'AH':'Thickness','AI':'Ice discussions','AR':'Radar discussions',
+  'AS':'Surface analyses','AU':'Upper air discussions',
+  'CA':'Climatic anomalies','FA':'Aviation area forecasts',
+  'FE':'Extended forecasts','FF':'Shipping forecasts',
+  'FI':'Iceberg forecasts','FK':'Tropical cyclone advisories',
+  'FL':'Local advisories','FO':'Model guidance forecasts',
+  'FP':'Public forecasts','FQ':'Other shipping forecasts',
+  'FR':'Aviation route forecasts','FS':'Surface forecasts',
+  'FU':'Upper air forecasts','FW':'Winter sports forecasts',
+  'FX':'Miscellaneous forecasts','FZ':'Shipping area forecasts',
+  'LA':'Aviation reports (METAR)','LC':'Aerodrome forecast TAF',
+  'LS':'Aviation SIGMET','LT':'Aerodrome forecast TAF long',
+  'NG':'Hydrological notices','NH':'Marine notices',
+  'NO':'Notices/Notes','NT':'Test messages',
+  'NW':'Warning cancellations',
+  'SA':'Aviation routine reports','SI':'Synoptic obs 03/09/15/21 UTC',
+  'SM':'Synoptic obs 00/06/12/18 UTC','SN':'Nonstandard synoptic',
+  'SO':'Oceanographic data','SS':'Drifting buoy / mobile reports',
+  'ST':'Sea ice reports','SW':'Wave reports','SX':'Misc. reports',
+  'UA':'Aircraft reports','UP':'Upper air wind data',
+  'US':'Upper air temp data','UX':'Misc. upper air',
+  'WA':'AIRMET advisories','WC':'Tropical cyclone SIGMET',
+  'WE':'Tsunami warnings','WG':'Hydrological flood',
+  'WH':'Maritime/coastal flood','WO':'Weather warnings',
+  'WS':'Aviation SIGMET','WT':'Tropical cyclone',
+  'WW':'Warnings + weather summary'
+};
+var WMO_AA = {
+  'AA':'Antarctica','AC':'Arctic','AE':'SE Asia','AF':'Africa',
+  'AG':'Argentina','AK':'Alaska','AL':'Algeria','AM':'Central Africa',
+  'AN':'Angola','AO':'West Africa','AP':'Southern Africa','AS':'Asia',
+  'AU':'Australia','AW':'Near East','AX':'Arabian Sea','AZ':'Azores',
+  'BA':'Bahamas','BQ':'Baltic Sea area','BR':'Barbados','BU':'Bulgaria',
+  'BW':'Bangladesh','BX':'Belgium/Luxembourg','BY':'Belarus','BZ':'Brazil',
+  'CA':'Caribbean/C.America','CH':'Chile','CI':'China','CM':'Cameroon',
+  'CN':'Canada','CO':'Colombia','CR':'Canary Islands','CS':'Costa Rica',
+  'CU':'Cuba','CY':'Cyprus','CZ':'Czech Republic',
+  'DJ':'Djibouti','DL':'Germany','DN':'Denmark',
+  'EA':'East Africa','EC':'E.China Sea','EE':'Eastern Europe',
+  'EG':'Egypt','EM':'Middle Europe','EN':'Northern Europe',
+  'EQ':'Ecuador','ES':'El Salvador','ET':'Ethiopia','EU':'Europe',
+  'EW':'Western Europe','FA':'Faeroes','FE':'Far East','FI':'Finland',
+  'FK':'Falkland Islands','FR':'France','GA':'Gulf of Alaska',
+  'GB':'Gambia','GH':'Ghana','GI':'Gibraltar','GL':'Greenland',
+  'GM':'Guam','GN':'Guinea','GR':'Greece','GU':'Guatemala',
+  'GX':'Gulf of Mexico','GY':'Guyana','HA':'Haiti','HK':'Hong Kong',
+  'HO':'Honduras','HU':'Hungary','IC':'Comoros','ID':'Indonesia',
+  'IE':'Ireland','IL':'Iceland','IN':'India','IO':'Indian Ocean',
+  'IQ':'Iraq','IR':'Iran','IY':'Italy','JP':'Japan',
+  'KN':'Kenya','KW':'Kuwait','LA':'Laos','LB':'Lebanon',
+  'LI':'Liberia','LS':'Lesotho','LT':'Lithuania','LV':'Latvia',
+  'LY':'Libya','MA':'Mauritius','MC':'Morocco','MD':'Madeira',
+  'ME':'E.Mediterranean','MG':'Madagascar','MI':'Mali','ML':'Malta',
+  'MM':'Mediterranean','MN':'St Maarten','MO':'Mongolia',
+  'MP':'C.Mediterranean','MQ':'W.Mediterranean','MR':'Martinique',
+  'MS':'Malaysia','MT':'Mauritania','MX':'Mexico',
+  'NA':'North America','NC':'New Caledonia','NG':'Papua New Guinea',
+  'NI':'Nigeria','NK':'Nicaragua','NL':'Netherlands','NM':'Namibia',
+  'NO':'Norway','NP':'Nepal','NT':'N.Atlantic area','NZ':'New Zealand',
+  'OC':'Oceania','OM':'Oman','OS':'Austria',
+  'PA':'Pacific area','PE':'Persian Gulf','PH':'Philippines',
+  'PK':'Pakistan','PL':'Poland','PM':'Panama','PN':'N.Pacific',
+  'PO':'Portugal','PS':'S.Pacific','PY':'Paraguay',
+  'QT':'Qatar','RA':'Russia (East)','RE':'Réunion',
+  'RH':'Croatia','RO':'Romania','RS':'Russia (West)','RW':'Rwanda',
+  'SA':'South America','SB':'Sri Lanka','SC':'Seychelles',
+  'SD':'Saudi Arabia','SE':'Southern Ocean','SG':'Senegal',
+  'SI':'Somalia','SJ':'Sea of Japan','SL':'Sierra Leone',
+  'SM':'Suriname','SN':'Sweden','SP':'Spain','SR':'Singapore',
+  'SS':'S.China Sea','ST':'S.Atlantic','SU':'Sudan','SW':'Switzerland',
+  'SY':'Syria','SZ':'Spitzbergen','TD':'Trinidad & Tobago',
+  'TG':'Togo','TH':'Thailand','TN':'Tanzania','TO':'Tonga',
+  'TR':'Turkmenistan','TS':'Tunisia','TU':'Turkey',
+  'UK':'United Kingdom','UR':'Ukraine','US':'United States',
+  'UY':'Uruguay','UZ':'Uzbekistan','VN':'Venezuela','VS':'Vietnam',
+  'VX':'Ships underway','WF':'Weather ships (fixed)',
+  'XE':'Eastern hemisphere','XN':'N.hemisphere',
+  'XS':'S.hemisphere','XT':'Tropical belt','XW':'W.hemisphere',
+  'XX':'Unspecified','YE':'Yemen','YG':'Serbia',
+  'ZA':'South Africa','ZB':'Zambia','ZM':'Samoa',
+  'ZR':'DR Congo','ZW':'Zimbabwe'
+};
+
+// ── Populate wmo-desc cells and build dynamic filter chips ─────────────────
+function _detectDecodeType(content){
+  if(!content) return 'plain';
+  if(content.indexOf('AAXX') !== -1) return 'aaxx';
+  if(content.indexOf('BBXX') !== -1) return 'bbxx';
+  return 'plain';
+}
+
+function initRttyRows(){
+  var ttKnown={}, ttHasOther=false;
+  var aaKnown={}, aaHasOther=false;
+  var qualSeen={}, contentSeen={};
+  document.querySelectorAll('#tbody-rtty tr[data-tt]').forEach(function(tr){
+    var tt  = tr.dataset.tt  || '';
+    var aa  = tr.dataset.aa  || '';
+    var qual= tr.dataset.quality || 'unknown';
+    var dt  = _detectDecodeType(MSG[tr.dataset.id]);
+    tr.dataset.decodeType = dt;
+    // Only track codes defined in WMO tables; flag anything else as 'other'
+    if(tt){ if(WMO_TT[tt]) ttKnown[tt]=WMO_TT[tt]; else ttHasOther=true; }
+    if(aa){ if(WMO_AA[aa]) aaKnown[aa]=WMO_AA[aa]; else aaHasOther=true; }
+    qualSeen[qual] = true;
+    contentSeen[dt] = true;
+    // Populate the description span (known codes only)
+    var el = document.getElementById('wmo-desc-'+tr.dataset.id);
+    if(el){
+      var parts=[];
+      if(WMO_TT[tt]) parts.push(WMO_TT[tt]);
+      if(WMO_AA[aa]) parts.push(WMO_AA[aa]);
+      el.textContent = parts.join(' · ');
+    }
+  });
+  _buildChips('chips-tt', ttKnown, 'data-tt', ttHasOther);
+  _buildChips('chips-aa', aaKnown, 'data-aa', aaHasOther);
+  _buildContentChips(contentSeen);
+  _buildQualChips(qualSeen);
+  applyFilters();
+}
+
+var _ABBR = [
+  [/\bsynoptic\b/gi,'synop.'],[/\bmeteorological\b/gi,'met.'],
+  [/\btemperature\b/gi,'temp.'],[/\btemperatures\b/gi,'temps.'],
+  [/\btropical\b/gi,'trop.'],[/\bcyclone\b/gi,'cycl.'],
+  [/\bvolcanic\b/gi,'volc.'],[/\bhydrological\b/gi,'hydrol.'],
+  [/\bradiological\b/gi,'radiol.'],[/\bsatellite\b/gi,'sat.'],
+  [/\baeronautical\b/gi,'aero.'],[/\baerodrome\b/gi,'ADRS'],
+  [/\baviation\b/gi,'AVTN'],[/\bupper air\b/gi,'UA'],
+  [/\badvisories\b/gi,'adv.'],[/\badvisory\b/gi,'adv.'],
+  [/\bwarnings\b/gi,'warn.'],[/\bwarning\b/gi,'warn.'],
+  [/\bforecasts\b/gi,'fcst.'],[/\bforecast\b/gi,'fcst.'],
+  [/\bobservations\b/gi,'obs.'],[/\bobservation\b/gi,'obs.'],
+  [/\breports\b/gi,'rpts'],[/\breport\b/gi,'rpt'],
+  [/\binterpretations\b/gi,'interp.'],[/\bparameters\b/gi,'params'],
+  [/\bsoundings\b/gi,'sndgs'],[/\bdiscussions\b/gi,'disc.'],
+  [/\banalyses\b/gi,'anal.'],[/\banalysis\b/gi,'anal.'],
+  [/\bdiscussion\b/gi,'disc.'],[/\bimages?\b/gi,'img.'],
+  [/\s*[\(\[][^)]*[\)\]]/g,''],          // strip parenthetical qualifiers
+  [/\s*\/\s*(VT|part)\s*[<>≥]\s*\S+/gi,''], // strip VT/part qualifiers
+  [/\s*-\s*part [AB]$/gi,''],
+  [/\s*\(VT.*?\)/gi,''],
+];
+function _shorten(label){
+  var s = label;
+  _ABBR.forEach(function(p){ s = s.replace(p[0], p[1]); });
+  s = s.replace(/\s{2,}/g,' ').replace(/[\s\/,·]+$/, '').trim();
+  if(s.length > 26) s = s.slice(0,24)+'…';
+  return s;
+}
+
+function _buildChips(containerId, codeMap, dataAttr, hasOther){
+  var el = document.getElementById(containerId);
+  if(!el) return;
+  var codes = Object.keys(codeMap).sort();
+  var html = codes.map(function(code){
+    var full  = codeMap[code];
+    var short = _shorten(full);
+    return '<span class="chip" '+dataAttr+'="'+code+'" onclick="toggleChip(this)" title="'+full+'">'
+          +'<span class="chip-dot"></span>'+code+' · '+short+'</span>';
+  }).join('');
+  if(hasOther)
+    html += '<span class="chip" '+dataAttr+'="__other__" onclick="toggleChip(this)" title="Codes not in WMO table">'
+           +'<span class="chip-dot"></span>Other</span>';
+  el.innerHTML = html;
+}
+
+function _buildContentChips(seen){
+  var el = document.getElementById('chips-content');
+  if(!el) return;
+  var html = '';
+  if(seen['plain']) html += '<span class="chip" data-content="plain" onclick="toggleChip(this)"><span class="chip-dot"></span>Plain text</span>';
+  if(seen['aaxx'])  html += '<span class="chip" data-content="aaxx"  onclick="toggleChip(this)"><span class="chip-dot"></span>AAXX Synoptic</span>';
+  if(seen['bbxx'])  html += '<span class="chip" data-content="bbxx"  onclick="toggleChip(this)"><span class="chip-dot"></span>BBXX Ship reports</span>';
+  el.innerHTML = html;
+}
+
+function _buildQualChips(seen){
+  var el = document.getElementById('chips-quality');
+  if(!el) return;
+  var html = '';
+  var QLABELS = {good:'Good — complete',truncated:'Truncated — NNNN missing',fragment:'Fragment — no header',unknown:'Unknown'};
+  ['good','truncated','fragment','unknown'].forEach(function(q){
+    if(seen[q]) html += '<span class="chip" data-qual="'+q+'" onclick="toggleChip(this)"><span class="chip-dot qdot-'+q+'" style="border-radius:50%"></span>'+QLABELS[q]+'</span>';
+  });
+  el.innerHTML = html;
+}
+
+// ══ NAVAREA I station data ════════════════════════════════════════════════
+var NAVTEX_STATIONS = [
+  {b1:'A',country:'France',     name:'Cross Corsen',   pos:'48°28.56N 005°03.18W',range:300,times:[0,400,800,1200,1600,2000]},
+  {b1:'D',country:'Faroes',     name:'Torshavn',       pos:'62°00.87N 006°47.45W',range:300,times:[30,430,830,1230,1630,2030]},
+  {b1:'E',country:'UK',         name:'Niton',          pos:'50°35.18N 001°15.29W',range:300,times:[40,440,840,1240,1640,2040]},
+  {b1:'F',country:'Estonia',    name:'Tallinn',        pos:'59°27.84N 024°21.42E',range:250,times:[50,450,850,1250,1650,2050]},
+  {b1:'G',country:'UK',         name:'Cullercoats',    pos:'55°04.49N 001°27.79W',range:300,times:[100,500,900,1300,1700,2100]},
+  {b1:'H',country:'Sweden',     name:'Bjuröklubb',     pos:'64°27.71N 021°35.47E',range:300,times:[110,510,910,1310,1710,2110]},
+  {b1:'I',country:'Sweden',     name:'Grimeton',       pos:'57°06.32N 012°23.36E',range:300,times:[120,520,920,1320,1720,2120]},
+  {b1:'J',country:'Sweden',     name:'Gislövshammar',  pos:'55°29.38N 014°18.87E',range:300,times:[130,530,930,1330,1730,2130]},
+  {b1:'K',country:'UK',         name:'Niton',          pos:'50°35.18N 001°15.29W',range:300,times:[140,540,940,1340,1740,2140]},
+  {b1:'L',country:'Norway',     name:'Rogaland',       pos:'58°38.92N 005°36.58E',range:450,times:[150,550,950,1350,1750,2150]},
+  {b1:'M',country:'Norway',     name:'Jeløy',          pos:'59°26.08N 010°35.48E',range:200,times:[200,600,1000,1400,1800,2200]},
+  {b1:'N',country:'Norway',     name:'Ørlandet',       pos:'63°39.70N 009°32.80E',range:450,times:[210,610,1010,1410,1810,2210]},
+  {b1:'O',country:'UK',         name:'Portpatrick',    pos:'54°50.64N 005°07.47W',range:300,times:[220,620,1020,1420,1820,2220]},
+  {b1:'P',country:'Netherlands',name:'Netherlands CG', pos:'52°55.06N 004°44.34E',range:250,times:[230,630,1030,1430,1830,2230]},
+  {b1:'Q',country:'Ireland',    name:'Malin Head',     pos:'55°21.80N 007°20.39W',range:400,times:[240,640,1040,1440,1840,2240]},
+  {b1:'R',country:'Iceland',    name:'Saudanes',       pos:'66°11.17N 018°57.12W',range:450,times:[250,650,1050,1450,1850,2250]},
+  {b1:'S',country:'Germany',    name:'Pinneberg',      pos:'53°40.50N 009°48.50E',range:250,times:[300,700,1100,1500,1900,2300]},
+  {b1:'T',country:'Belgium',    name:'Oostende',       pos:'51°10.95N 002°48.47E',range:55, times:[310,710,1110,1510,1910,2310]},
+  {b1:'V',country:'Belgium',    name:'Thames',         pos:'51°10.95N 002°48.47E',range:150,times:[330,730,1130,1530,1930,2330]},
+  {b1:'W',country:'Ireland',    name:'Valentia',       pos:'51°56.00N 010°21.00W',range:400,times:[340,740,1140,1540,1940,2340]},
+  {b1:'X',country:'Iceland',    name:'Grindavik',      pos:'63°49.99N 022°27.04W',range:450,times:[350,750,1150,1550,1950,2350]},
+];
+var NAVTEX_STATIONS_490 = [
+  {b1:'A',country:'Ireland',    name:'Malin Head',     pos:'55°21.80N 007°20.39W',range:400,times:[0,400,800,1200,1600,2000]},
+  {b1:'B',country:'Belgium',    name:'Oostende',       pos:'51°10.95N 002°48.47E',range:55, times:[10,410,810,1210,1610,2010]},
+  {b1:'C',country:'UK',         name:'Portpatrick',    pos:'54°50.64N 005°07.47W',range:300,times:[20,420,820,1220,1620,2020]},
+  {b1:'E',country:'Iceland',    name:'Saudanes',       pos:'66°11.17N 018°57.12W',range:450,times:[40,440,840,1240,1640,2040]},
+  {b1:'I',country:'UK',         name:'Niton',          pos:'50°35.18N 001°15.29W',range:300,times:[120,520,920,1320,1720,2120]},
+  {b1:'K',country:'Iceland',    name:'Grindavik',      pos:'63°49.99N 022°27.04W',range:450,times:[140,540,940,1340,1740,2140]},
+  {b1:'L',country:'Germany',    name:'Pinneberg',      pos:'53°40.50N 009°48.50E',range:250,times:[150,550,950,1350,1750,2150]},
+  {b1:'T',country:'UK',         name:'Niton (France)', pos:'50°35.18N 001°15.29W',range:300,times:[310,710,1110,1510,1910,2310]},
+  {b1:'U',country:'UK',         name:'Cullercoats',    pos:'55°04.49N 001°27.79W',range:300,times:[320,720,1120,1520,1920,2320]},
+];
+var TX_DUR = 10;
+var _ntxFreq = 518;
+function activeStations(){ return _ntxFreq===490 ? NAVTEX_STATIONS_490 : NAVTEX_STATIONS; }
+
+function hm2m(t){ return Math.floor(t/100)*60+(t%100); }
+function fmtHM(t){ if(t>=2400)t-=2400; return String(Math.floor(t/100)).padStart(2,'0')+':'+String(t%100).padStart(2,'0'); }
+function utcNowMin(){ var n=new Date(); return n.getUTCHours()*60+n.getUTCMinutes(); }
+
+// ══ NAVTEX timeline ═══════════════════════════════════════════════════════
+function getNavStatus(){
+  var nm=utcNowMin(),cur=null,prev=null,nxt=null,pd=9999,nd=9999;
+  activeStations().forEach(function(st){
+    st.times.forEach(function(t){
+      var sm=hm2m(t),em=sm+TX_DUR,d=sm-nm;
+      if(d<-720)d+=1440; if(d>720)d-=1440;
+      if(nm>=sm&&nm<em){ cur={station:st,txStart:t,elapsed:nm-sm}; }
+      else if(d<0&&-d<pd){ pd=-d; prev={station:st,txStart:t,endsAgo:-d}; }
+      else if(d>0&&d<nd){ nd=d; nxt={station:st,txStart:t,startsIn:d}; }
+    });
+  });
+  return{current:cur,prev:prev,next:nxt};
+}
+function buildNavtexTimeline(){
+  var tl=document.getElementById('ntx-timeline');
+  var sr=document.getElementById('ntx-status-row');
+  var ck=document.getElementById('ntx-clk');
+  if(!tl) return;
+  var nm=utcNowMin(),st=getNavStatus(),slots=[];
+  activeStations().forEach(function(s){
+    s.times.forEach(function(t){
+      var d=hm2m(t)-nm; if(d<-720)d+=1440; if(d>720)d-=1440;
+      slots.push({station:s,txStart:t,diff:d});
+    });
+  });
+  slots.sort(function(a,b){return(a.diff<0?a.diff+1440:a.diff)-(b.diff<0?b.diff+1440:b.diff);});
+  tl.innerHTML='';
+  slots.forEach(function(sl){
+    var inTx=sl.diff<=0&&sl.diff>-TX_DUR;
+    var isNext=st.next&&st.next.station.b1===sl.station.b1&&st.next.txStart===sl.txStart;
+    var isPrev=st.prev&&st.prev.station.b1===sl.station.b1&&st.prev.txStart===sl.txStart;
+    var cls='tl-slot '+(inTx?'tl-now':isNext?'tl-next':isPrev?'tl-prev':sl.diff<0?'tl-past':'tl-future');
+    var d=document.createElement('div'); d.className=cls;
+    d.title=sl.station.country+' — '+sl.station.name+'\n'+fmtHM(sl.txStart)+'–'+fmtHM(sl.txStart+TX_DUR);
+    d.innerHTML='<div class="tl-b1">'+sl.station.b1+'</div>'+
+      '<div class="tl-time">'+fmtHM(sl.txStart)+'</div>'+
+      '<div class="tl-name">'+sl.station.name.split(' ')[0]+'</div>';
+    tl.appendChild(d);
+  });
+  var html='';
+  if(st.current) html+='<span style="color:var(--accent);font-weight:500">● NOW: <strong>'+st.current.station.b1+'</strong> '+st.current.station.name+' ('+st.current.station.country+') — '+fmtHM(st.current.txStart)+' UTC</span>';
+  if(st.prev)    html+='<span>◄ PREV: <strong>'+st.prev.station.b1+'</strong> '+st.prev.station.name+' — '+st.prev.endsAgo+' min ago</span>';
+  if(st.next)    html+='<span style="color:var(--gold)">► NEXT: <strong>'+st.next.station.b1+'</strong> '+st.next.station.name+' ('+st.next.station.country+') — in '+st.next.startsIn+' min, '+fmtHM(st.next.txStart)+' UTC</span>';
+  sr.innerHTML=html;
+  if(ck){ var n=new Date(); ck.textContent=[n.getUTCHours(),n.getUTCMinutes(),n.getUTCSeconds()].map(function(x){return String(x).padStart(2,'0');}).join(':'); }
+}
+buildNavtexTimeline();
+setInterval(buildNavtexTimeline, 30000);
+
+function buildNavtexSchedTable(){
+  var tbody=document.getElementById('ntx-sched-tbody'); if(!tbody) return;
+  var s=getNavStatus();
+  tbody.innerHTML=activeStations().map(function(st){
+    var isNow=s.current&&s.current.station.b1===st.b1;
+    var isNext=s.next&&s.next.station.b1===st.b1;
+    var badge=isNow?'<span class="badge-onair">ON AIR</span>':isNext?'<span class="badge-next-sm">NEXT</span>':'';
+    return '<tr class="'+(isNow?'row-now':'')+'">'+
+      '<td class="col-b1">'+st.b1+'</td>'+
+      '<td>'+st.country+' — '+st.name+badge+'</td>'+
+      '<td style="font-size:10px;color:var(--ink3)">'+st.pos+'</td>'+
+      '<td><span class="range-pill">'+st.range+' NM</span></td>'+
+      '<td style="font-size:10px;color:var(--ink3);line-height:1.8">'+st.times.map(fmtHM).join(', ')+'</td></tr>';
+  }).join('');
+}
+function toggleNavtexSched(){
+  var tog=document.getElementById('ntx-sched-toggle');
+  var tbl=document.getElementById('ntx-full-table');
+  if(tog.classList.toggle('open')){ tbl.classList.remove('hidden'); buildNavtexSchedTable(); }
+  else tbl.classList.add('hidden');
+}
+function buildB1Picker(){
+  var pk=document.getElementById('pk-b1');
+  pk.innerHTML='';
+  // Build name lookup from both station arrays (518 + 490)
+  var nameMap={};
+  NAVTEX_STATIONS.concat(NAVTEX_STATIONS_490).forEach(function(st){
+    if(!nameMap[st.b1]) nameMap[st.b1]=st.name+' ('+st.country+')';
+  });
+  // Collect unique B1 codes actually present in the message table
+  var seen={};
+  document.querySelectorAll('#tbody-navtex tr[data-b1]').forEach(function(tr){
+    var b1=(tr.dataset.b1||'').toUpperCase();
+    if(b1 && b1!=='?' && /^[A-Z]$/.test(b1)) seen[b1]=true;
+  });
+  Object.keys(seen).sort().forEach(function(b1){
+    var s=document.createElement('span');
+    s.className='pk'; s.dataset.val=b1;
+    s.textContent=b1+(nameMap[b1]?' '+nameMap[b1]:'');
+    s.onclick=function(){togglePk(this,'b1');};
+    pk.appendChild(s);
+  });
+}
+buildB1Picker();
+
+function buildNtxQualChips(){
+  var el=document.getElementById('chips-quality-ntx');
+  if(!el) return;
+  var seen={};
+  document.querySelectorAll('#tbody-navtex tr[data-quality]').forEach(function(tr){
+    seen[tr.dataset.quality]=true;
+  });
+  var QLABELS={good:'Good — complete',truncated:'Truncated — NNNN missing',fragment:'Fragment — no header',unknown:'Unknown'};
+  var html='';
+  ['good','truncated','fragment','unknown'].forEach(function(q){
+    if(seen[q]) html+='<span class="chip" data-qual="'+q+'" onclick="toggleNtxQualChip(this)"><span class="chip-dot qdot-'+q+'" style="border-radius:50%"></span>'+QLABELS[q]+'</span>';
+  });
+  el.innerHTML=html;
+}
+function toggleNtxQualChip(el){ el.classList.toggle('on'); applyFiltersNavtex(); }
+buildNtxQualChips();
+
+// ══ Frequency toggle 518/490 ══════════════════════════════════════════════
+function _applyNavtexFreq(freq){
+  _ntxFreq=freq;
+  document.getElementById('ntx-freq-518').classList.toggle('freq-active', freq===518);
+  document.getElementById('ntx-freq-490').classList.toggle('freq-active', freq===490);
+  document.getElementById('ntx-tl-title').textContent=
+    'NAVAREA I — '+(freq===490?'490 kHz (Local)':'518 kHz (International)');
+  buildNavtexTimeline();
+  buildB1Picker();
+  var tbl=document.getElementById('ntx-full-table');
+  if(tbl&&!tbl.classList.contains('hidden')) buildNavtexSchedTable();
+  document.querySelectorAll('#pk-b1 .pk.on').forEach(function(el){el.classList.remove('on');});
+  applyFiltersNavtex();
+}
+function switchNavtexFreq(freq, force, onConfirm){
+  if(freq===_ntxFreq && !force) return;
+  var tag = freq===490 ? 'navtex_490' : 'navtex_518';
+  var label = freq===490 ? '490 kHz' : '518 kHz';
+  var sub   = freq===490 ? 'NAVTEX Local — SITOR-B 100 baud' : 'NAVTEX International — SITOR-B 100 baud';
+  showModal('Tune your receiver', label+' USB', sub, function(){
+    fetch('/api/set_frequency/'+tag, {method:'POST'})
+      .then(function(r){return r.json();})
+      .then(function(d){
+        if(!d.ok){ toast('Error: '+(d.error||'unknown'),4000); return; }
+        _serverFreqTag = tag;
+        _applyNavtexFreq(freq);
+        if(onConfirm) onConfirm();
+        toast('Now logging NAVTEX '+label);
+      }).catch(function(){ toast('Request failed',4000); });
+  });
+}
+
+// ══ Multi-select picker toggle ════════════════════════════════════════════
+function togglePk(el, group){ el.classList.toggle('on'); applyFiltersNavtex(); }
+function getPickerVals(id){
+  return Array.from(document.querySelectorAll('#pk-'+id+' .pk.on')).map(function(el){return el.dataset.val;});
+}
+
+// ══ Tuning modal ══════════════════════════════════════════════════════════
+var _modalCallback = null;
+function showModal(title, freq, sub, onConfirm){
+  document.getElementById('tune-title').textContent = title;
+  document.getElementById('tune-freq').textContent  = freq;
+  document.getElementById('tune-sub').textContent   = sub;
+  _modalCallback = onConfirm;
+  document.getElementById('tune-modal').classList.remove('hidden');
+}
+function closeModal(){ document.getElementById('tune-modal').classList.add('hidden'); _modalCallback=null; }
+function confirmModal(){
+  document.getElementById('tune-modal').classList.add('hidden');
+  if(_modalCallback) _modalCallback();
+  _modalCallback=null;
+}
+
+// ══ DWD schedule ══════════════════════════════════════════════════════════
+function strToMin(s){ var p=s.split(':'); return parseInt(p[0])*60+parseInt(p[1]); }
+var _dwdData = {prog1:{}, prog2:{}};
+var _rttyProg = 'prog1';
+
+function renderDwdCard(elId, schedData){
+  var el=document.getElementById(elId); if(!el) return;
+  var sched=schedData.schedule||[], nm=utcNowMin();
+  var curIdx=-1, prevIdx=-1, nextIdx=-1;
+  for(var i=0;i<sched.length;i++){
+    var sm=strToMin(sched[i].time), em=sm+sched[i].duration;
+    if(nm>=sm&&nm<em){ curIdx=i; break; }
+    if(nm<sm&&nextIdx===-1){ nextIdx=i; prevIdx=(i-1+sched.length)%sched.length; break; }
+  }
+  if(curIdx===-1&&nextIdx===-1&&sched.length>0){ prevIdx=sched.length-1; nextIdx=0; }
+  var entries=[
+    {label:'PREV', cls:'dwd-badge-prev', idx: curIdx>=0?(curIdx-1+sched.length)%sched.length:prevIdx},
+    {label:'NOW',  cls:'dwd-badge-now',  idx: curIdx},
+    {label:'NEXT', cls:'dwd-badge-next', idx: curIdx>=0?(curIdx+1)%sched.length:nextIdx},
+  ];
+  el.innerHTML=entries.map(function(e){
+    var entry=e.idx>=0?sched[e.idx]:null;
+    if(!entry) return '<div class="dwd-tx-row"><span class="dwd-tx-badge '+e.cls+'">'+e.label+'</span><span class="dwd-tx-time">—</span><span class="dwd-tx-desc" style="color:var(--ink3)">—</span></div>';
+    var shortDesc=entry.desc.replace(/\(in (English|German)[^)]*\)/g,'').replace(/see \d+:\d+ UTC/,'').trim();
+    if(shortDesc.length>55) shortDesc=shortDesc.substring(0,52)+'…';
+    return '<div class="dwd-tx-row">'+
+      '<span class="dwd-tx-badge '+e.cls+'">'+e.label+'</span>'+
+      '<span class="dwd-tx-time">'+entry.time+'</span>'+
+      '<span class="dwd-tx-wmo">'+entry.wmo+'</span>'+
+      '<span class="dwd-tx-desc" title="'+entry.desc+'">'+shortDesc+'</span></div>';
+  }).join('');
+}
+function renderDwdFullSched(tbodyId, schedData, nowMin){
+  var tbody=document.getElementById(tbodyId); if(!tbody) return;
+  tbody.innerHTML=(schedData.schedule||[]).map(function(e){
+    var sm=strToMin(e.time), isNow=(nowMin>=sm&&nowMin<sm+e.duration);
+    return '<tr class="'+(isNow?'row-now':'')+'">'+
+      '<td style="color:var(--ink3);white-space:nowrap">'+e.time+' – '+e.end_time+'</td>'+
+      '<td style="font-family:var(--mono);color:var(--accent2);font-weight:500">'+e.wmo+'</td>'+
+      '<td style="color:var(--ink2)">'+e.desc+'</td></tr>';
+  }).join('');
+}
+function _applyActiveProg(prog){
+  var d=_dwdData[prog];
+  renderDwdCard('dwd-active-rows', d);
+  var meta=document.getElementById('dwd-active-meta');
+  if(meta) meta.textContent=d.prog_freqs||'';
+  var tbl=document.getElementById('sched-active-prog');
+  if(tbl&&!tbl.classList.contains('hidden')) renderDwdFullSched('sched-tbody-active', d, utcNowMin());
+}
+function updateDwdCards(){
+  var _loaded = 0;
+  ['prog1','prog2'].forEach(function(p){
+    fetch('/api/schedule?prog='+p).then(function(r){return r.json();}).then(function(d){
+      _dwdData[p]=d;
+      if(p===_rttyProg) _applyActiveProg(p);
+      _loaded++;
+      if(_loaded === 2){ initRttyRows(); }
+    }).catch(function(){});
+  });
+  var rc=document.getElementById('rtty-clk');
+  if(rc){ var n=new Date();
+    rc.textContent=[n.getUTCHours(),n.getUTCMinutes(),n.getUTCSeconds()]
+      .map(function(x){return String(x).padStart(2,'0');}).join(':'); }
+}
+updateDwdCards(); setInterval(updateDwdCards, 30000);
+
+function toggleActiveProgSched(){
+  var tog=document.getElementById('tog-active-prog');
+  var tbl=document.getElementById('sched-active-prog');
+  if(tog.classList.toggle('open')){
+    tbl.classList.remove('hidden');
+    renderDwdFullSched('sched-tbody-active', _dwdData[_rttyProg], utcNowMin());
+  } else tbl.classList.add('hidden');
+}
+
+function _setProgPillAvail(lwView){
+  var p1 = document.getElementById('rtty-freq-prog1');
+  if(p1) p1.classList.toggle('unavail', lwView);
+}
+function _applyProgPills(prog){
+  document.getElementById('rtty-freq-prog1').classList.toggle('freq-active', prog==='prog1');
+  document.getElementById('rtty-freq-prog2').classList.toggle('freq-active', prog==='prog2');
+  var label = prog==='prog1' ? 'Programme 1' : 'Programme 2';
+  document.getElementById('rtty-tl-title').textContent='DWD RTTY — '+label;
+  document.getElementById('tog-active-label').textContent=label+' — Full Schedule';
+}
+function switchRttyProg(prog, force, onConfirm){
+  if(prog===_rttyProg && !force) return;
+  if(prog==='prog1' && _activeDbView==='rtty-lw'){ switchDbView('rtty-hf'); return; }
+  var label = prog==='prog1' ? 'Programme 1' : 'Programme 2';
+  var freqs = (_dwdData[prog]&&_dwdData[prog].prog_freqs)||(prog==='prog1'?'DDK2 · DDH7 · DDK9':'DDH9 · DDH8');
+  showModal('Tune your receiver', freqs, 'DWD RTTY '+label+' — 50 baud USB', function(){
+    fetch('/api/set_frequency/rtty_'+prog, {method:'POST'})
+      .then(function(r){return r.json();})
+      .then(function(d){
+        if(!d.ok){ toast('Error: '+(d.error||'unknown'),4000); return; }
+        _rttyProg=prog; _serverFreqTag='rtty_'+prog;
+        _applyProgPills(prog); _applyActiveProg(prog);
+        if(onConfirm) onConfirm();
+        toast('Now logging '+label);
+      }).catch(function(){ toast('Request failed',4000); });
+  });
+}
+
+// ══ Mode (FLdigi) and DB view (table) — independent controls ══════════════
+var _activeMode   = '';               // navtex-518 | navtex-490 | rtty-prog1 | rtty-prog2 | rtty-lw
+var _activeDbView = 'navtex';         // navtex | rtty-hf | rtty-lw
+var _serverFreqTag = 'navtex_518';
+var _currentProfile = '{{ active }}'; // FLdigi profile name (legacy alias)
+
+// Mode map: mode key → FLdigi profile, freq tag, display strings, default DB view
+var MODE_MAP = {
+  'navtex-518': { profile:'navtex',  freq:'navtex_518', freqs:'518.0 kHz USB', sub:'NAVTEX International — SITOR-B 100 baud', dbView:'navtex',  tab:'navtex' },
+  'navtex-490': { profile:'navtex',  freq:'navtex_490', freqs:'490.0 kHz USB', sub:'NAVTEX Local — SITOR-B 100 baud',          dbView:'navtex',  tab:'navtex' },
+  'rtty-prog1': { profile:'rtty450', freq:'rtty_prog1', freqs:'',              sub:'DWD RTTY Programme 1 — 50 baud USB',       dbView:'rtty-hf', tab:'rtty'   },
+  'rtty-prog2': { profile:'rtty450', freq:'rtty_prog2', freqs:'',              sub:'DWD RTTY Programme 2 — 50 baud USB',       dbView:'rtty-hf', tab:'rtty'   },
+  'rtty-lw':    { profile:'rtty85',  freq:'rtty_lw',    freqs:'147.3 kHz USB', sub:'DDH47 — DWD RTTY LW · 50 baud',           dbView:'rtty-lw', tab:'rtty'   },
+};
+var _modeToProfile = {
+  'navtex-518':'navtex','navtex-490':'navtex',
+  'rtty-prog1':'rtty450','rtty-prog2':'rtty450','rtty-lw':'rtty85'
+};
+// VIEW_MAP kept for switchDbView tab lookup
+var VIEW_MAP = {
+  'navtex':  { tab:'navtex' }, 'rtty-hf': { tab:'rtty' }, 'rtty-lw': { tab:'rtty' },
+};
+var VIEW_FREQ = {
+  'navtex':  function(){ return _ntxFreq===490 ? 'navtex_490' : 'navtex_518'; },
+  'rtty-hf': function(){ return 'rtty_'+_rttyProg; },
+  'rtty-lw': function(){ return 'rtty_lw'; },
+};
+
+// ── Update header mode button LEDs ────────────────────────────────────────
+function _applyModeLEDs(mode){
+  Object.keys(MODE_MAP).forEach(function(m){
+    var btn  = document.getElementById('hdr-btn-'+m);
+    var hled = document.getElementById('hled-'+m);
+    if(!btn||!hled) return;
+    var on = (m === mode);
+    btn.classList.toggle('mode-active', on);
+    hled.className = 'hled ' + (on ? 'led-on-'+_modeToProfile[m] : 'led-off');
+  });
+  _activeMode = mode;
+  _currentProfile = _modeToProfile[mode] || mode;
+}
+
+// ── Show/hide content panel ───────────────────────────────────────────────
+function _applyTab(tab){
+  ['rtty','navtex'].forEach(function(t){
+    document.getElementById('content-'+t).classList.toggle('hidden', t!==tab);
+  });
+  if(typeof updateRowCounts === 'function') updateRowCounts();
+}
+
+// ── Highlight active DB tab button ────────────────────────────────────────
+function _applyDbTabBtns(view){
+  ['navtex','rtty-hf','rtty-lw'].forEach(function(v){
+    var el = document.getElementById('dbtab-'+v);
+    if(el) el.classList.toggle('on', v===view);
+  });
+  _activeDbView = view;
+}
+
+// ── Pre-filter RTTY rows by HF vs LW when switching DB tabs ──────────────
+function _applyRttyViewFilter(view){
+  document.querySelectorAll('#tbody-rtty tr[data-id]').forEach(function(tr){
+    var freq = tr.dataset.freq || '';
+    tr.dataset.viewHide = (view==='rtty-lw') ? (freq!=='rtty_lw'?'1':'') : (freq==='rtty_lw'?'1':'');
+  });
+}
+
+// ── Switch the database view (independent of FLdigi mode) ────────────────
+function switchDbView(view){
+  if(view === _activeDbView) return;
+  _applyDbTabBtns(view);
+  var tab = VIEW_MAP[view] ? VIEW_MAP[view].tab : 'navtex';
+  _applyTab(tab);
+  if(tab === 'rtty'){
+    _applyRttyViewFilter(view);
+    var freqTag = VIEW_FREQ[view]();
+    fetch('/api/set_frequency/'+freqTag,{method:'POST'})
+      .then(function(r){return r.json();})
+      .then(function(d){if(d.ok)_serverFreqTag=freqTag;}).catch(function(){});
+    if(view==='rtty-lw'){
+      _rttyProg='prog2'; _applyProgPills('prog2'); _applyActiveProg('prog2');
+      _setProgPillAvail(true);
+    } else {
+      _setProgPillAvail(false); _applyProgPills(_rttyProg); _applyActiveProg(_rttyProg);
+    }
+  } else {
+    _applyNavtexFreq(_ntxFreq);
+  }
+  applyFilters();
+  try{ sessionStorage.setItem('pendingDbView', view); }catch(e){}
+}
+
+// ── Schedule-only display toggles (no modal, no server recording change) ──
+function setRttySchedProg(prog){
+  _rttyProg = prog;
+  _applyProgPills(prog);
+  _applyActiveProg(prog);
+}
+function setNavtexSchedFreq(freq){
+  _applyNavtexFreq(freq); // updates _ntxFreq + schedule display; no server call
+}
+
+// ── Switch FLdigi recording mode (shows tuning modal) ─────────────────────
+function switchMode(mode){
+  var map = MODE_MAP[mode];
+  if(!map) return;
+  var freqsLabel = map.freqs ||
+    (mode==='rtty-prog1' ? ((_dwdData.prog1&&_dwdData.prog1.prog_freqs)||'DDK2 · DDH7 · DDK9') :
+     mode==='rtty-prog2' ? ((_dwdData.prog2&&_dwdData.prog2.prog_freqs)||'DDH9 · DDH8') : '');
+  var doSwitch = function(){
+    if(map.profile === _currentProfile){
+      // Same FLdigi service — just update the frequency tag, no restart needed
+      fetch('/api/set_frequency/'+map.freq, {method:'POST'})
+        .then(function(r){return r.json();})
+        .then(function(d){
+          if(d.ok){
+            _serverFreqTag = map.freq;
+            _applyModeLEDs(mode);
+            // Sync schedule display with new mode
+            if(mode==='rtty-prog1'||mode==='rtty-prog2') setRttySchedProg(mode==='rtty-prog2'?'prog2':'prog1');
+            if(mode==='navtex-518'||mode==='navtex-490') setNavtexSchedFreq(mode==='navtex-490'?490:518);
+            toast('Now recording on '+freqsLabel);
+          } else { toast('Error: '+(d.error||'unknown'),4000); }
+        }).catch(function(){ toast('Request failed',4000); });
+    } else {
+      // Different FLdigi service — full profile switch + page reload
+      try{ sessionStorage.setItem('pendingMode',    mode); }catch(e){}
+      try{ sessionStorage.setItem('pendingDbView', _activeDbView); }catch(e){}
+      switchProfile(map.profile);
+    }
+  };
+  showModal('Tune your receiver', freqsLabel, map.sub, doSwitch);
+}
+
+function switchTab(tab){ _applyTab(tab); }
+
+// ══ Row expand / collapse ═════════════════════════════════════════════════
+var expandedRow=null;
+function toggleRow(tr){
+  var mid=+tr.dataset.id, isOpen=tr.classList.contains('exp');
+  if(expandedRow&&expandedRow!==tr){ expandedRow.classList.remove('exp'); expandedRow=null; }
+  if(isOpen){ tr.classList.remove('exp'); expandedRow=null; return; }
+  tr.classList.add('exp'); expandedRow=tr;
+
+  // Raw text
+  var mf=document.getElementById('mf-'+mid);
+  if(mf&&!mf.dataset.ok){
+    var raw=MSG[String(mid)]||'';
+    mf.innerHTML=raw.replace(/\r\n/g,'\n').replace(/\r/g,'\n').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'<br>');
+    mf.dataset.ok='1';
+  }
+
+  // Decoded panel — fetch from API
+  var dp=document.getElementById('dp-'+mid);
+  if(dp&&!dp.dataset.ok){
+    dp.innerHTML='<div class="dp-loading">Decoding…</div>';
+    fetch('/api/decoded/'+mid)
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        dp.innerHTML=_renderDecoded(d);
+        dp.dataset.ok='1';
+        // Collapse dp and restore full-width if plain text or nothing to show
+        if(!dp.innerHTML.trim()){
+          dp.style.display='none';
+          var mexp=dp.parentElement;
+          if(mexp) mexp.classList.remove('mexp-decoded');
+        }
+        // For AAXX (land stations), replace 'Ships'/'Weather ships' area badge with 'Stations'
+        if(d.type==='AAXX'){
+          var row=dp.closest('tr.mrow-exp');
+          var mainRow=row&&row.previousElementSibling;
+          var wmoEl=mainRow&&document.getElementById('wmo-dec-'+mainRow.dataset.id);
+          if(wmoEl){
+            wmoEl.querySelectorAll('.badge-wmo').forEach(function(b){
+              if(b.textContent==='Ships'||b.textContent==='Weather ships') b.textContent='Stations';
+            });
+          }
+        }
+      })
+      .catch(function(){ dp.innerHTML='<div class="dp-err">Decode failed</div>'; dp.dataset.ok='1'; });
+  }
+}
+
+// ── Decoded panel renderer ────────────────────────────────────────────────
+function _si(label, value, cls){
+  if(value===null||value===undefined||value==='') return '';
+  return '<div class="si"><span class="sk">'+label+'</span>'
+        +'<span class="sv'+(cls?' '+cls:'')+'">'+value+'</span></div>';
+}
+
+function _renderStationCard(s, windUnit){
+  var wu = windUnit || 'm/s';
+  var rows = '';
+
+  // Identity / time
+  if(s.station_id) rows += _si('Station', s.station_id);
+  if(s.ship_id)    rows += _si('Ship ID', s.ship_id);
+  if(s.obs_hour_utc !== undefined)
+    rows += _si('Obs time', (s.obs_day?'day '+s.obs_day+' ':'') + String(s.obs_hour_utc).padStart(2,'0')+':00 UTC');
+  if(s.obs_time_utc) rows += _si('Obs time', s.obs_time_utc+' UTC');
+
+  // Position (ship)
+  if(s.lat !== undefined && s.lon !== undefined)
+    rows += _si('Position', s.lat+'° '+s.lon+'°');
+
+  // Wind
+  if(s.wind_dir && s.wind_speed)
+    rows += _si('Wind', s.wind_dir + ' ' + s.wind_speed);
+
+  // Visibility / cloud
+  if(s.visibility)        rows += _si('Visibility', s.visibility);
+  if(s.cloud_cover_oktas) rows += _si('Cloud cover', s.cloud_cover_oktas);
+  if(s.cloud_base_h)      rows += _si('Cloud base', s.cloud_base_h);
+  if(s.cloud_CL && s.cloud_CL !== 'None') rows += _si('Low cloud', s.cloud_CL);
+  if(s.cloud_CM && s.cloud_CM !== 'None') rows += _si('Med cloud', s.cloud_CM);
+  if(s.cloud_CH && s.cloud_CH !== 'None') rows += _si('High cloud', s.cloud_CH);
+
+  // Temperature
+  if(s.temp_c !== undefined)     rows += _si('Temp', s.temp_c + ' °C');
+  if(s.dewpoint_c !== undefined) rows += _si('Dewpoint', s.dewpoint_c + ' °C');
+  if(s.rh_pct !== undefined)     rows += _si('Rel. humidity', s.rh_pct + ' %');
+  if(s.temp_max_c !== undefined) rows += _si('Max temp', s.temp_max_c + ' °C', 'sv-hi');
+  if(s.temp_min_c !== undefined) rows += _si('Min temp', s.temp_min_c + ' °C', 'sv-lo');
+  if(s.ground_temp_c !== undefined) rows += _si('Ground temp', s.ground_temp_c + ' °C');
+
+  // Pressure
+  if(s.pressure_station_hpa) rows += _si('Stn pressure', s.pressure_station_hpa + ' hPa');
+  if(s.pressure_msl_hpa)     rows += _si('MSL pressure', s.pressure_msl_hpa + ' hPa');
+  if(s.pressure_tendency)    rows += _si('Tendency', s.pressure_tendency);
+  if(s.pressure_change_hpa !== undefined)
+    rows += _si('Press Δ', (s.pressure_change_hpa >= 0 ? '+' : '') + s.pressure_change_hpa + ' hPa');
+
+  // Precipitation
+  if(s.precip_mm !== undefined && s.precip_mm !== '')
+    rows += _si('Precip', s.precip_mm + ' mm (' + (s.precip_period||'?') + ')');
+  if(s.precip_24h_mm !== undefined)
+    rows += _si('Precip 24h', s.precip_24h_mm + ' mm');
+
+  // Snow / ground
+  if(s.snow_depth_cm !== undefined) rows += _si('Snow depth', s.snow_depth_cm + ' cm');
+  if(s.ground_state)                rows += _si('Ground', s.ground_state);
+  if(s.sunshine_hours !== undefined) rows += _si('Sunshine', s.sunshine_hours + ' h');
+
+  // Weather codes
+  if(s.present_weather) rows += _si('Present wx', s.present_weather);
+  if(s.past_weather_1 && s.past_weather_1 !== 'None')
+    rows += _si('Past wx', s.past_weather_1);
+
+  // Sea (BBXX)
+  if(s.sea_surface_temp_c !== undefined) rows += _si('Sea temp', s.sea_surface_temp_c + ' °C');
+  if(s.wind_wave_height_m !== undefined)
+    rows += _si('Wind wave', s.wind_wave_height_m + ' m / ' + s.wind_wave_period_s + 's');
+  if(s.swell_height_m !== undefined)
+    rows += _si('Swell', s.swell_height_m + ' m / ' + s.swell_period_s + 's');
+
+  if(!rows) return '';
+  var id   = s.station_id || s.ship_id || '—';
+  var name = s.station_name || null;   // callsign is already the id; no redundant 'Ship' label
+  var hdr  = name
+    ? '<strong>' + name + '</strong><span class="sc-wmo">' + id + '</span>'
+    : '<strong>' + id + '</strong>';
+  return '<div class="sc"><div class="sc-id">' + hdr + '</div>'
+        +'<div class="sg">' + rows + '</div></div>';
+}
+
+function _renderMetarCard(rep){
+  var rows = '';
+  if(rep.icao)       rows += _si('ICAO', rep.icao);
+  if(rep.time_utc)   rows += _si('Time', rep.time_utc + ' UTC');
+  if(rep.modifier)   rows += _si('Type', rep.modifier);
+  if(rep.wind_dir && rep.wind_speed)
+    rows += _si('Wind', rep.wind_dir + ' ' + rep.wind_speed + (rep.wind_gust ? ' G' + rep.wind_gust : ''));
+  if(rep.visibility) rows += _si('Visibility', rep.visibility);
+  if(rep.weather)    rows += _si('Weather', rep.weather.join(', '));
+  if(rep.clouds)     rows += _si('Cloud', rep.clouds.join(' · '));
+  if(rep.temp_c !== undefined) rows += _si('Temp', rep.temp_c + ' / ' + rep.dewpoint_c + ' °C');
+  if(rep.rh_pct)     rows += _si('Humidity', rep.rh_pct + ' %');
+  if(rep.qnh)        rows += _si('QNH', rep.qnh);
+  if(rep.trend)      rows += _si('Trend', rep.trend);
+  if(!rows) return '';
+  return '<div class="mc"><div class="mc-id"><strong>' + (rep.icao||'METAR') + '</strong>'
+        + (rep.time_utc ? '  ' + rep.time_utc + ' UTC' : '') + '</div>'
+        +'<div class="sg">' + rows + '</div></div>';
+}
+
+function _renderDecoded(d){
+  if(!d || d.error) return '<div class="dp-err">'+(d&&d.error?d.error:'No decoded data')+'</div>';
+
+  var html = '<div class="dp-hdr">';
+  var lang = d.language === 'de' ? '🇩🇪 DE' : d.language === 'en' ? '🇬🇧 EN' : '';
+  html += (d.type || 'DECODED');
+  if(d.header && d.header.wmo_id) html += ' · ' + d.header.wmo_id;
+  if(d.header && d.header.time_utc) html += ' · ' + d.header.time_utc + ' UTC';
+  if(lang) html += ' <span class="lang-badge">' + lang + '</span>';
+  html += '</div>';
+
+  // AAXX / BBXX — station cards
+  if(d.stations && d.stations.length){
+    var wu = d.wind_unit || 'm/s';
+    d.stations.forEach(function(s){ html += _renderStationCard(s, wu); });
+  }
+  // METAR / TAF — report cards
+  else if(d.reports && d.reports.length){
+    d.reports.forEach(function(rep){ html += _renderMetarCard(rep); });
+    // TAF changes
+    if(d.type === 'TAF' && d.reports[0].changes && d.reports[0].changes.length){
+      html += '<div style="font-size:10px;color:var(--ink3);margin-top:6px">'
+             + d.reports[0].changes.length + ' change group(s) — see raw text for details</div>';
+    }
+  }
+  // FORECAST / WARNING / plain text — collapse decode panel, show raw message full-width
+  else if(d.text){
+    return '';
+  }
+
+  if(d.errors && d.errors.length)
+    html += '<div class="dp-err" style="margin-top:6px">⚠ ' + d.errors.join('; ') + '</div>';
+
+  return html;
+}
+
+// ══ Delete ════════════════════════════════════════════════════════════════
+function deleteMsg(id,ev){
+  ev.stopPropagation();
+  if(!confirm('Delete this message?')) return;
+  fetch('/api/delete/'+id,{method:'DELETE'}).then(function(r){return r.json();}).then(function(d){
+    if(d.ok){
+      document.querySelectorAll('tr[data-id="'+id+'"]').forEach(function(row){
+        var nx=row.nextElementSibling;
+        if(nx&&nx.classList.contains('mrow-exp')) nx.remove();
+        row.remove();
+      });
+      toast('Message deleted'); updateRowCounts();
+    } else toast('Delete failed: '+(d.error||'?'),4000);
+  }).catch(function(){toast('Request failed',4000);});
+}
+function deleteAll(){
+  if(!confirm('Delete ALL messages from the database?\n\nThis cannot be undone.')) return;
+  fetch('/api/delete_all',{method:'DELETE'}).then(function(r){return r.json();}).then(function(d){
+    if(d.ok){
+      document.querySelectorAll('#tbody-rtty tr,#tbody-navtex tr').forEach(function(r){r.remove();});
+      toast('Deleted '+d.deleted+' messages'); updateRowCounts(); updateStatus();
+    } else toast('Error: '+(d.error||'?'),4000);
+  }).catch(function(){toast('Request failed',4000);});
+}
+function deleteOlder(tab){
+  var selId = tab==='navtex' ? 'del-days-navtex' : 'del-days-rtty';
+  var days=+document.getElementById(selId).value;
+  if(!confirm('Delete all messages older than '+days+' day(s)?')) return;
+  fetch('/api/delete_older',{method:'DELETE',headers:{'Content-Type':'application/json'},body:JSON.stringify({days:days})})
+    .then(function(r){return r.json();})
+    .then(function(d){
+      if(d.ok){ toast('Deleted '+d.deleted+' messages older than '+days+' day(s)'); setTimeout(function(){location.reload();},1500); }
+      else toast('Error: '+(d.error||'?'),4000);
+    }).catch(function(){toast('Request failed',4000);});
+}
+
+// ══ RTTY Filters (chip-based) ═════════════════════════════════════════════
+function toggleChip(el){
+  el.classList.toggle('on');
+  applyFilters();
+}
+
+function _activeVals(containerId, attr){
+  return Array.from(document.querySelectorAll('#'+containerId+' .chip.on'))
+              .map(function(c){ return c.dataset[attr]; });
+}
+
+function applyFilters(){
+  var activeTT      = _activeVals('chips-tt',      'tt');
+  var activeAA      = _activeVals('chips-aa',      'aa');
+  var activeContent = _activeVals('chips-content', 'content');
+  var activeQual    = _activeVals('chips-quality', 'qual');
+  var fQ = (document.getElementById('f-search').value||'').toLowerCase();
+
+  var vis = 0;
+  document.querySelectorAll('#tbody-rtty tr[data-tt]').forEach(function(tr){
+    var tt   = tr.dataset.tt         || '';
+    var aa   = tr.dataset.aa         || '';
+    var qual = tr.dataset.quality    || 'unknown';
+    var dt   = tr.dataset.decodeType || 'plain';
+    var cnt  = (MSG[tr.dataset.id]||'').toLowerCase();
+
+    var matchTT = activeTT.length === 0
+               || activeTT.indexOf(tt) !== -1
+               || (activeTT.indexOf('__other__') !== -1 && !WMO_TT[tt]);
+    var matchAA = activeAA.length === 0
+               || activeAA.indexOf(aa) !== -1
+               || (activeAA.indexOf('__other__') !== -1 && !WMO_AA[aa]);
+    var show = !tr.dataset.viewHide
+            && matchTT
+            && matchAA
+            && (activeContent.length === 0 || activeContent.indexOf(dt) !== -1)
+            && (activeQual.length    === 0 || activeQual.indexOf(qual)  !== -1)
+            && (!fQ || cnt.includes(fQ));
+
+    tr.classList.toggle('hidden', !show);
+    var ex = tr.nextElementSibling;
+    if(ex && ex.classList.contains('mrow-exp')) ex.classList.toggle('hidden', !show);
+    if(show) vis++;
+  });
+
+  document.getElementById('mc-count-rtty').textContent = vis;
+  rebuildGroups('tbody-rtty', 3);
+}
+
+function clearFilters(){
+  document.querySelectorAll('.chip.on').forEach(function(c){c.classList.remove('on');});
+  var s=document.getElementById('f-search'); if(s) s.value='';
+  applyFilters();
+}
+
+// ══ NAVTEX Filters ════════════════════════════════════════════════════════
+function applyFiltersNavtex(){
+  var fB1=getPickerVals('b1');
+  var fB2=getPickerVals('b2');
+  var fQ=document.getElementById('f-ntx-search').value.toLowerCase();
+  var freqTag=_ntxFreq===490?'navtex_490':'navtex_518';
+  var activeQual=Array.from(document.querySelectorAll('#chips-quality-ntx .chip.on')).map(function(c){return c.dataset.qual;});
+  var vis=0;
+  document.querySelectorAll('#tbody-navtex tr:not(.mrow-exp)').forEach(function(tr){
+    var b1=(tr.dataset.b1||'').toUpperCase();
+    var b2=(tr.dataset.b2||'').toUpperCase();
+    var cnt=(MSG[tr.dataset.id]||'').toLowerCase();
+    var freq=tr.dataset.freq||'';
+    var qual=tr.dataset.quality||'unknown';
+    var matchFreq=!freq||freq===freqTag;
+    var matchB1=fB1.length===0||fB1.indexOf(b1)!==-1;
+    var matchB2=fB2.length===0||fB2.indexOf(b2)!==-1;
+    var matchQual=activeQual.length===0||activeQual.indexOf(qual)!==-1;
+    var show=matchFreq&&matchB1&&matchB2&&matchQual&&(!fQ||cnt.includes(fQ));
+    tr.classList.toggle('hidden',!show);
+    var ex=tr.nextElementSibling; if(ex&&ex.classList.contains('mrow-exp')) ex.classList.toggle('hidden',!show);
+    if(show) vis++;
+  });
+  document.getElementById('mc-count-navtex').textContent=vis;
+  rebuildGroups('tbody-navtex', 3);
+}
+function clearFiltersNavtex(){
+  document.querySelectorAll('#pk-b1 .pk.on,#pk-b2 .pk.on,#chips-quality-ntx .chip.on').forEach(function(el){el.classList.remove('on');});
+  var s=document.getElementById('f-ntx-search'); if(s) s.value='';
+  applyFiltersNavtex();
+}
+
+// ══ Date grouping ═════════════════════════════════════════════════════════
+var _groupBy = localStorage.getItem('wpGroupBy') || 'day';
+var _collapsedGroups = {};
+
+function _groupKey(ts) {
+  if (!ts || _groupBy === 'none') return null;
+  var d = ts.slice(0, 10); // YYYY-MM-DD
+  if (_groupBy === 'day') return d;
+  if (_groupBy === 'week') {
+    var dt = new Date(d + 'T00:00:00Z');
+    var dow = dt.getUTCDay() || 7; // Mon=1
+    dt.setUTCDate(dt.getUTCDate() - dow + 1);
+    return 'W' + dt.toISOString().slice(0, 10);
+  }
+  return 'M' + d.slice(0, 7); // month
+}
+
+function _groupLabel(key) {
+  if (!key) return '';
+  if (key[0] === 'W') {
+    var dt = new Date(key.slice(1) + 'T00:00:00Z');
+    return 'Week of ' + dt.toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric', timeZone:'UTC'});
+  }
+  if (key[0] === 'M') {
+    var dt = new Date(key.slice(1) + '-01T00:00:00Z');
+    return dt.toLocaleDateString('en-GB', {month:'long', year:'numeric', timeZone:'UTC'});
+  }
+  var dt = new Date(key + 'T00:00:00Z');
+  return dt.toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short', year:'numeric', timeZone:'UTC'});
+}
+
+function rebuildGroups(tbodyId, colspan) {
+  var tbody = document.getElementById(tbodyId);
+  if (!tbody) return;
+  Array.from(tbody.querySelectorAll('tr.grp-hdr')).forEach(function(r){ r.remove(); });
+  if (_groupBy === 'none') return;
+
+  // Count visible rows per group key
+  var counts = {};
+  Array.from(tbody.querySelectorAll('tr:not(.mrow-exp):not(.grp-hdr)')).forEach(function(tr){
+    if (tr.classList.contains('hidden')) return;
+    var key = _groupKey(tr.dataset.ts || '');
+    if (key) counts[key] = (counts[key] || 0) + 1;
+  });
+
+  // Insert group header before first row of each new group
+  var lastKey = null;
+  Array.from(tbody.querySelectorAll('tr:not(.mrow-exp):not(.grp-hdr)')).forEach(function(tr){
+    if (tr.classList.contains('hidden')) return;
+    var key = _groupKey(tr.dataset.ts || '');
+    if (!key || key === lastKey) { tr.dataset.grpKey = key||''; return; }
+    lastKey = key;
+    tr.dataset.grpKey = key;
+    var collapsed = !!_collapsedGroups[tbodyId + ':' + key];
+    var hdr = document.createElement('tr');
+    hdr.className = 'grp-hdr';
+    hdr.dataset.grpKey = key;
+    hdr.dataset.tbodyId = tbodyId;
+    hdr.innerHTML = '<td colspan="' + colspan + '">'
+      + '<span class="grp-arrow">' + (collapsed ? '▶' : '▼') + '</span>'
+      + '<span>' + _groupLabel(key) + '</span>'
+      + '<span class="grp-cnt">' + (counts[key]||0) + ' messages</span>'
+      + '</td>';
+    hdr.onclick = function(){ toggleGroup(this); };
+    tbody.insertBefore(hdr, tr);
+    if (collapsed) _applyGroupCollapse(tbody, key, true);
+  });
+}
+
+function toggleGroup(hdrRow) {
+  var key = hdrRow.dataset.grpKey;
+  var tbodyId = hdrRow.dataset.tbodyId;
+  var tbody = document.getElementById(tbodyId);
+  var nowCollapsed = !_collapsedGroups[tbodyId + ':' + key];
+  _collapsedGroups[tbodyId + ':' + key] = nowCollapsed;
+  hdrRow.querySelector('.grp-arrow').textContent = nowCollapsed ? '▶' : '▼';
+  _applyGroupCollapse(tbody, key, nowCollapsed);
+}
+
+function _applyGroupCollapse(tbody, key, hide) {
+  Array.from(tbody.querySelectorAll('tr:not(.mrow-exp):not(.grp-hdr)')).forEach(function(tr){
+    if ((tr.dataset.grpKey || '') !== key) return;
+    tr.style.display = hide ? 'none' : '';
+    var exp = tr.nextElementSibling;
+    if (exp && exp.classList.contains('mrow-exp')) exp.style.display = hide ? 'none' : '';
+  });
+}
+
+function setGroupBy(mode) {
+  _groupBy = mode;
+  _collapsedGroups = {};
+  localStorage.setItem('wpGroupBy', mode);
+  ['day','week','month','none'].forEach(function(m){
+    var b = document.getElementById('grpbtn-' + m);
+    if (b) b.classList.toggle('grp-by-active', m === mode);
+  });
+  applyFilters();
+  applyFiltersNavtex();
+}
+
+// Init group-by button state
+(function(){
+  var b = document.getElementById('grpbtn-' + _groupBy);
+  if (b) { document.querySelectorAll('.grp-by-btn').forEach(function(x){x.classList.remove('grp-by-active');}); b.classList.add('grp-by-active'); }
+})();
+
+function updateRowCounts(){
+  document.getElementById('mc-count-rtty').textContent    = document.querySelectorAll('#tbody-rtty tr:not(.mrow-exp):not(.hidden)').length;
+  document.getElementById('mc-count-navtex').textContent  = document.querySelectorAll('#tbody-navtex tr:not(.mrow-exp):not(.hidden)').length;
+}
+updateRowCounts();
+
+// ══ Toast ═════════════════════════════════════════════════════════════════
+function toast(msg,ms){
+  var t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show');
+  setTimeout(function(){t.classList.remove('show');},ms||3000);
+}
+
+// ══ Profile switch ════════════════════════════════════════════════════════
+function switchProfile(p){
+  document.querySelectorAll('.hdr-mode-btn').forEach(function(b){b.classList.add('switching');});
+  toast('Switching to '+p+' — please wait…',30000);
+  var ctrl = new AbortController();
+  var tid  = setTimeout(function(){ ctrl.abort(); }, 90000);
+  fetch('/switch/'+p, {method:'POST', signal:ctrl.signal})
+    .then(function(r){ clearTimeout(tid); return r.json(); })
+    .then(function(d){
+      if(d.ok){
+        toast(d.message, 3000);
+        setTimeout(function(){ location.reload(); }, 400);
+      } else {
+        toast('Error: '+d.message, 5000);
+        try{ sessionStorage.removeItem('pendingDbView'); }catch(e){}
+        document.querySelectorAll('.hdr-mode-btn').forEach(function(b){b.classList.remove('switching');});
+      }
+    }).catch(function(err){
+      clearTimeout(tid);
+      toast('Switch failed or timed out — try again', 5000);
+      try{ sessionStorage.removeItem('pendingDbView'); }catch(e){}
+      document.querySelectorAll('.hdr-mode-btn').forEach(function(b){b.classList.remove('switching');});
+    });
+}
+
+// ══ UTC clock ═════════════════════════════════════════════════════════════
+function updateClock(){
+  var n=new Date();
+  document.getElementById('clk').textContent=
+    [n.getUTCHours(),n.getUTCMinutes(),n.getUTCSeconds()].map(function(x){return String(x).padStart(2,'0');}).join(':');
+}
+updateClock(); setInterval(updateClock,1000);
+
+// ══ Status poll ═══════════════════════════════════════════════════════════
+function updateStatus(){
+  fetch('/api/status').then(function(r){return r.json();}).then(function(d){
+    document.getElementById('tot').textContent=d.total;
+    document.getElementById('dot').className='dot'+(d.ok?'':' err');
+    document.getElementById('st').textContent=d.ok?'Active':'Error';
+    document.getElementById('ap').textContent=d.active||'—';
+    ['db-count-rtty','db-count-navtex'].forEach(function(id){
+      var el=document.getElementById(id); if(el) el.textContent=d.total+' messages total';
+    });
+  }).catch(function(){});
+}
+updateStatus(); setInterval(updateStatus,15000);
+
+// ══ SSE live decode ═══════════════════════════════════════════════════════
+(function(){
+  var src=new EventSource('/api/live_stream');
+  var dot=document.getElementById('sse-dot');
+  var body=document.getElementById('live-body');
+  var state=document.getElementById('sw-st');
+  src.onopen=function(){dot.classList.remove('disconnected');};
+  src.onerror=function(){dot.classList.add('disconnected');state.textContent='Disconnected';state.className='live-state ls-idle';};
+  src.onmessage=function(ev){
+    try{
+      var d=JSON.parse(ev.data); if(d.type==='keepalive') return;
+      var text=d.text||''; if(!text.trim()) return;
+      var html=text.replace(/ZCZC/g,'<span class="lv-zczc">ZCZC</span>').replace(/NNNN/g,'<span class="lv-nnnn">NNNN</span>');
+      var stCls=text.includes('ZCZC')?'live-state ls-receiving':text.includes('NNNN')?'live-state ls-complete':null;
+      var stTxt=text.includes('ZCZC')?'Receiving':text.includes('NNNN')?'Complete':null;
+      body.innerHTML=html;
+      if(stCls){state.className=stCls;state.textContent=stTxt;}
+    }catch(e){}
+  };
+})();
+
+// ══ Page initialisation ═══════════════════════════════════════════════════
+(function(){
+  // Restore mode and DB view from sessionStorage (set before page reload on profile switch)
+  var pendingMode, pendingDbView;
+  try{ pendingMode   = sessionStorage.getItem('pendingMode');   sessionStorage.removeItem('pendingMode');   }catch(e){}
+  try{ pendingDbView = sessionStorage.getItem('pendingDbView'); sessionStorage.removeItem('pendingDbView'); }catch(e){}
+
+  // Determine initial mode: from sessionStorage, else derive from active profile + freq
+  var profileToDefaultMode = {'navtex':'navtex-518','rtty450':'rtty-prog1','rtty85':'rtty-lw'};
+  var initMode = (pendingMode && MODE_MAP[pendingMode]) ? pendingMode
+               : (profileToDefaultMode['{{ active }}'] || 'navtex-518');
+  _applyModeLEDs(initMode);
+  _serverFreqTag = MODE_MAP[initMode] ? MODE_MAP[initMode].freq : 'navtex_518';
+
+  // Sync schedule display with init mode
+  if(initMode==='rtty-prog2'){ _rttyProg='prog2'; }
+  if(initMode==='navtex-490'){ _ntxFreq=490; }
+
+  // Determine initial DB view
+  var dbViewMap = {'navtex-518':'navtex','navtex-490':'navtex',
+                   'rtty-prog1':'rtty-hf','rtty-prog2':'rtty-hf','rtty-lw':'rtty-lw'};
+  var initView = (pendingDbView && VIEW_MAP[pendingDbView]) ? pendingDbView
+               : (dbViewMap[initMode] || 'navtex');
+
+  _applyDbTabBtns(initView);
+  _applyTab(VIEW_MAP[initView].tab);
+  if(initView==='rtty-lw'){ _rttyProg='prog2'; _setProgPillAvail(true); }
+  _applyRttyViewFilter(initView);
+
+  applyFilters();
+  applyFiltersNavtex();
+})();
+</script>
+</body>
+</html>
