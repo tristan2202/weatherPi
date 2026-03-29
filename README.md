@@ -19,7 +19,7 @@ Messages are decoded by FLdigi via its XML-RPC API, stored in SQLite, and displa
 
 ## Hardware requirements
 
-- **Raspberry Pi** (tested on Pi 4, should work on Pi 3B+)
+- **Raspberry Pi** (tested on Pi 5 with 64 GB, should work on any Pi that can run Fldigi)
 - Raspberry Pi OS Bookworm (64-bit recommended)
 - A receiver capable of tuning HF/LW — options:
   - SDR (RTL-SDR, SDRplay, etc.) with a VB-Audio or hardware loopback into the Pi audio input
